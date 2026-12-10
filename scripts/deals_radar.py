@@ -268,7 +268,10 @@ def call_llm(new_items: list, changed_items: list, gone_items: list) -> str:
         chunks.append("## 消失\n" + "\n".join(f"- [{r['source']}] {r['title']}" for r in gone_items))
     prompt = "\n\n".join(chunks)[:MAX_LLM_CHARS]
     if not prompt:
-        return ""
+        # 无变化时默认不调模型（省额度）；CI 里设 SUMMARY_ALWAYS=1 则仍出一句汇总
+        if os.environ.get("SUMMARY_ALWAYS") != "1":
+            return ""
+        prompt = "## 今日无新增、无变更（快照与上次一致）"
 
     body = json.dumps({
         "model": model,
