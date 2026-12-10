@@ -126,8 +126,8 @@
   "url": "https://huggingface.co/strata-engine/Ling-3.2-Air-Strata"
  },
  "hf:strata-engine/Qwen4-35B-A3B-Strata": {
-  "detail": "likes 766 · downloads 1178393 · created 2026-12-04T05:44:10.000Z · text-generation",
-  "sig": "4f828164e4eaeef5",
+  "detail": "likes 767 · downloads 1178393 · created 2026-12-04T05:44:10.000Z · text-generation",
+  "sig": "54e3f72bf04237de",
   "source": "hf_strata",
   "title": "strata-engine/Qwen4-35B-A3B-Strata",
   "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
@@ -147,8 +147,8 @@
   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-FP8"
  },
  "hf:unsloth/Qwen4-35B-A3B-GGUF": {
-  "detail": "likes 3049 · downloads 19657794 · created 2026-12-03T04:11:31.000Z · image-text-to-text",
-  "sig": "d5d7288040d4a257",
+  "detail": "likes 3053 · downloads 19657794 · created 2026-12-03T04:11:31.000Z · image-text-to-text",
+  "sig": "c9e33218fb9c43ef",
   "source": "hf_strata",
   "title": "unsloth/Qwen4-35B-A3B-GGUF",
   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
