@@ -2310,8 +2310,8 @@
   "url": "https://huggingface.co/strata-engine/Ling-3.2-Air-Strata"
  },
  "hf:strata-engine/Qwen4-35B-A3B-Strata": {
-  "detail": "likes 769 · downloads 1178393 · created 2026-12-04T05:44:10.000Z · text-generation",
-  "sig": "50fa066397c3a749",
+  "detail": "likes 770 · downloads 1178393 · created 2026-12-04T05:44:10.000Z · text-generation",
+  "sig": "685f18a2c2abae79",
   "source": "hf_strata",
   "title": "strata-engine/Qwen4-35B-A3B-Strata",
   "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
@@ -2427,13 +2427,6 @@
   "source": "huawei_activity",
   "title": "提供免费备案服务",
   "url": "https://activity.huaweicloud.com/"
- },
- "ithome:1b12d8ffab47ac38": {
-  "detail": "<p style=\"text-align: left;\" data-vmark=\"521b\">追觅守护家 1.0 洗地机日常售价为 1044.44 元，支持 28000Pa 飓风吸 +95℃ 高温洗烘 +180° 恒动平躺。</p><p style=\"text-align: left;\" data-vmark=\"c9e8\">今日京东换新补贴立减 141 元，叠加 9 折优惠券（<a href=\"https://u.jd.com/mO7tkwK\" target=\"_blank\" data-wapurl=\"https:",
-  "sig": "ad8ab007a91ead84",
-  "source": "ithome_deals",
-  "title": "95℃ 高温洗烘 +180° 平躺：追觅守护家 1.0 洗地机 799 元清仓（15 天免费试用）",
-  "url": "https://www.ithome.com/1/039/758.htm"
  },
  "ithome:387b49e634c52280": {
   "detail": "<p data-vmark=\"c97a\">IT之家 12 月 10 日消息，联想 (Lenovo) 拯救者 Y700 五代平板电脑《燕云十六声》定制版现已开售。</p><p data-vmark=\"e4ed\">其提供 12GB + 256GB / 16GB + 512GB 两个版本，<strong>国补到手价分别为 3,999 元和 4,999 元</strong>，另可叠加教育优惠、电商平台会员福利。</p><p data-vmark=\"10ba\" style=\"text-align: center;\"><img",
@@ -4311,12 +4304,12 @@
   "title": "adidas men Crazychaos 2000 Shoes (3 Colors) $32",
   "url": "https://slickdeals.net/f/20505453-adidas-men-crazychaos-2000-shoes-3-colors-32?utm_source=rss&utm_content=def&utm_medium=RSS2"
  },
- "sd:82f7b6eb07136e47": {
-  "detail": "adidas men VL Court Base Shoes (3 Colors) *$24.00* Apply code *FLASH50SALE* at checkout. Free shipping. _Available_ * Carbon / Core White / Beige [ebay.com] * Cloud White / Dark Blue /...",
-  "sig": "a85f24d456462c14",
+ "sd:6e6481b3044d7456": {
+  "detail": "https://www.bestbuy.com/product/m...JJGXP3PJJH",
+  "sig": "0ad4f37bcfbf5383",
   "source": "slickdeals_gpu",
-  "title": "adidas men VL Court Base Shoes (3 Colors) $24",
-  "url": "https://slickdeals.net/f/20505342-adidas-men-vl-court-base-shoes-3-colors-24?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  "title": "Microsoft - XBOX Elite Series 2 Core Wireless Controller for XBOX Series X, XBOX Series S, XBOX One, PCs, and Cloud-Enabled Devices - Astral Purple $119.99 Bestbuy.com",
+  "url": "https://slickdeals.net/f/20508387-microsoft-xbox-elite-series-2-core-wireless-controller-for-xbox-series-x-xbox-series-s-xbox-one-pcs-and-cloud-enabled-devices-astral-purple-119-99-bestbuy-com?utm_source=rss&utm_content=def&utm_medium=RSS2"
  },
  "sd:8746119d7c1cc463": {
   "detail": "For LG Partner Members - 65 Inch Class LG QNED AI QNED8MB Mini LED 4K Smart TV is $399.99 when you follow the steps below. Free Shipping and Installation. Deal Instructions 1. Sign up or log in...",

@@ -1,6 +1,6 @@
-# 源数据快照 · 2026-12-10 14:04
+# 源数据快照 · 2026-12-10 14:05
 
-共 951 条，来自 25 个源（未经模型处理）。
+共 950 条，来自 25 个源（未经模型处理）。
 
 ## aifree（80）
 
@@ -687,7 +687,7 @@
 - **strata-engine/Ling-3.2-Air-Strata** — <https://huggingface.co/strata-engine/Ling-3.2-Air-Strata>
   - likes 5 · downloads 0 · created 2026-12-02T16:29:22.000Z · text-generation
 - **strata-engine/Qwen4-35B-A3B-Strata** — <https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata>
-  - likes 769 · downloads 1178393 · created 2026-12-04T05:44:10.000Z · text-generation
+  - likes 770 · downloads 1178393 · created 2026-12-04T05:44:10.000Z · text-generation
 - **unsloth/Qwen4-35B-A3B** — <https://huggingface.co/unsloth/Qwen4-35B-A3B>
   - likes 38 · downloads 7796 · created 2026-12-03T13:07:13.000Z · image-text-to-text
 - **unsloth/Qwen4-35B-A3B-FP8** — <https://huggingface.co/unsloth/Qwen4-35B-A3B-FP8>
@@ -727,10 +727,8 @@
 - **领取免费试用产品，轻松开启云上体验** — <https://activity.huaweicloud.com/>
   - 命中关键词 · huawei-activity
 
-## ithome_deals（3）
+## ithome_deals（2）
 
-- **95℃ 高温洗烘 +180° 平躺：追觅守护家 1.0 洗地机 799 元清仓（15 天免费试用）** — <https://www.ithome.com/1/039/758.htm>
-  - <p style="text-align: left;" data-vmark="521b">追觅守护家 1.0 洗地机日常售价为 1044.44 元，支持 28000Pa 飓风吸 +95℃ 高温洗烘 +180° 恒动平躺。</p><p style="text-align: left;" data-vmark="c9e8">今日京东换新补贴立减 141 元，叠加 9 折优惠券（<a href="https://u.jd.com/mO7tkwK" target="_blank" data-wapurl="https:
 - **联想拯救者 Y700 五代平板电脑燕云定制版发售，国补后 3999 元起** — <https://www.ithome.com/1/039/667.htm>
   - <p data-vmark="c97a">IT之家 12 月 10 日消息，联想 (Lenovo) 拯救者 Y700 五代平板电脑《燕云十六声》定制版现已开售。</p><p data-vmark="e4ed">其提供 12GB + 256GB / 16GB + 512GB 两个版本，<strong>国补到手价分别为 3,999 元和 4,999 元</strong>，另可叠加教育优惠、电商平台会员福利。</p><p data-vmark="10ba" style="text-align: center;"><img
 - **豆包工作宣布面向全国教师赠送 6 个月会员，每人价值 1000 元** — <https://www.ithome.com/1/039/666.htm>
@@ -1295,6 +1293,8 @@
   - For LG Partner Members - 65 Inch Class LG QNED AI QNED8MB Mini LED 4K Smart TV is $399.99 when you follow the steps below. Free Shipping and Installation. Deal Instructions 1. Sign up or log in...
 - **LG Partner Store: 86 Inch Class LG Micro RGB evo AI MRGB95B 4K Smart TV 2026 $2249 $2249.99** — <https://slickdeals.net/f/20507067-lg-partner-store-86-inch-class-lg-micro-rgb-evo-ai-mrgb95b-4k-smart-tv-2026-2249-2249-99?utm_source=rss&utm_content=def&utm_medium=RSS2>
   - For LG Partner Members - 86 Inch Class LG Micro RGB evo AI MRGB95B 4K Smart TV is $2249.99 when you follow the steps below. Free Shipping and installation. Deal Instructions 1. Sign up or log in...
+- **Microsoft - XBOX Elite Series 2 Core Wireless Controller for XBOX Series X, XBOX Series S, XBOX One, PCs, and Cloud-Enabled Devices - Astral Purple $119.99 Bestbuy.com** — <https://slickdeals.net/f/20508387-microsoft-xbox-elite-series-2-core-wireless-controller-for-xbox-series-x-xbox-series-s-xbox-one-pcs-and-cloud-enabled-devices-astral-purple-119-99-bestbuy-com?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - https://www.bestbuy.com/product/m...JJGXP3PJJH
 - **Pastigio Digital Calendar Wall Touch Screen, 15.6Inch, No Subscription required - $99.99 after coupon** — <https://slickdeals.net/f/20505417-pastigio-digital-calendar-wall-touch-screen-15-6inch-no-subscription-required-99-99-after-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2>
   - Use promo code RR85RJ98 to bring the price down to $99.99 through 12/14/2026. (Troubleshooting: Clip the on-page coupon if available; if the discount doesn't apply at checkout, uncheck and re-check...
 - **Periphio Reaper Gaming PC 1080p Gaming Bundle – $899.97 (10% Off)** — <https://slickdeals.net/f/20507766-periphio-reaper-gaming-pc-1080p-gaming-bundle-899-97-10-off?utm_source=rss&utm_content=def&utm_medium=RSS2>
@@ -1311,8 +1311,6 @@
   - adidas men GRAND COURT 3.0 Shoes (Various) from *$23.00* Apply code *FLASH50SALE* at checkout. Free shipping. _Available_[list][*]Light Brown / Off White / Chalky Brown [ebay.com]...
 - **adidas men Response Shoes (2 Colors) $30** — <https://slickdeals.net/f/20505438-adidas-men-response-shoes-2-colors-30?utm_source=rss&utm_content=def&utm_medium=RSS2>
   - adidas men Response Shoes (2 Colors) *$30.00* Apply code *FLASH50SALE* at checkout. Free shipping. _Available_ * Cloud White / Core Black / Cloud White [ebay.com] * Core Black / Cloud...
-- **adidas men VL Court Base Shoes (3 Colors) $24** — <https://slickdeals.net/f/20505342-adidas-men-vl-court-base-shoes-3-colors-24?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - adidas men VL Court Base Shoes (3 Colors) *$24.00* Apply code *FLASH50SALE* at checkout. Free shipping. _Available_ * Carbon / Core White / Beige [ebay.com] * Cloud White / Dark Blue /...
 
 ## taofai（215）
 
