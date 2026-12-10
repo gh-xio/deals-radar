@@ -32,7 +32,7 @@ jobs:
 
       - name: Run radar
         env:
-          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ vars.LLM_MODEL || 'agnes-3.0-flash' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -58,6 +58,24 @@ jobs:
           gh issue create \
             --title "免费算力情报 $(date -u +%F)（$NEW_COUNT 条）" \
             --body-file data/new.md || true
+
+      - name: Publish release with digest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          D=$(date -u +%F)
+          TAG="daily-$D"
+          # 产出文件：汇总 md + 当次变更 + 快照
+          cp DIGEST.md "deals-radar-$D.md"
+          [ -f data/new.md ] || echo "_今日无变化_"; [ -f data/new.md ] && true
+          echo "$D" > data/date.txt
+          gh release delete "$TAG" --yes --cleanup-tag >/dev/null 2>&1 || true
+          ASSETS="deals-radar-$D.md DIGEST.md sources.json"
+          [ -s data/new.md ] && ASSETS="$ASSETS data/new.md"
+          gh release create "$TAG" \
+            --title "免费算力日报 $D" \
+            --notes-file DIGEST.md \
+            $ASSETS
 
       - name: Keep digest as artifact
         if: always()
