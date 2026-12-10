@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name  "deals-radar[bot]"
           git config user.email "deals-radar@users.noreply.github.com"
-          git add DIGEST.md data/ sources.json
+          git add DIGEST.md RAW.md data/ sources.json
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git commit -m "chore(radar): $(date -u +%F)"
           git push
@@ -71,7 +71,7 @@ jobs:
           [ -f data/new.md ] || echo "_今日无变化_"; [ -f data/new.md ] && true
           echo "$D" > data/date.txt
           gh release delete "$TAG" --yes --cleanup-tag >/dev/null 2>&1 || true
-          ASSETS="deals-radar-$D.md DIGEST.md sources.json"
+          ASSETS="deals-radar-$D.md DIGEST.md RAW.md data/raw.json sources.json"
           [ -s data/new.md ] && ASSETS="$ASSETS data/new.md"
           gh release create "$TAG" \
             --title "免费算力日报 $D" \
@@ -85,5 +85,7 @@ jobs:
           name: digest
           path: |
             DIGEST.md
+            RAW.md
             data/new.md
+            data/raw.json
           if-no-files-found: ignore

@@ -4,9 +4,192 @@
     "url": "https://taofai.com/data.json",
     "categories": ["gpu", "api"]
   },
+  "v2ex_deals": {
+    "type": "json_items",
+    "url": "https://www.v2ex.com/api/topics/show.json?node_name=deals",
+    "path": "",
+    "id_prefix": "v2ex:",
+    "title": ["title"],
+    "detail": ["content"],
+    "url_field": "url",
+    "max": 20
+  },
+  "kj_free_ai_tokens": {
+    "type": "json_items",
+    "url": "https://raw.githubusercontent.com/KJAI123/free-ai-tokens/main/deals.json",
+    "path": "",
+    "id_prefix": "kj:",
+    "title": ["provider", "value"],
+    "detail": ["region", "type", "verify_status", "verified_at", "rule"],
+    "url_field": "url",
+    "keywords": ["免费", "额度", "试用", "赠送", "free", "credit", "trial"],
+    "max": 80
+  },
+  "aliyun_free": {
+    "type": "html_keywords",
+    "id": "aliyun-free",
+    "url": "https://free.aliyun.com/",
+    "keywords": ["免费试用", "免费", "GPU", "A10", "PAI", "新用户", "元/月", "代金券"]
+  },
+  "tencent_free": {
+    "type": "html_keywords",
+    "id": "tencent-free",
+    "url": "https://cloud.tencent.com/act/pro/free",
+    "keywords": ["免费", "GPU", "T4", "试用", "代金券", "元"]
+  },
+  "huawei_activity": {
+    "type": "html_keywords",
+    "id": "huawei-activity",
+    "url": "https://activity.huaweicloud.com/",
+    "keywords": ["免费", "试用", "GPU", "昇腾", "ModelArts", "代金券"]
+  },
+  "volcengine": {
+    "type": "html_keywords",
+    "id": "volcengine",
+    "url": "https://www.volcengine.com/activity",
+    "keywords": ["免费", "GPU", "T4", "方舟", "代金券"],
+    "note": "整页 JS 渲染，纯 HTTP 经常抓空；抓到就报"
+  },
+  "ithome_deals": {
+    "type": "rss_items",
+    "id_prefix": "ithome:",
+    "url": "https://www.ithome.com/rss/",
+    "keywords": ["免费", "优惠", "限免", "额度", "算力", "GPU", "降价", "赠送"],
+    "max": 30
+  },
+  "qbitai": {
+    "type": "rss_items",
+    "id_prefix": "qbitai:",
+    "url": "https://www.qbitai.com/feed",
+    "keywords": ["免费", "开源", "降价", "额度", "算力", "试用"],
+    "max": 20
+  },
   "modelscope_events": {
     "type": "modelscope_events",
     "url": "https://modelscope.cn/events"
+  },
+  "that_promo": {
+    "type": "json_items",
+    "url": "https://that.promo/offers.json?status=live",
+    "path": "offers",
+    "id_prefix": "tp:",
+    "title": ["provider", "name"],
+    "detail": ["category", "headline_amount", "who_qualifies", "expiry"],
+    "url_field": "url",
+    "max": 80
+  },
+  "perq": {
+    "type": "json_items",
+    "url": "https://perq.sh/api/offers.json",
+    "path": "offers",
+    "id_prefix": "perq:",
+    "title": ["vendor", "offer_type"],
+    "detail": ["credit_value", "eligibility", "last_verified"],
+    "url_field": "source_url",
+    "max": 80
+  },
+  "aifree": {
+    "type": "json_items",
+    "url": "https://aifree.dev/data/offers.json",
+    "path": "offers",
+    "id_prefix": "aifree:",
+    "title": ["provider", "name"],
+    "detail": ["headline", "whatYouGet", "theCatch", "expiryDate"],
+    "url_field": "url",
+    "max": 80
+  },
+  "aiymao": {
+    "type": "json_items",
+    "url": "https://aiymao.com/data/offers.json",
+    "path": "offers",
+    "id_prefix": "aiymao:",
+    "title": ["provider", "name"],
+    "detail": ["plan_type", "benefit", "card_required", "regions", "expires_on"],
+    "url_field": "official_url",
+    "max": 80
+  },
+  "eggx": {
+    "type": "json_items",
+    "url": "https://eggx.wehuman.top/api/v1/offers.json",
+    "path": "data",
+    "id_prefix": "eggx:",
+    "title": ["provider", "name"],
+    "detail": ["description", "limits", "caveat", "lastVerified"],
+    "url_field": "actionUrl",
+    "max": 40
+  },
+  "openperks": {
+    "type": "json_items",
+    "url": "https://openperks.fru.dev/api/offers",
+    "path": "offers",
+    "id_prefix": "op:",
+    "title": ["vendor", "product"],
+    "detail": ["headline", "creditsUsd", "eligibility", "nextDate"],
+    "url_field": "signupUrl",
+    "max": 60
+  },
+  "freellmhub": {
+    "type": "json_items",
+    "url": "https://freellmapihub.com/api/v1/providers.json",
+    "path": "providers",
+    "id_prefix": "flh:",
+    "title": ["name", "category"],
+    "detail": ["free_type", "free_tier", "rate_limits", "card_required"],
+    "url_field": "models_url",
+    "max": 95
+  },
+  "freellmhub_gpu": {
+    "type": "json_items",
+    "url": "https://freellmapihub.com/api/v1/free-gpu.json",
+    "path": "entries",
+    "id_prefix": "flhgpu:",
+    "title": ["name", "kind"],
+    "detail": ["claims"],
+    "url_field": "url",
+    "max": 20
+  },
+  "freellmhub_programs": {
+    "type": "json_items",
+    "url": "https://freellmapihub.com/api/v1/programs.json",
+    "path": "startups",
+    "id_prefix": "flhprog:",
+    "title": ["name"],
+    "detail": ["what", "funds", "who"],
+    "url_field": "url",
+    "max": 30
+  },
+  "lowendbox": {
+    "type": "rss_items",
+    "id_prefix": "leb:",
+    "url": "https://lowendbox.com/feed/",
+    "keywords": [],
+    "max": 20
+  },
+  "slickdeals_gpu": {
+    "type": "rss_items",
+    "id_prefix": "sd:",
+    "url": "https://slickdeals.net/newsearch.php?rss=1&q=GPU+OR+cloud+OR+AI+credits",
+    "keywords": [],
+    "max": 20
+  },
+  "producthunt": {
+    "type": "rss_items",
+    "id_prefix": "ph:",
+    "url": "https://www.producthunt.com/feed",
+    "keywords": ["free", "credit", "gpu", "api", "deal", "discount"],
+    "max": 15
+  },
+  "hn_free": {
+    "type": "json_items",
+    "url": "https://hn.algolia.com/api/v1/search_by_date?query=free%20tier%20OR%20free%20credits%20OR%20free%20GPU&tags=story&hitsPerPage=40",
+    "path": "hits",
+    "id_prefix": "hn:",
+    "title": ["title"],
+    "detail": ["points", "num_comments", "created_at"],
+    "url_template": "https://news.ycombinator.com/item?id={objectID}",
+    "url_fields": ["objectID"],
+    "keywords": ["free", "credit", "gpu", "tier", "giveaway", "promo"],
+    "max": 30
   },
   "hf_strata": {
     "type": "hf_models",
@@ -27,30 +210,5 @@
       "ggml-org/llama.cpp",
       "unslothai/unsloth"
     ]
-  },
-  "aliyun_free": {
-    "type": "html_keywords",
-    "id": "aliyun-free",
-    "url": "https://free.aliyun.com/",
-    "keywords": ["免费试用", "GPU", "A10", "PAI", "新用户"]
-  },
-  "tencent_free": {
-    "type": "html_keywords",
-    "id": "tencent-free",
-    "url": "https://cloud.tencent.com/act/free",
-    "keywords": ["免费", "GPU", "T4", "试用"]
-  },
-  "huawei_activity": {
-    "type": "html_keywords",
-    "id": "huawei-activity",
-    "url": "https://activity.huaweicloud.com/",
-    "keywords": ["免费", "试用", "GPU", "昇腾", "ModelArts"]
-  },
-  "volcengine": {
-    "type": "html_keywords",
-    "id": "volcengine",
-    "url": "https://www.volcengine.com/activity",
-    "keywords": ["免费", "GPU", "T4", "方舟"],
-    "note": "整页 JS 渲染，纯 HTTP 基本抓不到正文；要么上 Playwright，要么先忽略这个源"
   }
 }

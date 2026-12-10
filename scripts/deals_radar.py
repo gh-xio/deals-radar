@@ -32,6 +32,8 @@ DATA_DIR = ROOT / "data"
 STATE_FILE = DATA_DIR / "state.json"
 DIGEST_FILE = ROOT / "DIGEST.md"
 NEW_FILE = DATA_DIR / "new.md"
+RAW_JSON = DATA_DIR / "raw.json"
+RAW_MD = ROOT / "RAW.md"
 CONFIG_FILE = ROOT / "sources.json"
 
 UA = "deals-radar/1.0 (+https://github.com)"
@@ -227,6 +229,122 @@ def src_html_keywords(cfg: dict) -> dict:
     return out
 
 
+def _field(obj, key):
+    cur = obj
+    for part in str(key).split("."):
+        if isinstance(cur, dict):
+            cur = cur.get(part)
+        else:
+            return None
+    return cur
+
+
+def _flat(value) -> str:
+    if value is None:
+        return ""
+    if isinstance(value, bool):
+        return "是" if value else "否"
+    if isinstance(value, (int, float)):
+        return str(value)
+    if isinstance(value, dict):
+        for k in ("zh", "en", "name", "title", "label", "text"):
+            if k in value:
+                return _flat(value[k])
+        return ""
+    if isinstance(value, (list, tuple)):
+        return "、".join(t for t in (_flat(v) for v in value) if t)[:160]
+    return squash(str(value), 200)
+
+
+def _walk(data, path):
+    cur = data
+    for part in [q for q in str(path or "").split(".") if q]:
+        if isinstance(cur, dict):
+            cur = cur.get(part)
+        else:
+            return []
+    return cur if isinstance(cur, list) else []
+
+
+def src_json_items(cfg: dict) -> dict:
+    """通用 JSON 列表适配器：path 定位数组，title/detail/url 字段映射；keywords 过滤。"""
+    data = json.loads(http_get(cfg["url"]))
+    rows = _walk(data, cfg.get("path"))
+    title_keys = cfg.get("title") or ["title", "name"]
+    detail_keys = cfg.get("detail") or []
+    keywords = [k.lower() for k in cfg.get("keywords") or []]
+    limit = int(cfg.get("max") or MAX_PER_SOURCE)
+    out = {}
+    for row in rows[:2000]:
+        if not isinstance(row, dict):
+            continue
+        title = " · ".join(t for t in (_flat(_field(row, k)) for k in title_keys) if t)
+        if not title:
+            continue
+        detail = " · ".join(t for t in (_flat(_field(row, k)) for k in detail_keys) if t)
+        blob = (title + " " + detail).lower()
+        if keywords and not any(k in blob for k in keywords):
+            continue
+        url = _flat(_field(row, cfg.get("url_field") or "url"))
+        if not url and cfg.get("url_template"):
+            vals = {k: _flat(_field(row, k)) for k in (cfg.get("url_fields") or [])}
+            try:
+                url = cfg["url_template"].format(**vals)
+            except Exception:  # noqa: BLE001
+                url = ""
+        rid = _flat(_field(row, cfg.get("id", "id"))) or sig(title)
+        out[f"{cfg.get('id_prefix', '')}{rid}"] = {
+            "title": title,
+            "detail": detail[:300],
+            "url": url,
+            "sig": sig(title + "|" + detail),
+        }
+        if len(out) >= limit:
+            break
+    return out
+
+
+def src_rss_items(cfg: dict) -> dict:
+    """RSS/Atom 适配器：按 keywords 过滤（空=全收）。"""
+    raw = http_get(cfg["url"])
+    keywords = [k.lower() for k in cfg.get("keywords") or []]
+    limit = int(cfg.get("max") or MAX_PER_SOURCE)
+
+    def tag(block: str, *names: str) -> str:
+        for name in names:
+            m = re.search(r"<%s\b[^>]*>(.*?)</%s>" % (name, name), block, re.S | re.I)
+            if not m:
+                continue
+            body = m.group(1)
+            cdata = re.search(r"<!\[CDATA\[(.*?)\]\]>", body, re.S)
+            text = cdata.group(1) if cdata else _TAG.sub(" ", body)
+            text = squash(htmlmod.unescape(text), 300)
+            if text:
+                return text
+        return ""
+
+    out = {}
+    for m in re.finditer(r"<(item|entry)\b.*?</\1>", raw, re.S | re.I):
+        block = m.group(0)
+        title = tag(block, "title")
+        if not title:
+            continue
+        link = tag(block, "link") or tag(block, "guid", "id")
+        desc = tag(block, "description", "summary", "content:encoded", "content")
+        blob = (title + " " + desc).lower()
+        if keywords and not any(k in blob for k in keywords):
+            continue
+        out[f"{cfg.get('id_prefix', '')}{sig(link or title)}"] = {
+            "title": title,
+            "detail": desc[:260],
+            "url": link,
+            "sig": sig(title + "|" + desc),
+        }
+        if len(out) >= limit:
+            break
+    return out
+
+
 ADAPTERS = {
     "taofai": src_taofai,
     "modelscope_events": src_modelscope_events,
@@ -234,6 +352,8 @@ ADAPTERS = {
     "openrouter_free": src_openrouter_free,
     "github_releases": src_github_releases,
     "html_keywords": src_html_keywords,
+    "json_items": src_json_items,
+    "rss_items": src_rss_items,
 }
 
 
@@ -252,7 +372,7 @@ def diff_state(old: dict, new: dict):
 
 
 # -------------------------------------------------------------------- llm ---
-def call_llm(new_items: list, changed_items: list, gone_items: list) -> str:
+def call_llm(new_items: list, changed_items: list, gone_items: list, sample_items: list | None = None) -> str:
     base = (os.environ.get("LLM_BASE_URL") or "").rstrip("/")
     key = os.environ.get("LLM_API_KEY") or ""
     model = os.environ.get("LLM_MODEL") or "agnes-3.0-flash"
@@ -260,28 +380,42 @@ def call_llm(new_items: list, changed_items: list, gone_items: list) -> str:
         return ""
 
     chunks = []
+    had_changes = bool(new_items or changed_items or gone_items)
     if new_items:
-        chunks.append("## 新增\n" + "\n".join(f"- [{r['source']}] {r['title']} — {r['detail']}" for r in new_items))
+        chunks.append("## 新增\n" + "\n".join(
+            f"- [{r['source']}] {r['title']} — {r['detail']} — {r.get('url', '')}" for r in new_items))
     if changed_items:
-        chunks.append("## 变更\n" + "\n".join(f"- [{r['source']}] {r['title']}: {r['detail']}" for r in changed_items))
+        chunks.append("## 变更\n" + "\n".join(
+            f"- [{r['source']}] {r['title']}: {r['detail']}" for r in changed_items))
     if gone_items:
         chunks.append("## 消失\n" + "\n".join(f"- [{r['source']}] {r['title']}" for r in gone_items))
+    if not had_changes and os.environ.get("SUMMARY_ALWAYS") != "1":
+        return ""  # 无变化不调模型，省额度
+    if sample_items:
+        by_source = {}
+        for item in sample_items:
+            by_source.setdefault(item.get("source", "?"), []).append(item)
+        picks = []
+        for name in sorted(by_source):
+            picks += by_source[name][:4]
+        if picks:
+            chunks.append("## 当前在架重点条目（全量快照抽样，作背景参考）\n" + "\n".join(
+                f"- [{it.get('source')}] {it.get('title')} — {(it.get('detail') or '')[:90]}" for it in picks[:80]))
     prompt = "\n\n".join(chunks)[:MAX_LLM_CHARS]
     if not prompt:
-        # 无变化时默认不调模型（省额度）；CI 里设 SUMMARY_ALWAYS=1 则仍出一句汇总
-        if os.environ.get("SUMMARY_ALWAYS") != "1":
-            return ""
-        prompt = "## 今日无新增、无变更（快照与上次一致）"
+        return ""
 
     body = json.dumps({
         "model": model,
         "temperature": 0.2,
         "messages": [
             {"role": "system", "content": (
-                "你是算力情报编辑。只根据给定条目输出中文 markdown，不要编造：\n"
+                "你是算力/云资源情报编辑。只根据给定条目输出中文 markdown，不要编造：\n"
                 "1) 「今日结论」——不超过 3 句，指出最值得立刻去抢的 1-2 项；\n"
-                "2) 「需要行动」——列出带门槛/截止日的条目，一行一条，注明关键限制；\n"
-                "3) 其余条目不要复述。全文 400 字以内。")},
+                "2) 「国内可以领」（阿里云/腾讯云/华为云/火山引擎/国内大模型厂）——一行一条，写清额度与门槛；\n"
+                "3) 「国外免费额度 / 羊毛」——一行一条，写清额度与是否需要绑卡；\n"
+                "4) 「需要行动」——只列带截止日或门槛的，注明关键限制；\n"
+                "5) 某一类没有内容就整段省略，不要编造，不要复述条目原文。全文 600 字以内。")},
             {"role": "user", "content": prompt},
         ],
     }).encode("utf-8")
@@ -294,7 +428,17 @@ def call_llm(new_items: list, changed_items: list, gone_items: list) -> str:
             )
             with urllib.request.urlopen(req, timeout=150) as resp:
                 payload = json.loads(resp.read())
-            return (payload["choices"][0]["message"]["content"] or "").strip()
+            choice = (payload.get("choices") or [{}])[0]
+            msg = choice.get("message") or {}
+            text = (msg.get("content") or "").strip()
+            if not text:
+                fr = choice.get("finish_reason")
+                us = payload.get("usage")
+                log("  LLM empty reply: finish_reason=%s usage=%s" % (fr, us))
+                if attempt < 2:
+                    time.sleep(3)
+                    continue
+            return text
         except urllib.error.HTTPError as exc:
             if exc.code in (429, 500, 502, 503) and attempt < 2:
                 wait = 20 * (attempt + 1)
@@ -310,6 +454,29 @@ def call_llm(new_items: list, changed_items: list, gone_items: list) -> str:
 
 
 # ----------------------------------------------------------------- render ---
+def render_raw(items: dict) -> str:
+    """源数据（未经 AI 处理）：按来源分组，全量条目。"""
+    by_source = {}
+    for key, item in items.items():
+        by_source.setdefault(item.get("source", "?"), []).append((key, item))
+    total = sum(len(v) for v in by_source.values())
+    lines = ["# 源数据快照 · " + STAMP, "", f"共 {total} 条，来自 {len(by_source)} 个源（未经模型处理）。", ""]
+    for source in sorted(by_source):
+        rows = sorted(by_source[source], key=lambda kv: kv[1].get("title", ""))
+        lines.append(f"## {source}（{len(rows)}）")
+        lines.append("")
+        for _, it in rows:
+            url = it.get("url") or ""
+            head = f"- **{it.get('title', '')}**"
+            if url:
+                head += f" — <{url}>"
+            lines.append(head)
+            if it.get("detail"):
+                lines.append(f"  - {it['detail']}")
+        lines.append("")
+    return "\n".join(lines)
+
+
 def render(new_items, changed_items, gone_items, errors, ok, total, summary, baseline):
     lines = [f"# 免费算力日报 · {NOW.strftime('%Y-%m-%d')}", ""]
     lines.append(
@@ -413,7 +580,7 @@ def main() -> int:
     added = added[:MAX_PER_SOURCE * 4]
     changed = changed[:MAX_PER_SOURCE * 2]
 
-    summary = "" if (dry or baseline or not (added or changed or gone)) else call_llm(added, changed, gone)
+    summary = "" if dry else call_llm(added, changed, gone, list(fresh.values()))
     digest = render(added, changed, gone, errors, ok, len(config), summary, baseline)
 
     print(digest)
@@ -422,6 +589,9 @@ def main() -> int:
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     DIGEST_FILE.write_text(digest, encoding="utf-8")
+    RAW_JSON.write_text(json.dumps({"generated": STAMP, "count": len(fresh), "items": fresh},
+                                   ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    RAW_MD.write_text(render_raw(fresh), encoding="utf-8")
     STATE_FILE.write_text(json.dumps(fresh, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
     body = []
