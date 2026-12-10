@@ -1,6 +1,6 @@
-# 源数据快照 · 2026-12-10 13:47
+# 源数据快照 · 2026-12-10 14:04
 
-共 939 条，来自 24 个源（未经模型处理）。
+共 951 条，来自 25 个源（未经模型处理）。
 
 ## aifree（80）
 
@@ -400,6 +400,29 @@
 - **aweshare · aweshare 社区 Hub** — <https://github.com/wehuman01/aweshare/blob/main/docs/community-hub/README_cn.md>
   - 社区模型共享枢纽，发邮件到 peng@wehuman.top 即可申请。生产者暴露自己的后端（Ollama、vLLM 或 API 账号），消费者通过标准 OpenAI/Anthropic/Responses SDK 对接一个 URL 即可调用。模型列表动态变化（官方 README 原话「别问本页，问 hub——列表会变」），代表车道如 hub/glm-5.3、hub/deepseek-v4-pro · 并发与每日 token 预算由生产者设定；hub 全局消费者名额当前 10 个，生产者不设限 · 申请制：向 peng@wehuman.top 发送申请邮件。2026-10-11 复核官方 RE
 
+## freecloud（10）
+
+- **aliyun · OpenClaw / Hermes 云端部署** — <https://www.aliyun.com/activity/ecs/clawdbot>
+  - ¥68 · 轻量服务器与 Token Plan 组合，适合搭建自己的常驻 AI 助手。 · 组合购起价；机型、地域与套餐以会场可选项为准。 · 状态 verified · 核验 2026-12-10
+- **aliyun · Qoder AI 编程优惠** — <https://www.aliyun.com/benefit>
+  - ¥19.9 · 从代码补全到项目任务，探索 AI 编程工具的活动套餐。 · 会场宣传起价；订阅周期和适用套餐请在活动页选择。 · 状态 stale · 核验 2026-11-27
+- **aliyun · 千问办公活动套餐** — <https://www.aliyun.com/benefit>
+  - ¥29.9 · 围绕研究、文档与任务执行的 AI 办公订阅。 · 会场宣传起价；个人版和企业版的权益与计费不同。 · 状态 stale · 核验 2026-11-28
+- **aliyun · 秒悟 Pro 个人进阶版** — <https://www.aliyun.com/minisite/goods>
+  - ¥39 · 通过自然语言创作前后端应用，适合快速验证产品想法。 · 个人进阶版；价格来自官方会场，套餐权益以购买页为准。 · 状态 verified · 核验 2026-12-10
+- **experiential-labs · Experiential Labs 免费模型 API** — <https://www.experientiallabs.ai/pricing>
+  - 100 万 token / 天 · 通过 API 批量做摘要、分类和打标签，免费模型共享每日额度。 · GPT-6 Luna、DeepSeek V4.1 Flash 和 Clef 共享每天 100 万输入与输出 token，每日 UTC 00:00 重置。验证支付卡时临时扣款 $1，随后退回。 · 状态 stale · 核验 2026-12-07
+- **hoody · Hoody 免费 Linux 环境** — <https://hoody.com/pricing/>
+  - 免费 · 最多 3 个 Linux 环境，适合网站预览和轻量采集。 · 每人一份免费配额，免绑卡。最多 3 个 Linux 环境共享 2 核 CPU、3 GB 内存和 20 GB 存储。开通视账号资格与可用容量而定。 · 状态 verified · 核验 2026-12-10
+- **tencent · Lighthouse Agent 4 核 4G** — <https://cloud.tencent.com/act>
+  - ¥38 · 面向 AI Agent 的云服务器，新客年度入门配置。 · 限新客；进入腾讯云会场选择对应机型、地域与库存。 · 状态 verified · 核验 2026-12-10
+- **tencent · WorkBuddy AI 办公** — <https://cloud.tencent.com/product/workbuddy>
+  - 双倍 Credits · 用 AI 完成文档、表格与日常工作，查看最新订阅活动。 · 新购、续费、扩容赠送积分的具体范围以官方活动说明为准。 · 状态 verified · 核验 2026-12-10
+- **tencent · 腾讯云 Token Plan** — <https://cloud.tencent.com/act>
+  - ¥28 · 多款国产大模型组合订阅，用于 Agent 与编程工具。 · 会场宣传起价；模型、积分和订阅条件请查看当前套餐。 · 状态 verified · 核验 2026-12-10
+- **tencent · 腾讯云轻量应用服务器** — <https://cloud.tencent.com/act>
+  - ¥109 · 适合个人网站、小型应用与海外业务的轻量云主机。 · 新用户起价；进入服务器专区核对地域、带宽与购买条件。 · 状态 verified · 核验 2026-12-10
+
 ## freellmhub（95）
 
 - **AI Horde · ongoing**
@@ -664,13 +687,13 @@
 - **strata-engine/Ling-3.2-Air-Strata** — <https://huggingface.co/strata-engine/Ling-3.2-Air-Strata>
   - likes 5 · downloads 0 · created 2026-12-02T16:29:22.000Z · text-generation
 - **strata-engine/Qwen4-35B-A3B-Strata** — <https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata>
-  - likes 768 · downloads 1178393 · created 2026-12-04T05:44:10.000Z · text-generation
+  - likes 769 · downloads 1178393 · created 2026-12-04T05:44:10.000Z · text-generation
 - **unsloth/Qwen4-35B-A3B** — <https://huggingface.co/unsloth/Qwen4-35B-A3B>
   - likes 38 · downloads 7796 · created 2026-12-03T13:07:13.000Z · image-text-to-text
 - **unsloth/Qwen4-35B-A3B-FP8** — <https://huggingface.co/unsloth/Qwen4-35B-A3B-FP8>
   - likes 3 · downloads 446 · created 2026-12-08T13:45:28.000Z · image-text-to-text
 - **unsloth/Qwen4-35B-A3B-GGUF** — <https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF>
-  - likes 3059 · downloads 19657794 · created 2026-12-03T04:11:31.000Z · image-text-to-text
+  - likes 3062 · downloads 19657794 · created 2026-12-03T04:11:31.000Z · image-text-to-text
 - **unsloth/Qwen4-35B-A3B-MLX-4bit** — <https://huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit>
   - likes 160 · downloads 71652 · created 2026-12-03T22:29:10.000Z · image-text-to-text
 
@@ -704,8 +727,10 @@
 - **领取免费试用产品，轻松开启云上体验** — <https://activity.huaweicloud.com/>
   - 命中关键词 · huawei-activity
 
-## ithome_deals（2）
+## ithome_deals（3）
 
+- **95℃ 高温洗烘 +180° 平躺：追觅守护家 1.0 洗地机 799 元清仓（15 天免费试用）** — <https://www.ithome.com/1/039/758.htm>
+  - <p style="text-align: left;" data-vmark="521b">追觅守护家 1.0 洗地机日常售价为 1044.44 元，支持 28000Pa 飓风吸 +95℃ 高温洗烘 +180° 恒动平躺。</p><p style="text-align: left;" data-vmark="c9e8">今日京东换新补贴立减 141 元，叠加 9 折优惠券（<a href="https://u.jd.com/mO7tkwK" target="_blank" data-wapurl="https:
 - **联想拯救者 Y700 五代平板电脑燕云定制版发售，国补后 3999 元起** — <https://www.ithome.com/1/039/667.htm>
   - <p data-vmark="c97a">IT之家 12 月 10 日消息，联想 (Lenovo) 拯救者 Y700 五代平板电脑《燕云十六声》定制版现已开售。</p><p data-vmark="e4ed">其提供 12GB + 256GB / 16GB + 512GB 两个版本，<strong>国补到手价分别为 3,999 元和 4,999 元</strong>，另可叠加教育优惠、电商平台会员福利。</p><p data-vmark="10ba" style="text-align: center;"><img
 - **豆包工作宣布面向全国教师赠送 6 个月会员，每人价值 1000 元** — <https://www.ithome.com/1/039/666.htm>
@@ -1228,8 +1253,10 @@
 - **Zilliz Cloud · free tier** — <https://zilliz.com/pricing>
   - Free plan: 5 GB storage, 2.5M vCUs/month · Anyone · 2026-12-09T06:21:52-05:00
 
-## producthunt（3）
+## producthunt（4）
 
+- **Buffy by Freebuff** — <tag:www.producthunt.com,2005:Post/1344231>
+  - <p> Your 100% free, unlimited personal AI assistant </p> <p> <a href="https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion</a> | <a href="https:/
 - **Career Visibility Report by Trove** — <tag:www.producthunt.com,2005:Post/1350368>
   - <p> See what AI tells people about you for free </p> <p> <a href="https://www.producthunt.com/products/career-visibility-report-by-trove?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion</a>
 - **Fencer Intel** — <tag:www.producthunt.com,2005:Post/1348879>
@@ -1258,10 +1285,10 @@
   - Book a car rental with Avis or Budget and enjoy a double upgrade + up to 25% off base rates. Valid at participating locations in the US, Canada or Puerto Rico. Vehicles must begin by June 30, 2027....
 - **Citi Merchant offer $50 off $80 spent on t-mobile in store or online** — <https://slickdeals.net/f/20505522-citi-merchant-offer-50-off-80-spent-on-t-mobile-in-store-or-online?utm_source=rss&utm_content=def&utm_medium=RSS2>
   - Earn $50 Back on a purchase of $80 or more. Earn $50 statement credit on your payment of a T-Mobile wireless plan. When you're with T-Mobile, you're on the largest, fastest, and most advanced 5G...
+- **Fox One $99 a year for new and returning subscribers** — <https://slickdeals.net/f/20508351-fox-one-99-a-year-for-new-and-returning-subscribers?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Don’t know when this started or how much longer it is good for but I just signed up about 4 hours ago with promo code IRRAQ4KT. My current subscription expires in 3 days so I used a different email...
 - **HARYMOR Smart Bird Feeder with 2K HD Camera - $69.29** — <https://slickdeals.net/f/20505615-harymor-smart-bird-feeder-with-2k-hd-camera-69-29?utm_source=rss&utm_content=def&utm_medium=RSS2>
   - Available at the special price of $69.29 until 12/22/2026. For Bird Watching & Bird Lovers - Smart bird watching camera records videos and saves them to the cloud or a memory card (up to 128GB,...
-- **LAMTTO Wireless CarPlay Adapter for iPhone w/ Google Play, Gemini AI, 4GB RAM & 32GB Storage $61.19 + Free Shipping** — <https://slickdeals.net/f/20504901-lamtto-wireless-carplay-adapter-for-iphone-w-google-play-gemini-ai-4gb-ram-32gb-storage-61-19-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - LAMTTO-Store via Amazon [amazon.com] has *LAMTTO Wireless CarPlay Adapter for iPhone w/ Google Play, Gemini AI, 4GB RAM & 32GB Storage* on sale for $119.99 - $20 off when you 'clip' the coupon on...
 - **LG 77 Inch Class OLED evo AI C6H 4K Smart TV OLED77C6HUP $2299.99** — <https://slickdeals.net/f/20505561-lg-77-inch-class-oled-evo-ai-c6h-4k-smart-tv-oled77c6hup-2299-99?utm_source=rss&utm_content=def&utm_medium=RSS2>
   - LG has (2026) 77 Inch Class OLED evo AI C6H 4K Smart TV OLED77C6HUP for $2299.99. Free professional wall mounting and matching TV wall mount when added to cart with eligible TV. Valid through...
 - **LG Partner Store: 65 Inch Class LG QNED AI QNED8MB Mini LED 4K Smart TV $399.99** — <https://slickdeals.net/f/20507049-lg-partner-store-65-inch-class-lg-qned-ai-qned8mb-mini-led-4k-smart-tv-399-99?utm_source=rss&utm_content=def&utm_medium=RSS2>
@@ -1818,7 +1845,7 @@
 - **Isaacus · Isaacus API $100 free credits** — <https://that.promo/isaacus-free-credits>
   - Model APIs · New users of the Isaacus API · ongoing
 - **JetBrains · Junie Lite free tier** — <https://that.promo/jetbrains-junie-lite-free>
-  - AI coding tools · JetBrains accounts, including free accounts and active AI Pro and AI Ultimate licenses. Not included with Junie API-key authentication, legacy AI Enterprise profiles, Central CLI, AI Seats, or inside  · 2026-12-31
+  - AI coding tools · JetBrains accounts, including free accounts and active AI Pro and AI Ultimate licenses. Not included with Junie API-key authentication, legacy AI Enterprise profiles, Central CLI, AI Seats, or inside  · ongoing
 - **Keenable · Keenable AI Startups program** — <https://that.promo/keenable-ai-startups-program>
   - Data and search APIs · $5,000 · Application-based. Startups backed by Accel and Conviction; AI teams building something ambitious with less than $50M funding; friends and partners of Keenable. · ongoing
 - **Keenable · Keenable free search API key** — <https://that.promo/keenable-free-search-api>
@@ -1844,7 +1871,7 @@
 - **Mozilla Tabstack · Tabstack 10,000 free credits** — <https://that.promo/mozilla-tabstack-free-credits>
   - Data and search APIs · Anyone who creates a new Tabstack account. No credit card is required. · ongoing
 - **NERDCONF · Merry Shipmas: $100 OpenAI API credits** — <https://that.promo/nerdconf-merry-shipmas-openai-credits>
-  - Hackathons · The San Francisco, New York, Bengaluru and London Luma pages say every builder who joins gets $100 in OpenAI API credits. The online Luma page does not list that credit. The San Francisco and London p · ongoing
+  - Hackathons · Builders who complete onboarding and pick a challenge in app.merryshipmas.com. Registration is subject to host approval on the San Francisco and London Luma pages. The OpenAI credit amount is not stat · ongoing
 - **Nango · Nango Free plan** — <https://that.promo/nango-free-plan>
   - Dev tools · Anyone who signs up; no funding or other eligibility restrictions are stated · ongoing
 - **New Relic · New Relic for Startups** — <https://that.promo/new-relic-for-startups>
@@ -1941,7 +1968,7 @@
 - **亚马逊免费鸡（AWS 免费 200 刀 Lightsail 5 刀+15 刀/月）** — <https://www.v2ex.com/t/1263432>
   - ![sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp](https://cdn.nodeimage.com/i/sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp) ![zZUrzQjX5EvxM4wTR4UJl6CXxnBxNQcW.webp](https://cdn.nodeimage.com/i/zZUrzQjX5EvxM4wTR4UJl6C
 - **开了个 AI / VPS 羊毛 Telegram 频道，只推实测过的免费额度** — <https://www.v2ex.com/t/1261740>
-  - 整理了一个羊毛频道，主要推 AI 免费额度、VPS 优惠、免费节点，每条都写清门槛和坑。 https://t.me/geekwo_deals 最近几条： - Packet Token Factory 限免到 12 月 16 号，DeepSeek V4.1 Flash 免费调 - 天翼 10 亿 token 的 Xing4.1 券，12 月 15 号前可领 - Daytona + E2B 免绑卡共 
+  - 整理了一个羊毛频道，主要推 AI 免费额度、VPS 优惠、免费节点，每条都写清门槛和坑。 https://t.me/geekwo_deals 最近几条： - Packet Token Factory 限免到 12 月 16 号，DeepSeek V4.1 Flash 免费调 - 天翼 10 亿 token 的 Xing4.1 券，12 月 15 号前可领 - Daytona + E2B 免绑卡共
 - **支付宝黄金活动（领 18、15 无门槛红包）** — <https://www.v2ex.com/t/1258227>
   - 搜黄金点进去做任务就可以领了，只做开户得 18 元和买一笔 820 元黄金得 15 元（可以买入后立马赎回，手续费 3 元，折算得到 12）。一万元的看情况弄 ![](https://i.imgur.com/JI1z5m4.png)
 - **深圳中行微信立减金，数字人民币支付 1 元抽取 2-288 借记卡微信立减金，现在好像最低 40.01-20** — <https://www.v2ex.com/t/1260237>

@@ -2,66 +2,140 @@
   "taofai": {
     "type": "taofai",
     "url": "https://taofai.com/data.json",
-    "categories": ["gpu", "api"]
+    "categories": [
+      "gpu",
+      "api"
+    ]
   },
   "v2ex_deals": {
     "type": "json_items",
     "url": "https://www.v2ex.com/api/topics/show.json?node_name=deals",
     "path": "",
     "id_prefix": "v2ex:",
-    "title": ["title"],
-    "detail": ["content"],
+    "title": [
+      "title"
+    ],
+    "detail": [
+      "content"
+    ],
     "url_field": "url",
-    "max": 20
+    "max": 20,
+    "strip_html": true
+  },
+  "freecloud": {
+    "type": "freecloud",
+    "url": "https://raw.githubusercontent.com/AIPMAndy/FreeCloud/main/data/offers.json"
   },
   "kj_free_ai_tokens": {
     "type": "json_items",
     "url": "https://raw.githubusercontent.com/KJAI123/free-ai-tokens/main/deals.json",
     "path": "",
     "id_prefix": "kj:",
-    "title": ["provider", "value"],
-    "detail": ["region", "type", "verify_status", "verified_at", "rule"],
+    "title": [
+      "provider",
+      "value"
+    ],
+    "detail": [
+      "region",
+      "type",
+      "verify_status",
+      "verified_at",
+      "rule"
+    ],
     "url_field": "url",
-    "keywords": ["免费", "额度", "试用", "赠送", "free", "credit", "trial"],
+    "keywords": [
+      "免费",
+      "额度",
+      "试用",
+      "赠送",
+      "free",
+      "credit",
+      "trial"
+    ],
     "max": 80
   },
   "aliyun_free": {
     "type": "html_keywords",
     "id": "aliyun-free",
     "url": "https://free.aliyun.com/",
-    "keywords": ["免费试用", "免费", "GPU", "A10", "PAI", "新用户", "元/月", "代金券"]
+    "keywords": [
+      "免费试用",
+      "免费",
+      "GPU",
+      "A10",
+      "PAI",
+      "新用户",
+      "元/月",
+      "代金券"
+    ]
   },
   "tencent_free": {
     "type": "html_keywords",
     "id": "tencent-free",
     "url": "https://cloud.tencent.com/act/pro/free",
-    "keywords": ["免费", "GPU", "T4", "试用", "代金券", "元"]
+    "keywords": [
+      "免费",
+      "GPU",
+      "T4",
+      "试用",
+      "代金券",
+      "元"
+    ]
   },
   "huawei_activity": {
     "type": "html_keywords",
     "id": "huawei-activity",
     "url": "https://activity.huaweicloud.com/",
-    "keywords": ["免费", "试用", "GPU", "昇腾", "ModelArts", "代金券"]
+    "keywords": [
+      "免费",
+      "试用",
+      "GPU",
+      "昇腾",
+      "ModelArts",
+      "代金券"
+    ]
   },
   "volcengine": {
     "type": "html_keywords",
     "id": "volcengine",
     "url": "https://www.volcengine.com/activity",
-    "keywords": ["免费", "GPU", "T4", "方舟", "代金券"],
+    "keywords": [
+      "免费",
+      "GPU",
+      "T4",
+      "方舟",
+      "代金券"
+    ],
     "note": "整页 JS 渲染，纯 HTTP 经常抓空；抓到就报"
   },
   "ithome_deals": {
     "type": "rss_items",
     "id_prefix": "ithome:",
     "url": "https://www.ithome.com/rss/",
-    "keywords": ["免费", "优惠", "限免", "额度", "算力", "GPU", "降价", "赠送"],
+    "keywords": [
+      "免费",
+      "优惠",
+      "限免",
+      "额度",
+      "算力",
+      "GPU",
+      "降价",
+      "赠送"
+    ],
     "max": 30
   },
   "qbitai": {
     "type": "rss_items",
     "id_prefix": "qbitai:",
     "url": "https://www.qbitai.com/feed",
-    "keywords": ["免费", "开源", "降价", "额度", "算力", "试用"],
+    "keywords": [
+      "免费",
+      "开源",
+      "降价",
+      "额度",
+      "算力",
+      "试用"
+    ],
     "max": 20
   },
   "modelscope_events": {
@@ -73,8 +147,16 @@
     "url": "https://that.promo/offers.json?status=live",
     "path": "offers",
     "id_prefix": "tp:",
-    "title": ["provider", "name"],
-    "detail": ["category", "headline_amount", "who_qualifies", "expiry"],
+    "title": [
+      "provider",
+      "name"
+    ],
+    "detail": [
+      "category",
+      "headline_amount",
+      "who_qualifies",
+      "expiry"
+    ],
     "url_field": "url",
     "max": 80
   },
@@ -83,8 +165,15 @@
     "url": "https://perq.sh/api/offers.json",
     "path": "offers",
     "id_prefix": "perq:",
-    "title": ["vendor", "offer_type"],
-    "detail": ["credit_value", "eligibility", "last_verified"],
+    "title": [
+      "vendor",
+      "offer_type"
+    ],
+    "detail": [
+      "credit_value",
+      "eligibility",
+      "last_verified"
+    ],
     "url_field": "source_url",
     "max": 80
   },
@@ -93,8 +182,16 @@
     "url": "https://aifree.dev/data/offers.json",
     "path": "offers",
     "id_prefix": "aifree:",
-    "title": ["provider", "name"],
-    "detail": ["headline", "whatYouGet", "theCatch", "expiryDate"],
+    "title": [
+      "provider",
+      "name"
+    ],
+    "detail": [
+      "headline",
+      "whatYouGet",
+      "theCatch",
+      "expiryDate"
+    ],
     "url_field": "url",
     "max": 80
   },
@@ -103,8 +200,17 @@
     "url": "https://aiymao.com/data/offers.json",
     "path": "offers",
     "id_prefix": "aiymao:",
-    "title": ["provider", "name"],
-    "detail": ["plan_type", "benefit", "card_required", "regions", "expires_on"],
+    "title": [
+      "provider",
+      "name"
+    ],
+    "detail": [
+      "plan_type",
+      "benefit",
+      "card_required",
+      "regions",
+      "expires_on"
+    ],
     "url_field": "official_url",
     "max": 80
   },
@@ -113,8 +219,16 @@
     "url": "https://eggx.wehuman.top/api/v1/offers.json",
     "path": "data",
     "id_prefix": "eggx:",
-    "title": ["provider", "name"],
-    "detail": ["description", "limits", "caveat", "lastVerified"],
+    "title": [
+      "provider",
+      "name"
+    ],
+    "detail": [
+      "description",
+      "limits",
+      "caveat",
+      "lastVerified"
+    ],
     "url_field": "actionUrl",
     "max": 40
   },
@@ -123,8 +237,16 @@
     "url": "https://openperks.fru.dev/api/offers",
     "path": "offers",
     "id_prefix": "op:",
-    "title": ["vendor", "product"],
-    "detail": ["headline", "creditsUsd", "eligibility", "nextDate"],
+    "title": [
+      "vendor",
+      "product"
+    ],
+    "detail": [
+      "headline",
+      "creditsUsd",
+      "eligibility",
+      "nextDate"
+    ],
     "url_field": "signupUrl",
     "max": 60
   },
@@ -133,8 +255,16 @@
     "url": "https://freellmapihub.com/api/v1/providers.json",
     "path": "providers",
     "id_prefix": "flh:",
-    "title": ["name", "category"],
-    "detail": ["free_type", "free_tier", "rate_limits", "card_required"],
+    "title": [
+      "name",
+      "category"
+    ],
+    "detail": [
+      "free_type",
+      "free_tier",
+      "rate_limits",
+      "card_required"
+    ],
     "url_field": "models_url",
     "max": 95
   },
@@ -143,8 +273,13 @@
     "url": "https://freellmapihub.com/api/v1/free-gpu.json",
     "path": "entries",
     "id_prefix": "flhgpu:",
-    "title": ["name", "kind"],
-    "detail": ["claims"],
+    "title": [
+      "name",
+      "kind"
+    ],
+    "detail": [
+      "claims"
+    ],
     "url_field": "url",
     "max": 20
   },
@@ -153,8 +288,14 @@
     "url": "https://freellmapihub.com/api/v1/programs.json",
     "path": "startups",
     "id_prefix": "flhprog:",
-    "title": ["name"],
-    "detail": ["what", "funds", "who"],
+    "title": [
+      "name"
+    ],
+    "detail": [
+      "what",
+      "funds",
+      "who"
+    ],
     "url_field": "url",
     "max": 30
   },
@@ -176,7 +317,14 @@
     "type": "rss_items",
     "id_prefix": "ph:",
     "url": "https://www.producthunt.com/feed",
-    "keywords": ["free", "credit", "gpu", "api", "deal", "discount"],
+    "keywords": [
+      "free",
+      "credit",
+      "gpu",
+      "api",
+      "deal",
+      "discount"
+    ],
     "max": 15
   },
   "hn_free": {
@@ -184,11 +332,26 @@
     "url": "https://hn.algolia.com/api/v1/search_by_date?query=free%20tier%20OR%20free%20credits%20OR%20free%20GPU&tags=story&hitsPerPage=40",
     "path": "hits",
     "id_prefix": "hn:",
-    "title": ["title"],
-    "detail": ["points", "num_comments", "created_at"],
+    "title": [
+      "title"
+    ],
+    "detail": [
+      "points",
+      "num_comments",
+      "created_at"
+    ],
     "url_template": "https://news.ycombinator.com/item?id={objectID}",
-    "url_fields": ["objectID"],
-    "keywords": ["free", "credit", "gpu", "tier", "giveaway", "promo"],
+    "url_fields": [
+      "objectID"
+    ],
+    "keywords": [
+      "free",
+      "credit",
+      "gpu",
+      "tier",
+      "giveaway",
+      "promo"
+    ],
     "max": 30
   },
   "hf_strata": {

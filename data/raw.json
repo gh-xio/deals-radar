@@ -1,6 +1,6 @@
 {
- "count": 939,
- "generated": "2026-12-10 13:47",
+ "count": 951,
+ "generated": "2026-12-10 14:04",
  "items": {
   "aifree:024c5b4e948e543a": {
    "detail": "One-time $1 signup credit on Browser Use's browser-automation platform · One-time $1 in credits for eligible signups (Google, GitHub, or Microsoft), no card required, credits never expire. Concurrency starts at 10 sessions and scales with lifetime spend. · Agents bill model tokens plus a 20% service",
@@ -1353,6 +1353,76 @@
    "title": "Zed Industries · Zed",
    "url": "https://zed.dev/download"
   },
+  "fc:aliyun-agent": {
+   "detail": "¥68 · 轻量服务器与 Token Plan 组合，适合搭建自己的常驻 AI 助手。 · 组合购起价；机型、地域与套餐以会场可选项为准。 · 状态 verified · 核验 2026-12-10",
+   "sig": "e92dbaa374dbd614",
+   "source": "freecloud",
+   "title": "aliyun · OpenClaw / Hermes 云端部署",
+   "url": "https://www.aliyun.com/activity/ecs/clawdbot"
+  },
+  "fc:aliyun-meoo": {
+   "detail": "¥39 · 通过自然语言创作前后端应用，适合快速验证产品想法。 · 个人进阶版；价格来自官方会场，套餐权益以购买页为准。 · 状态 verified · 核验 2026-12-10",
+   "sig": "6e50ae73d9abf8b0",
+   "source": "freecloud",
+   "title": "aliyun · 秒悟 Pro 个人进阶版",
+   "url": "https://www.aliyun.com/minisite/goods"
+  },
+  "fc:aliyun-office": {
+   "detail": "¥29.9 · 围绕研究、文档与任务执行的 AI 办公订阅。 · 会场宣传起价；个人版和企业版的权益与计费不同。 · 状态 stale · 核验 2026-11-28",
+   "sig": "47424e781fa2c6c0",
+   "source": "freecloud",
+   "title": "aliyun · 千问办公活动套餐",
+   "url": "https://www.aliyun.com/benefit"
+  },
+  "fc:aliyun-qoder": {
+   "detail": "¥19.9 · 从代码补全到项目任务，探索 AI 编程工具的活动套餐。 · 会场宣传起价；订阅周期和适用套餐请在活动页选择。 · 状态 stale · 核验 2026-11-27",
+   "sig": "bbcafda1fc115b97",
+   "source": "freecloud",
+   "title": "aliyun · Qoder AI 编程优惠",
+   "url": "https://www.aliyun.com/benefit"
+  },
+  "fc:experiential-labs-free": {
+   "detail": "100 万 token / 天 · 通过 API 批量做摘要、分类和打标签，免费模型共享每日额度。 · GPT-6 Luna、DeepSeek V4.1 Flash 和 Clef 共享每天 100 万输入与输出 token，每日 UTC 00:00 重置。验证支付卡时临时扣款 $1，随后退回。 · 状态 stale · 核验 2026-12-07",
+   "sig": "cba99be655291bd8",
+   "source": "freecloud",
+   "title": "experiential-labs · Experiential Labs 免费模型 API",
+   "url": "https://www.experientiallabs.ai/pricing"
+  },
+  "fc:hoody-free": {
+   "detail": "免费 · 最多 3 个 Linux 环境，适合网站预览和轻量采集。 · 每人一份免费配额，免绑卡。最多 3 个 Linux 环境共享 2 核 CPU、3 GB 内存和 20 GB 存储。开通视账号资格与可用容量而定。 · 状态 verified · 核验 2026-12-10",
+   "sig": "a2f0f3a5653a2965",
+   "source": "freecloud",
+   "title": "hoody · Hoody 免费 Linux 环境",
+   "url": "https://hoody.com/pricing/"
+  },
+  "fc:tencent-agent": {
+   "detail": "¥38 · 面向 AI Agent 的云服务器，新客年度入门配置。 · 限新客；进入腾讯云会场选择对应机型、地域与库存。 · 状态 verified · 核验 2026-12-10",
+   "sig": "e3b5f0bd84ac094d",
+   "source": "freecloud",
+   "title": "tencent · Lighthouse Agent 4 核 4G",
+   "url": "https://cloud.tencent.com/act"
+  },
+  "fc:tencent-server": {
+   "detail": "¥109 · 适合个人网站、小型应用与海外业务的轻量云主机。 · 新用户起价；进入服务器专区核对地域、带宽与购买条件。 · 状态 verified · 核验 2026-12-10",
+   "sig": "46c4036f02139519",
+   "source": "freecloud",
+   "title": "tencent · 腾讯云轻量应用服务器",
+   "url": "https://cloud.tencent.com/act"
+  },
+  "fc:tencent-token": {
+   "detail": "¥28 · 多款国产大模型组合订阅，用于 Agent 与编程工具。 · 会场宣传起价；模型、积分和订阅条件请查看当前套餐。 · 状态 verified · 核验 2026-12-10",
+   "sig": "f36653a0ceff8a2f",
+   "source": "freecloud",
+   "title": "tencent · 腾讯云 Token Plan",
+   "url": "https://cloud.tencent.com/act"
+  },
+  "fc:workbuddy": {
+   "detail": "双倍 Credits · 用 AI 完成文档、表格与日常工作，查看最新订阅活动。 · 新购、续费、扩容赠送积分的具体范围以官方活动说明为准。 · 状态 verified · 核验 2026-12-10",
+   "sig": "09dfdf75d87b164d",
+   "source": "freecloud",
+   "title": "tencent · WorkBuddy AI 办公",
+   "url": "https://cloud.tencent.com/product/workbuddy"
+  },
   "flh:022e021494b4f1e1": {
    "detail": "renewing-quota · Free plan: 1M input plus output tokens a day shared across GPT-6 Luna, DeepSeek V4.1 Flash and the Clef decision endpoint, at no per-token charge, after a $1 card verification that is refunded · Free core models: 10 requests/min and 250K tokens/min, 1M tokens/day shared, reset 00:00",
    "sig": "973993a6599fcff6",
@@ -2243,8 +2313,8 @@
    "url": "https://huggingface.co/strata-engine/Ling-3.2-Air-Strata"
   },
   "hf:strata-engine/Qwen4-35B-A3B-Strata": {
-   "detail": "likes 768 · downloads 1178393 · created 2026-12-04T05:44:10.000Z · text-generation",
-   "sig": "bc9ef8997175b4dd",
+   "detail": "likes 769 · downloads 1178393 · created 2026-12-04T05:44:10.000Z · text-generation",
+   "sig": "50fa066397c3a749",
    "source": "hf_strata",
    "title": "strata-engine/Qwen4-35B-A3B-Strata",
    "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
@@ -2264,8 +2334,8 @@
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-FP8"
   },
   "hf:unsloth/Qwen4-35B-A3B-GGUF": {
-   "detail": "likes 3059 · downloads 19657794 · created 2026-12-03T04:11:31.000Z · image-text-to-text",
-   "sig": "011fb420a61a4a34",
+   "detail": "likes 3062 · downloads 19657794 · created 2026-12-03T04:11:31.000Z · image-text-to-text",
+   "sig": "832be496b20c8eed",
    "source": "hf_strata",
    "title": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
@@ -2360,6 +2430,13 @@
    "source": "huawei_activity",
    "title": "提供免费备案服务",
    "url": "https://activity.huaweicloud.com/"
+  },
+  "ithome:1b12d8ffab47ac38": {
+   "detail": "<p style=\"text-align: left;\" data-vmark=\"521b\">追觅守护家 1.0 洗地机日常售价为 1044.44 元，支持 28000Pa 飓风吸 +95℃ 高温洗烘 +180° 恒动平躺。</p><p style=\"text-align: left;\" data-vmark=\"c9e8\">今日京东换新补贴立减 141 元，叠加 9 折优惠券（<a href=\"https://u.jd.com/mO7tkwK\" target=\"_blank\" data-wapurl=\"https:",
+   "sig": "ad8ab007a91ead84",
+   "source": "ithome_deals",
+   "title": "95℃ 高温洗烘 +180° 平躺：追觅守护家 1.0 洗地机 799 元清仓（15 天免费试用）",
+   "url": "https://www.ithome.com/1/039/758.htm"
   },
   "ithome:387b49e634c52280": {
    "detail": "<p data-vmark=\"c97a\">IT之家 12 月 10 日消息，联想 (Lenovo) 拯救者 Y700 五代平板电脑《燕云十六声》定制版现已开售。</p><p data-vmark=\"e4ed\">其提供 12GB + 256GB / 16GB + 512GB 两个版本，<strong>国补到手价分别为 3,999 元和 4,999 元</strong>，另可叠加教育优惠、电商平台会员福利。</p><p data-vmark=\"10ba\" style=\"text-align: center;\"><img",
@@ -4153,6 +4230,13 @@
    "title": "Slatebox",
    "url": "tag:www.producthunt.com,2005:Post/1339343"
   },
+  "ph:f0b17196341ec35b": {
+   "detail": "<p> Your 100% free, unlimited personal AI assistant </p> <p> <a href=\"https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https:/",
+   "sig": "1c66e078a50042e2",
+   "source": "producthunt",
+   "title": "Buffy by Freebuff",
+   "url": "tag:www.producthunt.com,2005:Post/1344231"
+  },
   "qbitai:4b6d78ced8e3e796": {
    "detail": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
    "sig": "510ebd88a9dce92f",
@@ -4187,6 +4271,13 @@
    "source": "slickdeals_gpu",
    "title": "Apple MacBook Pro: 14\", M5, 16GB RAM, 1TB SSD $1649",
    "url": "https://slickdeals.net/f/20508258-apple-macbook-pro-14-m5-16gb-ram-1tb-ssd-1649?utm_source=rss&utm_content=def&utm_medium=RSS2"
+  },
+  "sd:277376975c5d0b45": {
+   "detail": "Don’t know when this started or how much longer it is good for but I just signed up about 4 hours ago with promo code IRRAQ4KT. My current subscription expires in 3 days so I used a different email...",
+   "sig": "ef58e1798d18dab9",
+   "source": "slickdeals_gpu",
+   "title": "Fox One $99 a year for new and returning subscribers",
+   "url": "https://slickdeals.net/f/20508351-fox-one-99-a-year-for-new-and-returning-subscribers?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   "sd:2a0e151182cf6c1c": {
    "detail": "adidas men Response Shoes (2 Colors) *$30.00* Apply code *FLASH50SALE* at checkout. Free shipping. _Available_ * Cloud White / Core Black / Cloud White [ebay.com] * Core Black / Cloud...",
@@ -4243,13 +4334,6 @@
    "source": "slickdeals_gpu",
    "title": "HARYMOR Smart Bird Feeder with 2K HD Camera - $69.29",
    "url": "https://slickdeals.net/f/20505615-harymor-smart-bird-feeder-with-2k-hd-camera-69-29?utm_source=rss&utm_content=def&utm_medium=RSS2"
-  },
-  "sd:99cb82631c005ae1": {
-   "detail": "LAMTTO-Store via Amazon [amazon.com] has *LAMTTO Wireless CarPlay Adapter for iPhone w/ Google Play, Gemini AI, 4GB RAM & 32GB Storage* on sale for $119.99 - $20 off when you 'clip' the coupon on...",
-   "sig": "c43a44850ed5e6f1",
-   "source": "slickdeals_gpu",
-   "title": "LAMTTO Wireless CarPlay Adapter for iPhone w/ Google Play, Gemini AI, 4GB RAM & 32GB Storage $61.19 + Free Shipping",
-   "url": "https://slickdeals.net/f/20504901-lamtto-wireless-carplay-adapter-for-iphone-w-google-play-gemini-ai-4gb-ram-32gb-storage-61-19-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   "sd:9dee8f7ea38902e8": {
    "detail": "Price matches the recent popular FP deal. https://www.costco.com/p/-/mac-mi...4000225178",
@@ -5946,8 +6030,8 @@
    "url": "https://cloud.tencent.com/act/pro/free"
   },
   "tp:021691bd9106a5d8": {
-   "detail": "AI coding tools · JetBrains accounts, including free accounts and active AI Pro and AI Ultimate licenses. Not included with Junie API-key authentication, legacy AI Enterprise profiles, Central CLI, AI Seats, or inside  · 2026-12-31",
-   "sig": "9508fccf6c4362c4",
+   "detail": "AI coding tools · JetBrains accounts, including free accounts and active AI Pro and AI Ultimate licenses. Not included with Junie API-key authentication, legacy AI Enterprise profiles, Central CLI, AI Seats, or inside  · ongoing",
+   "sig": "8e7eaa111af3d648",
    "source": "that_promo",
    "title": "JetBrains · Junie Lite free tier",
    "url": "https://that.promo/jetbrains-junie-lite-free"
@@ -6485,8 +6569,8 @@
    "url": "https://that.promo/scaledown-free-tokens"
   },
   "tp:fcfc30e3294a65e8": {
-   "detail": "Hackathons · The San Francisco, New York, Bengaluru and London Luma pages say every builder who joins gets $100 in OpenAI API credits. The online Luma page does not list that credit. The San Francisco and London p · ongoing",
-   "sig": "99ec689f55ea52c4",
+   "detail": "Hackathons · Builders who complete onboarding and pick a challenge in app.merryshipmas.com. Registration is subject to host approval on the San Francisco and London Luma pages. The OpenAI credit amount is not stat · ongoing",
+   "sig": "b6ee16d4ffced03e",
    "source": "that_promo",
    "title": "NERDCONF · Merry Shipmas: $100 OpenAI API credits",
    "url": "https://that.promo/nerdconf-merry-shipmas-openai-credits"
@@ -6527,8 +6611,8 @@
    "url": "https://www.v2ex.com/t/1260237"
   },
   "v2ex:1261740": {
-   "detail": "整理了一个羊毛频道，主要推 AI 免费额度、VPS 优惠、免费节点，每条都写清门槛和坑。 https://t.me/geekwo_deals 最近几条： - Packet Token Factory 限免到 12 月 16 号，DeepSeek V4.1 Flash 免费调 - 天翼 10 亿 token 的 Xing4.1 券，12 月 15 号前可领 - Daytona + E2B 免绑卡共 ",
-   "sig": "fbd44fb2ce51cc37",
+   "detail": "整理了一个羊毛频道，主要推 AI 免费额度、VPS 优惠、免费节点，每条都写清门槛和坑。 https://t.me/geekwo_deals 最近几条： - Packet Token Factory 限免到 12 月 16 号，DeepSeek V4.1 Flash 免费调 - 天翼 10 亿 token 的 Xing4.1 券，12 月 15 号前可领 - Daytona + E2B 免绑卡共",
+   "sig": "dd2dd171052bb2f0",
    "source": "v2ex_deals",
    "title": "开了个 AI / VPS 羊毛 Telegram 频道，只推实测过的免费额度",
    "url": "https://www.v2ex.com/t/1261740"

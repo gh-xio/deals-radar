@@ -282,6 +282,8 @@ def src_json_items(cfg: dict) -> dict:
         if not title:
             continue
         detail = " · ".join(t for t in (_flat(_field(row, k)) for k in detail_keys) if t)
+        if cfg.get("strip_html"):
+            detail = squash(htmlmod.unescape(_TAG.sub(" ", detail)), 300)
         blob = (title + " " + detail).lower()
         if keywords and not any(k in blob for k in keywords):
             continue
@@ -345,6 +347,38 @@ def src_rss_items(cfg: dict) -> dict:
     return out
 
 
+def src_freecloud(cfg: dict) -> dict:
+    """FreeCloud（AIPMAndy）：国内大厂优惠结构化数据，offers + sources 关联出链接。"""
+    data = json.loads(http_get(cfg['url']))
+    pages = {}
+    for src in data.get('sources') or []:
+        if isinstance(src, dict):
+            pages[src.get('id')] = src.get('url') or src.get('resolvedUrl') or ''
+    out = {}
+    for offer in data.get('offers') or []:
+        if not isinstance(offer, dict):
+            continue
+        title = ' · '.join(t for t in (_flat(offer.get('provider')), _flat(offer.get('title'))) if t)
+        if not title:
+            continue
+        bits = [_flat(offer.get('priceLabel')), _flat(offer.get('description')), _flat(offer.get('detail'))]
+        status = _flat(offer.get('status'))
+        if status:
+            bits.append('状态 ' + status)
+        verified = _flat(offer.get('verifiedAt'))
+        if verified:
+            bits.append('核验 ' + verified[:10])
+        detail = ' · '.join(b for b in bits if b)
+        key = 'fc:' + str(offer.get('id') or sig(title))
+        out[key] = {
+            'title': title,
+            'detail': detail[:300],
+            'url': pages.get(offer.get('sourceId')) or '',
+            'sig': sig(title + '|' + detail + '|' + _flat(offer.get('amount'))),
+        }
+    return out
+
+
 ADAPTERS = {
     "taofai": src_taofai,
     "modelscope_events": src_modelscope_events,
@@ -354,6 +388,7 @@ ADAPTERS = {
     "html_keywords": src_html_keywords,
     "json_items": src_json_items,
     "rss_items": src_rss_items,
+    "freecloud": src_freecloud,
 }
 
 
@@ -567,7 +602,7 @@ def main() -> int:
         added, changed, gone = [], [], []
     else:
         added, removed, changed_raw = diff_state(old_state, fresh)
-        gone = removed
+        gone = [v for _, v in removed]  # 归一成 item dict，render/call_llm 都按字段读
         changed = []
         for key, prev, cur in changed_raw:
             row = dict(cur)
