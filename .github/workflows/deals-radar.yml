@@ -1,0 +1,70 @@
+name: deals-radar
+
+on:
+  schedule:
+    - cron: "30 0 * * *"        # UTC 00:30 = 北京 08:30
+  workflow_dispatch:
+    inputs:
+      bootstrap:
+        description: "只建基线，不报新增（第一次跑建议勾上）"
+        type: boolean
+        default: false
+
+concurrency:
+  group: deals-radar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run radar
+        env:
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || 'agnes-3.0-flash' }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.bootstrap }}" = "true" ]; then ARGS="--bootstrap"; fi
+          python scripts/deals_radar.py $ARGS
+
+      - name: Commit
+        run: |
+          git config user.name  "deals-radar[bot]"
+          git config user.email "deals-radar@users.noreply.github.com"
+          git add DIGEST.md data/ sources.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "chore(radar): $(date -u +%F)"
+          git push
+
+      - name: Open issue when something changed
+        if: env.NEW_COUNT != '0' && env.NEW_COUNT != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "免费算力情报 $(date -u +%F)（$NEW_COUNT 条）" \
+            --body-file data/new.md || true
+
+      - name: Keep digest as artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest
+          path: |
+            DIGEST.md
+            data/new.md
+          if-no-files-found: ignore

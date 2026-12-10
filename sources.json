@@ -1,0 +1,56 @@
+{
+  "taofai": {
+    "type": "taofai",
+    "url": "https://taofai.com/data.json",
+    "categories": ["gpu", "api"]
+  },
+  "modelscope_events": {
+    "type": "modelscope_events",
+    "url": "https://modelscope.cn/events"
+  },
+  "hf_strata": {
+    "type": "hf_models",
+    "urls": [
+      "https://huggingface.co/api/models?author=strata-engine&sort=createdAt&direction=-1&limit=20",
+      "https://huggingface.co/api/models?author=unsloth&search=Qwen4&limit=10"
+    ]
+  },
+  "openrouter_free": {
+    "type": "openrouter_free",
+    "url": "https://openrouter.ai/api/v1/models"
+  },
+  "github_releases": {
+    "type": "github_releases",
+    "repos": [
+      "Niko1221/Strata",
+      "jesdga95/basalt",
+      "ggml-org/llama.cpp",
+      "unslothai/unsloth"
+    ]
+  },
+  "aliyun_free": {
+    "type": "html_keywords",
+    "id": "aliyun-free",
+    "url": "https://free.aliyun.com/",
+    "keywords": ["免费试用", "GPU", "A10", "PAI", "新用户"]
+  },
+  "tencent_free": {
+    "type": "html_keywords",
+    "id": "tencent-free",
+    "url": "https://cloud.tencent.com/act/free",
+    "keywords": ["免费", "GPU", "T4", "试用"]
+  },
+  "huawei_activity": {
+    "type": "html_keywords",
+    "id": "huawei-activity",
+    "url": "https://activity.huaweicloud.com/",
+    "keywords": ["免费", "试用", "GPU", "昇腾", "ModelArts"]
+  },
+  "volcengine": {
+    "type": "html_keywords",
+    "id": "volcengine",
+    "url": "https://www.volcengine.com/activity",
+    "keywords": ["免费", "GPU", "T4", "方舟"],
+    "note": "整页 JS 渲染，纯 HTTP 基本抓不到正文；要么上 Playwright，要么先忽略这个源"
+  }
+}
