@@ -1,6 +1,6 @@
 {
- "count": 956,
- "generated": "2026-12-11 23:34",
+ "count": 958,
+ "generated": "2026-12-12 22:58",
  "items": {
   "aifree:024c5b4e948e543a": {
    "detail": "One-time $1 signup credit on Browser Use's browser-automation platform · One-time $1 in credits for eligible signups (Google, GitHub, or Microsoft), no card required, credits never expire. Concurrency starts at 10 sessions and scales with lifetime spend. · Agents bill model tokens plus a 20% service",
@@ -1347,15 +1347,15 @@
    "url": "https://zed.dev/download"
   },
   "fc:aliyun-agent": {
-   "detail": "¥68 · 轻量服务器与 Token Plan 组合，适合搭建自己的常驻 AI 助手。 · 组合购起价；机型、地域与套餐以会场可选项为准。 · 状态 verified · 核验 2026-12-11",
-   "sig": "bc0613a8c816646d",
+   "detail": "¥68 · 轻量服务器与 Token Plan 组合，适合搭建自己的常驻 AI 助手。 · 组合购起价；机型、地域与套餐以会场可选项为准。 · 状态 verified · 核验 2026-12-12",
+   "sig": "56139ceeacae4c53",
    "source": "freecloud",
    "title": "aliyun · OpenClaw / Hermes 云端部署",
    "url": "https://www.aliyun.com/activity/ecs/clawdbot"
   },
   "fc:aliyun-meoo": {
-   "detail": "¥39 · 通过自然语言创作前后端应用，适合快速验证产品想法。 · 个人进阶版；价格来自官方会场，套餐权益以购买页为准。 · 状态 verified · 核验 2026-12-11",
-   "sig": "b82678942eb06a43",
+   "detail": "¥39 · 通过自然语言创作前后端应用，适合快速验证产品想法。 · 个人进阶版；价格来自官方会场，套餐权益以购买页为准。 · 状态 verified · 核验 2026-12-12",
+   "sig": "2ad1b74798019e67",
    "source": "freecloud",
    "title": "aliyun · 秒悟 Pro 个人进阶版",
    "url": "https://www.aliyun.com/minisite/goods"
@@ -1382,18 +1382,25 @@
    "url": "https://www.experientiallabs.ai/pricing"
   },
   "fc:hoody-free": {
-   "detail": "免费 · 最多 3 个 Linux 环境，适合网站预览和轻量采集。 · 每人一份免费配额，免绑卡。最多 3 个 Linux 环境共享 2 核 CPU、3 GB 内存和 20 GB 存储。开通视账号资格与可用容量而定。 · 状态 verified · 核验 2026-12-11",
-   "sig": "f5ed6368e3c85b2a",
+   "detail": "免费 · 最多 3 个 Linux 环境，适合网站预览和轻量采集。 · 每人一份免费配额，免绑卡。最多 3 个 Linux 环境共享 2 核 CPU、3 GB 内存和 20 GB 存储。开通视账号资格与可用容量而定。 · 状态 verified · 核验 2026-12-12",
+   "sig": "8750193830249e2b",
    "source": "freecloud",
    "title": "hoody · Hoody 免费 Linux 环境",
    "url": "https://hoody.com/pricing/"
   },
   "fc:tencent-agent": {
-   "detail": "¥38 · 面向 AI Agent 的云服务器，新客年度入门配置。 · 限新客；进入腾讯云会场选择对应机型、地域与库存。 · 状态 verified · 核验 2026-12-11",
-   "sig": "16dab5597fde29b8",
+   "detail": "¥38 · 面向 AI Agent 的云服务器，新客年度入门配置。 · 限新客；进入腾讯云会场选择对应机型、地域与库存。 · 状态 verified · 核验 2026-12-12",
+   "sig": "898b1988f72a5a4d",
    "source": "freecloud",
    "title": "tencent · Lighthouse Agent 4 核 4G",
    "url": "https://cloud.tencent.com/act"
+  },
+  "fc:tencent-lighthouse-overseas-linux": {
+   "detail": "¥99 · 海外 2 核 Linux 限时付费优惠，活动至 12 月 30 日。12/12 实购地点为美国硅谷，当前地域和库存请登录核对。 · 12 月 12 日硅谷实购样本：Linux，2 核、2 GB 内存、40 GB 系统盘，活动档标示 20 Mbps。国内站实名认证的新老用户可参与，按活动规则限购。登录活动页，在「新老同享」选择「轻量 海外2核(Linux)」。首年报价、账号资格、可选地域、库存、续费价格及附加费用以实际结算为准。 · 状态 observed",
+   "sig": "b434f6c80f0fb503",
+   "source": "freecloud",
+   "title": "tencent · 腾讯云轻量应用服务器 · 海外 Linux",
+   "url": "https://cloud.tencent.com/act/pro/lhsale"
   },
   "fc:tencent-server": {
    "detail": "¥109 · 适合个人网站、小型应用与海外业务的轻量云主机。 · 新用户起价；进入服务器专区核对地域、带宽与购买条件。 · 状态 stale · 核验 2026-12-10",
@@ -1403,15 +1410,15 @@
    "url": "https://cloud.tencent.com/act"
   },
   "fc:tencent-token": {
-   "detail": "¥28 · 多款国产大模型组合订阅，用于 Agent 与编程工具。 · 会场宣传起价；模型、积分和订阅条件请查看当前套餐。 · 状态 verified · 核验 2026-12-11",
-   "sig": "8c80172973a45789",
+   "detail": "¥28 · 多款国产大模型组合订阅，用于 Agent 与编程工具。 · 会场宣传起价；模型、积分和订阅条件请查看当前套餐。 · 状态 verified · 核验 2026-12-12",
+   "sig": "3097f6f966792a38",
    "source": "freecloud",
    "title": "tencent · 腾讯云 Token Plan",
    "url": "https://cloud.tencent.com/act"
   },
   "fc:workbuddy": {
-   "detail": "双倍 Credits · 用 AI 完成文档、表格与日常工作，查看最新订阅活动。 · 新购、续费、扩容赠送积分的具体范围以官方活动说明为准。 · 状态 verified · 核验 2026-12-11",
-   "sig": "992efa2a1506dccc",
+   "detail": "双倍 Credits · 用 AI 完成文档、表格与日常工作，查看最新订阅活动。 · 新购、续费、扩容赠送积分的具体范围以官方活动说明为准。 · 状态 verified · 核验 2026-12-12",
+   "sig": "1f3e4dc62d988163",
    "source": "freecloud",
    "title": "tencent · WorkBuddy AI 办公",
    "url": "https://cloud.tencent.com/product/workbuddy"
@@ -2271,71 +2278,71 @@
    "url": "https://github.com/jesdga95/basalt/releases/tag/v0.7.3"
   },
   "gh:unslothai/unsloth": {
-   "detail": "2026-12-11T13:51:26Z Qwen4 GGUF training + Monitor",
-   "sig": "736ac7ae6c347f03",
+   "detail": "2026-12-12T11:04:01Z Qwen4 Fixes + Monitor",
+   "sig": "18476b2a8579bda5",
    "source": "github_releases",
-   "title": "unslothai/unsloth v0.1.933-beta",
-   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.933-beta"
+   "title": "unslothai/unsloth v0.1.934-beta",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta"
   },
   "hf:strata-engine/Hy4-Flash-Strata": {
-   "detail": "likes 118 · downloads 0 · created 2026-11-21T11:07:58.000Z · image-text-to-text",
-   "sig": "d76005dcd2509977",
+   "detail": "likes 120 · downloads 0 · created 2026-11-21T11:07:58.000Z · image-text-to-text",
+   "sig": "d8c403552de1d492",
    "source": "hf_strata",
    "title": "strata-engine/Hy4-Flash-Strata",
    "url": "https://huggingface.co/strata-engine/Hy4-Flash-Strata"
   },
   "hf:strata-engine/Inkling-2-Mini-DFlash2": {
-   "detail": "likes 18 · downloads 0 · created 2026-11-27T06:01:52.000Z ·",
-   "sig": "7184db367f86c110",
+   "detail": "likes 19 · downloads 0 · created 2026-11-27T06:01:52.000Z ·",
+   "sig": "2978a80d21596d77",
    "source": "hf_strata",
    "title": "strata-engine/Inkling-2-Mini-DFlash2",
    "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-DFlash2"
   },
   "hf:strata-engine/Inkling-2-Mini-Strata": {
-   "detail": "likes 400 · downloads 8205 · created 2026-11-21T18:46:06.000Z · image-text-to-text",
-   "sig": "a386595da025df65",
+   "detail": "likes 402 · downloads 8317 · created 2026-11-21T18:46:06.000Z · image-text-to-text",
+   "sig": "0ce7e8331f119ecb",
    "source": "hf_strata",
    "title": "strata-engine/Inkling-2-Mini-Strata",
    "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata"
   },
   "hf:strata-engine/Ling-3.2-Air-Strata": {
-   "detail": "likes 5 · downloads 0 · created 2026-12-02T16:29:22.000Z · text-generation",
-   "sig": "8b1bf803d80b4038",
+   "detail": "likes 6 · downloads 0 · created 2026-12-02T16:29:22.000Z · text-generation",
+   "sig": "7536421cdaff1e88",
    "source": "hf_strata",
    "title": "strata-engine/Ling-3.2-Air-Strata",
    "url": "https://huggingface.co/strata-engine/Ling-3.2-Air-Strata"
   },
   "hf:strata-engine/Qwen4-35B-A3B-Strata": {
-   "detail": "likes 870 · downloads 1458348 · created 2026-12-04T05:44:10.000Z · text-generation",
-   "sig": "b22ad50dc132c4d6",
+   "detail": "likes 924 · downloads 1617272 · created 2026-12-04T05:44:10.000Z · text-generation",
+   "sig": "071be64a4373faf5",
    "source": "hf_strata",
    "title": "strata-engine/Qwen4-35B-A3B-Strata",
    "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
   },
   "hf:unsloth/Qwen4-35B-A3B": {
-   "detail": "likes 39 · downloads 10028 · created 2026-12-03T13:07:13.000Z · image-text-to-text",
-   "sig": "c870e9880b08feef",
+   "detail": "likes 39 · downloads 11293 · created 2026-12-03T13:07:13.000Z · image-text-to-text",
+   "sig": "4bed21886c852f89",
    "source": "hf_strata",
    "title": "unsloth/Qwen4-35B-A3B",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B"
   },
   "hf:unsloth/Qwen4-35B-A3B-FP8": {
-   "detail": "likes 3 · downloads 1284 · created 2026-12-08T13:45:28.000Z · image-text-to-text",
-   "sig": "919a34f651ce5912",
+   "detail": "likes 3 · downloads 1729 · created 2026-12-08T13:45:28.000Z · image-text-to-text",
+   "sig": "f6bf5bd2503ca5a5",
    "source": "hf_strata",
    "title": "unsloth/Qwen4-35B-A3B-FP8",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-FP8"
   },
   "hf:unsloth/Qwen4-35B-A3B-GGUF": {
-   "detail": "likes 3348 · downloads 24144575 · created 2026-12-03T04:11:31.000Z · image-text-to-text",
-   "sig": "2500f1f073222f01",
+   "detail": "likes 3532 · downloads 26277564 · created 2026-12-03T04:11:31.000Z · image-text-to-text",
+   "sig": "de668f58297d566f",
    "source": "hf_strata",
    "title": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
   },
   "hf:unsloth/Qwen4-35B-A3B-MLX-4bit": {
-   "detail": "likes 198 · downloads 92638 · created 2026-12-03T22:29:10.000Z · image-text-to-text",
-   "sig": "a18163c025cadc2d",
+   "detail": "likes 202 · downloads 103650 · created 2026-12-03T22:29:10.000Z · image-text-to-text",
+   "sig": "b922f789b0ec94d0",
    "source": "hf_strata",
    "title": "unsloth/Qwen4-35B-A3B-MLX-4bit",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit"
@@ -2424,65 +2431,65 @@
    "title": "提供免费备案服务",
    "url": "https://activity.huaweicloud.com/"
   },
-  "ithome:2000b8ca038f4d61": {
-   "detail": "<p data-vmark=\"634d\">IT之家 12 月 11 日消息，据 C114 通信网今日报道，继年初设立算力专项办公室、数智事业部之后，业内人士透露，中国移动近期在集团层面新设“星地互联事业部”，成为<strong>三大运营商中首个</strong>在集团总部专门设立的卫星互联网独立机构。</p><p data-vmark=\"b779\">报道提到，新设立的星地互联事业部，定位是业务管理与统筹部门，<strong>统一规划集团星地融合整体业务</strong>，相当于在集团总部补上了顶层统筹的一环。</p",
-   "sig": "d4235b10ed021a9a",
+  "ithome:45bfeb167dff7c27": {
+   "detail": "<p data-vmark=\"15f2\">IT之家 12 月 12 日消息，比亚迪旗下方程豹汽车今日宣布，<strong>钛 9 批量交付正式开启</strong>。</p><p data-vmark=\"f66e\">官方同时公布了延期交付补贴：2026 年 12 月 31 日（含）前下定并锁单的用户（限非营运车主），自交车之日起，<strong>额外赠送一个月免费闪充权益</strong>。</p><p style=\"text-align: center;\" data-vmark=\"ddeb\"><img src=\"",
+   "sig": "6593ff0746b3994a",
    "source": "ithome_deals",
-   "title": "消息称中国移动成立星地互联事业部，系三大运营商首个",
-   "url": "https://www.ithome.com/1/040/589.htm"
+   "title": "27.99 万元起：比亚迪方程豹钛 9 开启批量交付，今年下定并锁单额外赠一个月免费闪充权益",
+   "url": "https://www.ithome.com/1/040/989.htm"
   },
-  "ithome:4c52392d35ab8cc4": {
-   "detail": "<p data-vmark=\"61b8\">IT之家 12 月 11 日消息，京东物流官方宣布，近日，首批京东全职骑手、快递小哥已陆续入住位于上海市徐汇区的京东“服务者之家”。<strong>这是京东在华东地区落地的首个“服务者之家”</strong>，目前对符合入住条件的京东全职骑手及快递小哥<strong>免费提供住宿</strong>，进一步降低一线服务者居住成本、实现就近安居。</p><p data-vmark=\"f1d2\">IT之家获悉，这一“服务者之家”紧邻上海南站交通枢纽，地铁 1 号线、3 号线、15",
-   "sig": "955a17554b2d35c4",
+  "ithome:f3fbbc4d791244f1": {
+   "detail": "<p data-vmark=\"0b43\">IT之家 12 月 12 日消息，郑州日产旗下纯电皮卡猎电 E6 长平货箱版已于 12 月 7 日开启预售，预售价 14.78 万元起。预售期间支付 1000 元订金可抵扣 2000 元购车款，官方同步公布 8000 元现金优惠、2 年 8 万元零息金融方案、首任非营运车主电池终身质保及赠送充电桩等权益。</p><p data-vmark=\"878e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/",
+   "sig": "fef1de6fde2b2786",
    "source": "ithome_deals",
-   "title": "首批全职骑手、快递小哥入住上海京东“服务者之家”，最多可节省 2 小时上班通勤时间",
-   "url": "https://www.ithome.com/1/040/571.htm"
+   "title": "郑州日产猎电 E6 皮卡开启预售，长平货箱版 14.78 万元起",
+   "url": "https://www.ithome.com/1/040/976.htm"
   },
   "kj:100milionseek-free-daily": {
-   "detail": "global · free_tier · stale · 2026-12-07T14:28:35+08:00 · 用可收信的邮箱注册并完成人机验证，每人只允许一个账号。按输入和输出合计扣减，失败的请求不计。每日北京时间 08:00 重置；每账号最多 5 个并发请求。",
-   "sig": "d352c87f3a16045c",
+   "detail": "global · free_tier · verified · 2026-12-12T01:36:09+08:00 · 用可收信的邮箱注册并完成人机验证，每人只允许一个账号。按输入和输出合计扣减，失败的请求不计。每日北京时间 08:00 重置；每账号最多 5 个并发请求。",
+   "sig": "80ed6d5154a8f4f9",
    "source": "kj_free_ai_tokens",
    "title": "100milionseek · 100milionseek 免费 API：每账号每天 1 亿 DeepSeek V4.1 Flash Token",
    "url": "https://100milionseek.top/signup"
   },
   "kj:aihubmix-free": {
-   "detail": "global · free_tier · verified · 2026-12-08T12:30:00+08:00 · 免费模型名单会变，调用前查看模型目录和限流",
-   "sig": "e1a893da9e651a89",
+   "detail": "global · free_tier · verified · 2026-12-12T08:57:03+08:00 · 免费模型名单会变，调用前看模型目录和各模型限流。充值前只有 10 次试用调用；一次性充值 $1 起，每日额度为 100 次请求/天、10 次/分钟、100 万 Token/天，每天重置、无有效期",
+   "sig": "e59efbe8fe2774c0",
    "source": "kj_free_ai_tokens",
-   "title": "AIHubMix · AIHubMix 有标注 Free 的模型，无需信用卡",
-   "url": "https://aihubmix.com/pricing"
+   "title": "AIHubMix · AIHubMix 免费模型目录（输入输出均 $0/百万 Token）：新账号无需信用卡、共 10 次试用调用且不过期；一次性充值 $1 后全部免费模型转为每日额度（100 次/天、10 次/分钟、100 万 Token/天，每日重置）",
+   "url": "https://aihubmix.com/models/free"
   },
   "kj:anthropic-credits": {
-   "detail": "global · warning · stale · 2026-12-08T12:30:00+08:00 · 官方定价页 12-08 原文「The Claude API has no free tier or self-serve trial, and new accounts don't include free credits」。订阅（Pro/Max/Team）自带额度只限订阅内使用，与 API 独立计费。历史记录的「新用户 API 测试额度」已不存在。",
-   "sig": "6b4c25865807b898",
+   "detail": "global · warning · verified · 2026-12-12T01:36:09+08:00 · 官方定价页 12-08 原文「The Claude API has no free tier or self-serve trial, and new accounts don't include free credits」。订阅（Pro/Max/Team）自带额度只限订阅内使用，与 API 独立计费。历史记录的「新用户 API 测试额度」已不存在。",
+   "sig": "6292dd770faf0202",
    "source": "kj_free_ai_tokens",
    "title": "Anthropic · Claude API 无免费层：官方明示新账号不含免费赠金，最低 $5 充值起步；订阅 Pro/Max/Team 的内置额度另算",
    "url": "https://platform.claude.com/docs/en/about-claude/pricing"
   },
   "kj:autodl-student": {
-   "detail": "cn · student · verified · 2026-12-07T14:47:37+08:00 · 注册后在控制台通过教育邮箱认证；无法邮箱认证可联系官方客服。单次学生认证周期1年，过期需重新认证。会员价不等于赠送GPU使用时长。",
-   "sig": "18a996715c87bc88",
+   "detail": "cn · student · verified · 2026-12-12T08:57:03+08:00 · 注册后在控制台通过教育邮箱认证；无法邮箱认证可联系官方客服。单次学生认证周期1年，过期需重新认证。会员价不等于赠送GPU使用时长。",
+   "sig": "9af19e46156d9fae",
    "source": "kj_free_ai_tokens",
    "title": "AutoDL · AutoDL注册送30天会员；学生认证享1年会员价资格",
    "url": "https://www.autodl.com/docs/student/"
   },
   "kj:azure-student": {
-   "detail": "global · student · verified · 2026-12-07T21:18:23+08:00 · 面向符合资格的全日制高校学生，仍符合资格可续期；个别服务另审",
-   "sig": "9e95d9874c0459e6",
+   "detail": "global · student · verified · 2026-12-12T03:33:15Z · 面向符合资格的全日制高校学生，仍符合资格可续期；个别服务另审",
+   "sig": "5bcfcdf3de2c2424",
    "source": "kj_free_ai_tokens",
    "title": "Azure for Students · Azure 学生计划含 $100 额度，有效期 12 个月，无需绑卡",
    "url": "https://azure.microsoft.com/en-us/free/students"
   },
   "kj:blockrun-free-models": {
-   "detail": "global · free_model · verified · 2026-12-07T12:24:25+08:00 · 无需注册、Key 或绑卡。免费模型按 IP 限速，拥堵或上游降级会影响可用性。实时免费名单目前没有 DeepSeek。",
-   "sig": "3bd27feb86d0d2f6",
+   "detail": "global · free_model · verified · 2026-12-12T08:57:03+08:00 · 无需注册、Key 或绑卡。免费模型按 IP 限速，拥堵或上游降级会影响可用性。实时免费名单目前没有 DeepSeek。",
+   "sig": "5d5a9c62f8169df0",
    "source": "kj_free_ai_tokens",
    "title": "BlockRun · BlockRun 实时目录 9 款免费模型 · 无需 Key 或钱包",
    "url": "https://blockrun.ai/free"
   },
   "kj:ccode-free-monthly": {
-   "detail": "global · free_tier · verified · 2026-12-07T12:24:25+08:00 · GitHub 登录免绑卡，限 CCode 应用。每 5 小时 $2、每周 $5、每月 $10 是同一额度的分窗限制。正在使用的模型和缓存命中率决定实际用量。",
-   "sig": "190ae69cd5b9027a",
+   "detail": "global · free_tier · verified · 2026-12-12T08:57:03+08:00 · GitHub 登录免绑卡，限 CCode 应用。每 5 小时 $2、每周 $5、每月 $10 是同一额度的分窗限制。正在使用的模型和缓存命中率决定实际用量。",
+   "sig": "0d7f91e013fc588b",
    "source": "kj_free_ai_tokens",
    "title": "CCode · CCode Free 每月 $10 共享额度 · 7 款模型",
    "url": "https://app.ccode.si/signup?plan=free"
@@ -2495,15 +2502,15 @@
    "url": "https://cerebras.ai"
   },
   "kj:cheapllm-beta-free": {
-   "detail": "global · free_tier · verified · 2026-12-09T07:20:00+08:00 · Beta 已结束。免费账号每小时 25,000 输入 + 5,000 输出 Tokens，注册取 Key，免绑卡。免费请求仅限自用。官方文档承诺的长期保底是每滚动小时至少 5,000 输入 + 1,000 输出 Tokens。超出后按量计费（2026-12-09 官方文档生效价）：输入 $0.06、缓存输入 $0.011、输出 $0.50 /百万 Tokens（12-08 及之前为 $0.05、$",
-   "sig": "d39206476ff3e718",
+   "detail": "global · free_tier · verified · 2026-12-12T08:57:03+08:00 · Beta 已结束。DeepSeek V4.1 Flash 1017 免费额度：每账号每小时 25,000 输入 + 2,000 输出 Tokens（12-12 官方文档，输出上限由 5,000 下调），注册取 Key，免绑卡；官方文档承诺的长期保底是每滚动小时至少 5,000 输入 + 1,000 输出 Tokens。qwen4-35b-a3b 免费、无每小时限制、不占上述额度。免费账号同时只能跑",
+   "sig": "fc903b43188d0523",
    "source": "kj_free_ai_tokens",
-   "title": "cheapllm.shop · cheapllm.shop 免费档：每账号每小时 25,000 输入 + 5,000 输出 Tokens，模型 DeepSeek V4.1 Flash 1017",
+   "title": "cheapllm.shop · cheapllm.shop 免费档：每账号每小时 25,000 输入 + 2,000 输出 Tokens（DeepSeek V4.1 Flash 1017）；qwen4-35b-a3b 免费且无每小时限制",
    "url": "https://cheapllm.shop/signup"
   },
   "kj:cohere-trial": {
-   "detail": "global · free_tier · stale · 2026-12-07T21:18:23+08:00 · 仅用于评估 Key。分钟限速按模型和端点区分。生产 Key 独立计费，部分新 Chat 模型在生产 Key 下仍有月限。",
-   "sig": "c4b220b7e9435221",
+   "detail": "global · free_tier · verified · 2026-12-12T01:36:09+08:00 · 仅用于评估 Key。分钟限速按模型和端点区分。生产 Key 独立计费，部分新 Chat 模型在生产 Key 下仍有月限。",
+   "sig": "8b7ecf6d99f73576",
    "source": "kj_free_ai_tokens",
    "title": "Cohere · Cohere 试用密钥每月最多 1,000 次 API 调用",
    "url": "https://docs.cohere.com/docs/rate-limits"
@@ -2537,15 +2544,22 @@
    "url": "https://console.anthropic.com"
   },
   "kj:deep-bailian-limited-free": {
-   "detail": "cn · free_model · stale · 2026-10-27T00:00:00Z · 限免未标截止日期，以价格页实时标注为准；免费体验模型用完后不可再调用",
-   "sig": "51c1bea468a25342",
+   "detail": "cn · free_model · verified · 2026-12-12T01:36:09+08:00 · 限时免费与「目前仅供免费体验」均以官方价格页实时标注为准，未标截止日期；免费体验模型的免费额度用完后不可再调用。decision-model-preview（北京/新加坡）标注 2026 年 12 月 14 日下线。",
+   "sig": "e6f6e6afcebcd434",
    "source": "kj_free_ai_tokens",
-   "title": "阿里云百炼 · 限时免费模型：decision-model-preview（北京/新加坡）、deepseek-r1-distill-qwen-1.5b、facechain-facedetect；另有仅供免费体验用完即停名单（qwen-audio-turbo、wanx-x-painting、deepseek-r1-distill-llama-70b 等11款）",
+   "title": "阿里云百炼 · 百炼限时免费模型：deepseek-r1-distill-qwen-1.5b、facechain-facedetect（北京），decision-model-preview 北京/新加坡限时免费、2026-12-14 下线；另有多款模型目前仅供免费体验，免费额度用完后不可调用（qwen-audio-turbo、wanx-x-painting、deepseek-r1-distill-llama-70",
    "url": "https://help.aliyun.com/zh/model-studio/model-pricing"
   },
+  "kj:deep-bailian-newuser-quota": {
+   "detail": "cn · signup_bonus · verified · 2026-12-12T01:36:09+08:00 · 华北 2（北京）实名首次开通自动发放。不同模型独立，主子账号共用，各模型按规则有效 90 天。建议开启用完即停。",
+   "sig": "11621e8603b4b7f4",
+   "source": "kj_free_ai_tokens",
+   "title": "阿里云百炼 · 阿里云百炼北京新户：每个模型各有一份独立的新人免费额度（通常 100 万 Token），90 天有效",
+   "url": "https://help.aliyun.com/zh/model-studio/new-free-quota"
+  },
   "kj:deep-bailian-pricing": {
-   "detail": "cn · price_low · stale · 2026-11-16T17:58:50Z · 北京地区的部分模型含新人额度，实际抵扣以控制台为准",
-   "sig": "146ee505916957f9",
+   "detail": "cn · price_low · verified · 2026-12-12T01:36:09+08:00 · 北京地区的部分模型含新人额度，实际抵扣以控制台为准",
+   "sig": "91ad0d3c64655709",
    "source": "kj_free_ai_tokens",
    "title": "阿里云百炼 · 阿里云百炼模型按地区、模型、输入和输出分别定价",
    "url": "https://help.aliyun.com/zh/model-studio/model-pricing"
@@ -2558,15 +2572,15 @@
    "url": "https://help.aliyun.com/zh/model-studio/model-pricing"
   },
   "kj:deep-cerebras-free-trial": {
-   "detail": "global · signup_bonus · stale · 2026-12-08T12:30:00+08:00 · 试用资源和限制在控制台核对，额度为一次性",
-   "sig": "b29e30af03fe2a41",
+   "detail": "global · signup_bonus · verified · 2026-12-12T01:36:09+08:00 · 试用资源和限制在控制台核对，额度为一次性",
+   "sig": "0dc2cdd5e293322a",
    "source": "kj_free_ai_tokens",
    "title": "Cerebras · Cerebras 新账号可获 $5 推理试用金",
    "url": "https://www.cerebras.ai/inference"
   },
   "kj:deep-codebuddy-free-kimi": {
-   "detail": "cn · free_tier · verified · 2026-12-08T12:30:00+08:00 · 每月发放，按模型与任务扣积分；不是Kimi专属免费API，不能与WorkBuddy月基础额重复计算。",
-   "sig": "d34a82f5bfffa161",
+   "detail": "cn · free_tier · verified · 2026-12-12T03:33:15Z · 每月发放，按模型与任务扣积分；不是Kimi专属免费API，不能与WorkBuddy月基础额重复计算。",
+   "sig": "b87c0cc372df9e6f",
    "source": "kj_free_ai_tokens",
    "title": "CodeBuddy（腾讯） · CodeBuddy 体验版每月500 Credits，与 WorkBuddy 国内版同账号共享",
    "url": "https://www.codebuddy.cn"
@@ -2579,8 +2593,8 @@
    "url": "https://www.codebuddy.cn/docs/ide/Account/pricing"
   },
   "kj:deep-codegeex-free": {
-   "detail": "cn · free_tier · stale · 2026-11-17T15:19:14Z · 从官方插件市场安装，具体模型权限和用量以插件显示为准。",
-   "sig": "fb88504ae10986fd",
+   "detail": "cn · free_tier · verified · 2026-12-12T01:36:09+08:00 · 从官方插件市场安装，具体模型权限和用量以插件显示为准。",
+   "sig": "9ebe8b241fe8a345",
    "source": "kj_free_ai_tokens",
    "title": "CodeGeeX（智谱系） · CodeGeeX IDE 插件免费，提供代码补全、解释和问答",
    "url": "https://codegeex.cn"
@@ -2593,18 +2607,11 @@
    "url": "https://comate.baidu.com/zh/news?tab=news"
   },
   "kj:deep-copilot-ai-credits": {
-   "detail": "global · pricing_plan · stale · 2026-12-08T12:30:00+08:00 · Pro月总1500积分包含1000基础与500 Flex，不能再重复相加。其他套餐与超额预算按官方表和账号设置；这是付费套餐用量，不是免费Token或可提现余额。",
-   "sig": "da766975cd2ba0f0",
+   "detail": "global · pricing_plan · verified · 2026-12-12T01:36:09+08:00 · Pro月总1500积分包含1000基础与500 Flex，不能再重复相加。其他套餐与超额预算按官方表和账号设置；这是付费套餐用量，不是免费Token或可提现余额。",
+   "sig": "697251aa5ad1718e",
    "source": "kj_free_ai_tokens",
    "title": "GitHub Copilot · Copilot按AI Credits计费：1积分对应0.01美元用量，Pro月总1500积分",
    "url": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing"
-  },
-  "kj:deep-fitten-free": {
-   "detail": "cn · free_tier · stale · 2026-10-27T00:00:00Z · 免费额度足够个人日常（第三方口径）；企业/私有化另计",
-   "sig": "b90afdfd464a58f6",
-   "source": "kj_free_ai_tokens",
-   "title": "Fitten Code（非十科技） · 个人免费（官方宣传终身免费），主打低延迟；额度上限官方未公布",
-   "url": "https://code.fittentech.com"
   },
   "kj:deep-gemini-free-tier": {
    "detail": "global · free_tier · stale · 2026-10-27T00:00:00Z · Tier1需绑结算（账单上限$250）；Batch API免费层未列（Tier1 Gemini 2.5 Flash 300万tokens队列）；底册「Flash 1500请求/天」为旧静态口径已不可引用",
@@ -2614,8 +2621,8 @@
    "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
   },
   "kj:deep-kimi-membership": {
-   "detail": "cn · pricing_plan · stale · 2026-12-08T12:30:00+08:00 · 新套餐取消周频率窗口，老会员仍按原规则，Go 无 Coding 额度",
-   "sig": "f0259af00556b593",
+   "detail": "cn · pricing_plan · verified · 2026-12-12T01:36:09+08:00 · 新套餐取消周频率窗口，老会员仍按原规则，Go 无 Coding 额度",
+   "sig": "f7d7b373db221cfe",
    "source": "kj_free_ai_tokens",
    "title": "Kimi（月之暗面） · Kimi Code 新会员需 Plus 或以上，保留 5 小时滚动频率和月总额度",
    "url": "https://www.kimi.com/code/docs/kimi-code/membership"
@@ -2627,37 +2634,30 @@
    "title": "MiniMax · MiniMax M Plan 积分补充包：¥30/4489、¥150/22460、¥500/74900，购买后1年有效",
    "url": "https://www.minimax.cn/m-plan"
   },
-  "kj:deep-paratera-trial": {
-   "detail": "cn · signup_bonus · stale · 2026-10-27T00:00:00Z · 试用需人工审核；新人价需注册后核实",
-   "sig": "87287c496380e872",
-   "source": "kj_free_ai_tokens",
-   "title": "并行智算（并行科技） · 试用申请通道：注册平台账户+填写试用申请，客户经理协助申请资源额度（官网新闻页提及「2000…」额度，截断未核全）；底册「4090 ¥0.99/h」未能公开核实",
-   "url": "https://www.paratera.com/news/p-8-8.html"
-  },
   "kj:deep-qoder-cn-free": {
-   "detail": "cn · free_tier · stale · 2026-12-08T12:30:00+08:00 · IDE、CLI、QoderWork 等使用同一 Credits 体系，试用额度以账户为准",
-   "sig": "7c32b2ea4f5be8de",
+   "detail": "cn · free_tier · verified · 2026-12-12T01:36:09+08:00 · IDE、CLI、QoderWork 等使用同一 Credits 体系，试用额度以账户为准",
+   "sig": "23d06d543a4e1807",
    "source": "kj_free_ai_tokens",
    "title": "Qoder CN（阿里） · Qoder CN 体验版含 2 周 Pro 试用和 300 Credits",
    "url": "https://developer.aliyun.com/article/1757180"
   },
   "kj:deep-qoder-cn-paid": {
-   "detail": "cn · pricing_plan · stale · 2026-11-16T17:58:50Z · Credits 在 Qoder CN 全家桶产品间共享，购买以官方订单页面为准",
-   "sig": "ab486175a6999b05",
+   "detail": "cn · pricing_plan · verified · 2026-12-12T01:36:09+08:00 · Credits 在 Qoder CN 全家桶产品间共享，购买以官方订单页面为准",
+   "sig": "1053be30a3907679",
    "source": "kj_free_ai_tokens",
    "title": "Qoder CN（阿里） · Qoder CN Pro ¥59/月含 2,000 Credits，Pro+ ¥169/月含 6,000 Credits",
    "url": "https://developer.aliyun.com/article/1757180"
   },
   "kj:deep-scnet-deepseek-price": {
-   "detail": "cn · price_low · verified · 2026-12-08T12:30:00+08:00 · 倍率作用于套餐 Credits，费用随模型、输入输出和缓存变化",
-   "sig": "f6578015251ca4a1",
+   "detail": "cn · price_low · verified · 2026-12-12T01:48:40+08:00 · 倍率作用于套餐 Credits，费用随模型、输入输出和缓存变化；倍率按周根据业务数据与市场定价调整，以官方表为准。",
+   "sig": "29232fbe6c7022be",
    "source": "kj_free_ai_tokens",
-   "title": "SCNet 国家超算互联网 · 国家超算互联网套餐中 DeepSeek V4.1 Flash 抵扣倍率 0.23，V4 Flash 为 0.13",
+   "title": "SCNet 国家超算互联网 · 国家超算互联网套餐综合抵扣倍率：Qwen3.8 Flash 0.12、DeepSeek V4.1 Flash 0.13、GLM-5.3 Flash 0.13、DeepSeek V4 Flash 0.20（按周调整）",
    "url": "https://www.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html"
   },
   "kj:deep-scnet-token-plan": {
-   "detail": "cn · pricing_plan · verified · 2026-12-08T12:30:00+08:00 · 不同模型按各自倍率扣减，月度额度用完后请求停止",
-   "sig": "2abc645eb837cdbc",
+   "detail": "cn · pricing_plan · verified · 2026-12-12T03:33:15Z · 不同模型按各自倍率扣减，月度额度用完后请求停止",
+   "sig": "d399023168168821",
    "source": "kj_free_ai_tokens",
    "title": "SCNet 国家超算互联网 · 国家超算互联网 Token Plan 基础版活动价 ¥30/月，含 60,000 Credits",
    "url": "https://www.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html"
@@ -2677,39 +2677,32 @@
    "url": "https://www.trae.cn/pricing"
   },
   "kj:deep-trae-intl-pricing": {
-   "detail": "global · pricing_plan · verified · 2026-12-08T12:30:00+08:00 · 计费=Token 消耗折 Dollar 额度；官方 docs.trae.ai/ide/new-plans-and-billing+pricing 页直核",
-   "sig": "8fbe42e2b0764bfe",
+   "detail": "global · pricing_plan · verified · 2026-12-12T08:57:03+08:00 · 计费=Token 消耗折 Dollar 额度（Basic usage）；Free 档 Autocomplete 5000 次/月、2 个并发云端任务、标准队列；官方 pricing 页直核（2026-12-12）",
+   "sig": "e4006ad666852842",
    "source": "kj_free_ai_tokens",
-   "title": "Trae 国际版 · 国际版 2026-02-24 起 Dollar 额度制：Free $0（有限额度）；Pro $10/月含 $20 使用额度（花 $10 得 $20）+无限 Autocomplete+10 个并发云端任务；年付 Pro $80/年≈$6.7/月 · Pro+ $200 · Max $600",
+   "title": "Trae 国际版 · 国际版按月付现价：Free $0（仅 Auto 模式、限量）；Pro $20/月含 $20 使用额度+无限 Autocomplete+10 个并发云端任务；Pro+ $60、Ultra $200；年付省 17%",
    "url": "https://www.trae.ai/pricing"
   },
   "kj:deep-volc-coding-plan": {
-   "detail": "cn · pricing_plan · stale · 2026-11-16T17:58:50Z · 同一套餐的额度在适用工具间共享，价格和实时限额看控制台",
-   "sig": "89c8e9148110c305",
+   "detail": "cn · pricing_plan · verified · 2026-12-12T01:36:09+08:00 · 同一套餐的额度在适用工具间共享，价格和实时限额看控制台",
+   "sig": "5aee44df42155788",
    "source": "kj_free_ai_tokens",
    "title": "火山方舟 · 火山方舟 Coding Plan 提供 Lite 和 Pro 套餐，支持多个编程工具",
    "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
   },
   "kj:deep-volc-collab-reward": {
-   "detail": "cn · recurring_promo · stale · 2026-12-08T12:30:00+08:00 · 合格采集量次日等量返包，发放后30个自然日有效；未抵扣用量按标准价计费。部分模型于9/1及10/8停止发放（含冷启动），已发包仍按有效期使用，仍参与的模型继续领取。当前模型名单、参与条件与日额度以活动页和账号为准。",
-   "sig": "c8e96097953c1bf3",
+   "detail": "cn · recurring_promo · verified · 2026-12-12T01:36:09+08:00 · 合格采集量次日等量返包，发放后30个自然日有效；未抵扣用量按标准价计费。部分模型于9/1及10/8停止发放（含冷启动），已发包仍按有效期使用，仍参与的模型继续领取。当前模型名单、参与条件与日额度以活动页和账号为准。",
+   "sig": "b0fc8ab994c7512c",
    "source": "kj_free_ai_tokens",
    "title": "火山方舟 · 方舟协作奖励：参与模型按合格调用量次日返包，部分模型已退出",
    "url": "https://docs.volcengine.com/docs/ark/collaboration-reward-program?lang=zh"
   },
   "kj:deep-volc-free-quota": {
-   "detail": "cn · signup_bonus · stale · 2026-12-08T12:30:00+08:00 · 官方安心体验模式说明列适用模型 50 万 Token。按模型、主账号共用。开通管理查看现行支持清单并开启安心体验；额度用完模式内暂停调用。通用新户各模型实际额度以控制台为准。",
-   "sig": "212e98f0121d4b04",
+   "detail": "cn · signup_bonus · verified · 2026-12-12T01:36:09+08:00 · 官方安心体验模式说明：开启后调用仅消耗平台赠送的 50 万 token 免费额度，用尽自动暂停；该模式仅针对新用户体验免费额度，关闭后无法重新开启。额度按模型、主账号共用，开通管理可查看现行支持清单。通用新户各模型实际额度以控制台为准。",
+   "sig": "3a0d466d5b4aa2de",
    "source": "kj_free_ai_tokens",
    "title": "火山方舟 · 火山方舟安心体验模式：支持的模型可用 50 万 Token，具体看开通管理",
    "url": "https://docs.volcengine.com/docs/ark/free-inference-quota"
-  },
-  "kj:deep-wuwenqiong-status": {
-   "detail": "cn · warning · verified · 2026-10-27T00:00:00Z · 现行注册礼未见公开信息；底册「历史百亿tokens待核」建议改判为「已结束」",
-   "sig": "c52583397be01626",
-   "source": "kj_free_ai_tokens",
-   "title": "无问芯穹 · ⚠️ 历史羊毛已终结：2024-04「百亿tokens免费补贴」无现行活动；2026-10完成23亿C轮（累计43亿），战略转向付费Token经济MaaS（37000P算力）",
-   "url": "https://www.163.com/dy/article/L92T0JVD05568W0A.html"
   },
   "kj:deep-xunfei-1024-10yi": {
    "detail": "cn · limited_promo · expired · 2026-10-29T13:30:00Z · 领取日起 31 天有效（非自然月）；入口=官网首页领取弹窗；⚠️ 领取弹窗底部默认勾选（可能绑付费套餐）必须先取消再确认，否则误订扣费；可接 Claude Code/Cursor/CC Switch/OpenClaw",
@@ -2718,16 +2711,23 @@
    "title": "讯飞星辰 MaaS · 1024 开发者节：每人免费领 10 亿 tokens（Spark-X2.6 系额度），手机号注册+实名即领，每人限 1 次",
    "url": "https://maas.xfyun.cn"
   },
+  "kj:deep-xunfei-claude-code": {
+   "detail": "cn · tool_integration · verified · 2026-12-12T01:36:09+08:00 · 使用 Coding Plan API Key 和官方文档指定的 Anthropic 兼容端点（model ID 用 astron-code-latest）；额度仅限 Claude Code、Open Code、Cursor、OpenClaw 等编程工具的交互式编码场景，禁止把 API Key 用于自动化脚本、批量任务、自建应用后端或服务端。",
+   "sig": "8dd8aabc20b5bcea",
+   "source": "kj_free_ai_tokens",
+   "title": "讯飞星辰 MaaS · 讯飞星辰 Coding Plan 支持 Claude Code",
+   "url": "https://www.xfyun.cn/doc/spark/CodingPlan.html"
+  },
   "kj:deep-xunfei-coding-plan": {
-   "detail": "cn · pricing_plan · stale · 2026-12-08T12:30:00+08:00 · 速通版页面列出限时首月 ¥699，额度和结算以订阅页为准",
-   "sig": "d66c8c8fa34f29e2",
+   "detail": "cn · pricing_plan · verified · 2026-12-12T01:36:09+08:00 · 速通版页面列出限时首月 ¥699，额度和结算以订阅页为准",
+   "sig": "9237d78987852226",
    "source": "kj_free_ai_tokens",
    "title": "讯飞星辰 MaaS · 讯飞星辰 Coding Plan 高效版 ¥199/月，速通版 ¥999/月",
    "url": "https://www.xfyun.cn/doc/spark/CodingPlan.html"
   },
   "kj:deep-xunfei-token-plan": {
-   "detail": "cn · pricing_plan · stale · 2026-12-08T12:30:00+08:00 · 优惠档和剩余额度看订阅页；积分按各模型倍率扣减",
-   "sig": "f8cb43ac7132fc93",
+   "detail": "cn · pricing_plan · verified · 2026-12-12T01:36:09+08:00 · 优惠档和剩余额度看订阅页；积分按各模型倍率扣减",
+   "sig": "8c2f3adba63547e6",
    "source": "kj_free_ai_tokens",
    "title": "讯飞星辰 MaaS · 讯飞星辰 Token Plan 标准档原价 ¥200/月，内含 2 万积分",
    "url": "https://www.xfyun.cn/doc/spark/TokenPlan.html"
@@ -2754,29 +2754,29 @@
    "url": "https://post.smzdm.com/p/aqrx263p"
   },
   "kj:dify-selfhost": {
-   "detail": "global · free_tier · stale · 2026-12-07T21:18:23+08:00 · 实际消耗按模型；自部署时需自行配置模型服务。",
-   "sig": "1f01c7db0c04aafc",
+   "detail": "global · free_tier · verified · 2026-12-12T01:36:09+08:00 · 实际消耗按模型；自部署时需自行配置模型服务。",
+   "sig": "c6d1b9af8f115881",
    "source": "kj_free_ai_tokens",
    "title": "Dify 自部署 · Dify Cloud Sandbox 免费体验含 200 消息积分",
    "url": "https://dify.ai"
   },
   "kj:fastgpt-free": {
-   "detail": "cn · free_tier · stale · 2026-12-07T21:18:23+08:00 · 免费档30 QPM。首月只计100积分；免费积分刷新周期未明确，不按每日或额外月赠累加。",
-   "sig": "94c623603a20ebe7",
+   "detail": "cn · free_tier · verified · 2026-12-12T01:36:09+08:00 · 免费档30 QPM。首月只计100积分；免费积分刷新周期未明确，不按每日或额外月赠累加。",
+   "sig": "f648926729d7b327",
    "source": "kj_free_ai_tokens",
    "title": "FastGPT · FastGPT 免费版：100 AI 积分、10 个 Agent、3 个知识库",
    "url": "https://fastgpt.cn/price"
   },
   "kj:github-copilot-free": {
-   "detail": "global · free_tier · stale · 2026-12-08T12:30:00+08:00 · 适用个人免费账户；聊天按 AI Credits 用量计量，不以固定聊天次数承诺。",
-   "sig": "4eecf3088ba6a894",
+   "detail": "global · free_tier · verified · 2026-12-12T01:36:09+08:00 · 适用个人免费账户；聊天按 AI Credits 用量计量，不以固定聊天次数承诺。",
+   "sig": "757b0dd3a2dc80fe",
    "source": "kj_free_ai_tokens",
    "title": "GitHub Copilot · Copilot Free：每月 2,000 次代码补全，Copilot Chat 使用每月 AI Credits 额度并采用自动模型选择。",
    "url": "https://docs.github.com/en/copilot/get-started/plans-for-github-copilot"
   },
   "kj:github-student-pack": {
-   "detail": "global · student · verified · 2026-12-07T14:47:37+08:00 · GitHub 学生认证。Copilot Student、Pro、Pro+ 的新注册已官方暂停（GitHub Community #192963，2026-04-17 发布，12-07 复核仍未恢复），已激活的学生保留权益，聊天与 Agent 只能用自动模型选择；Copilot Free 仍可注册。学生包其余权益不受影响：Azure $100 额度 12 个月内有效、在校期间每年可续、无需信用卡（学",
-   "sig": "9e8f276efb8959c0",
+   "detail": "global · student · verified · 2026-12-12T03:33:15Z · GitHub 学生认证。Copilot Student、Pro、Pro+ 的新注册已官方暂停（GitHub Community #192963，2026-04-17 发布，12-07 复核仍未恢复），已激活的学生保留权益，聊天与 Agent 只能用自动模型选择；Copilot Free 仍可注册。学生包其余权益不受影响：Azure $100 额度 12 个月内有效、在校期间每年可续、无需信用卡（学",
+   "sig": "58faaaf4f2f8b044",
    "source": "kj_free_ai_tokens",
    "title": "GitHub Student Pack · Copilot Student 免费（含 AI Credits；新激活已暂停）+ Azure $100/12 个月（在校期间每年可续，含 Azure OpenAI）+ Microsoft 365 Copilot + Notion 教育版（含额外 AI 回复）",
    "url": "https://education.github.com/pack"
@@ -2796,43 +2796,43 @@
    "url": "https://gemini.google/students"
   },
   "kj:groq-free": {
-   "detail": "global · free_tier · verified · 2026-12-05T01:32:59+08:00 · 免费档 Qwen3.8 27B 与 gpt-oss-120b 均列 30 次/分、1,000 次/日、8,000 Token/分及 20 万 Token/日上限。总账只取 gpt-oss-120b 一项，账号实际值以 Limits 为准。",
-   "sig": "e8c6768cca36d947",
+   "detail": "global · free_tier · verified · 2026-12-12T01:48:40+08:00 · 免费档 Qwen3.8 27B 与 gpt-oss-120b 均列 30 次/分、1,000 次/日、8,000 Token/分及 20 万 Token/日上限。总账只取 gpt-oss-120b 一项，账号实际值以 Limits 为准。",
+   "sig": "dc182fba8ff0264a",
    "source": "kj_free_ai_tokens",
    "title": "Groq · Groq 免费档：gpt-oss-120b 每天最多 20 万 Token",
    "url": "https://console.groq.com"
   },
   "kj:kimi-filefree": {
-   "detail": "cn · limited_promo · stale · 2026-12-08T12:30:00+08:00 · 12-08 直核官方定价页：文件相关 API（内容抽取+存储）标注「temporarily free」；100 MiB 单文件限额本页已不出现，以控制台实际限制为准。",
-   "sig": "c53bd455c6e0bf1e",
+   "detail": "cn · limited_promo · verified · 2026-12-12T01:36:09+08:00 · 官方定价说明页：文件内容抽取/存储接口限时免费，截止未公布。API 参考页：单文件上限 100 MiB，文件个数不限、按组织总存储量限制默认 10 GiB；高峰期可能限流。",
+   "sig": "f7f1d6058ce0195e",
    "source": "kj_free_ai_tokens",
-   "title": "Kimi 开放平台 · Kimi 文件抽取与文件存储接口限时免费（官方页「temporarily free」）；原记录的单文件 100 MiB 限额官方页已不再标注（12-08）",
+   "title": "Kimi 开放平台 · Kimi 文件抽取与文件存储接口限时免费；单文件上限 100 MiB、组织总存储默认 10 GiB（官方 API 参考）",
    "url": "https://platform.kimi.com/docs/api/files-upload"
   },
   "kj:mistral-free": {
-   "detail": "global · free_tier · stale · 2026-12-08T12:30:00+08:00 · 调用 API 需启用计费并使用按量套餐。",
-   "sig": "2176a01d653bbae0",
+   "detail": "global · free_tier · verified · 2026-12-12T01:36:09+08:00 · 调用 API 需启用计费并使用按量套餐。",
+   "sig": "23eee5a49c7eb55e",
    "source": "kj_free_ai_tokens",
    "title": "Mistral · Mistral 免费档可在 Studio 和 Vibe 试用，月上限见工作区",
    "url": "https://docs.mistral.ai/admin/billing-usage/usage-limits"
   },
   "kj:modelscope-free-infer": {
-   "detail": "cn · free_tier · stale · 2026-11-24T05:46:20Z · 官方使用限制页（文档版 2026-11-19）明示：API-Inference 为非商业化、非盈利产品，请勿用于需要高并发以及 SLA 保障的线上任务；免费推理 API 由阿里云提供算力，ModelScope 账号须先绑定阿里云账号，且对应云账号已通过实名认证才可正常使用；不同模型的调用并发根据平台压力动态限速，原则上以保障开发者单并发正常使用为目标；支持魔粒兑换调用，余额充足即可调用任意次数，扣",
-   "sig": "f1f1e9052d6c4f0e",
+   "detail": "cn · free_tier · verified · 2026-12-12T01:36:09+08:00 · 官方使用限制页（2026-12-12 复核）明示：API-Inference 为非商业化、非盈利产品，请勿用于需要高并发以及 SLA 保障的线上任务；免费推理 API 由阿里云提供算力，ModelScope 账号须先绑定阿里云账号，且对应云账号已通过实名认证才可正常使用；不同模型的调用并发根据平台压力动态限速，原则上以保障开发者单并发正常使用为目标；支持魔粒兑换调用，余额充足即可调用任意次数，扣减",
+   "sig": "8c7627cd465e80b1",
    "source": "kj_free_ai_tokens",
-   "title": "魔搭 ModelScope · 魔搭 API-Inference 当前列出 42 个模型，日调用上限以账号页面为准",
+   "title": "魔搭 ModelScope · 魔搭 API-Inference 免费推理 API：非商业用途，模型清单以官方模型接口实时为准，日调用上限以账号页面为准",
    "url": "https://modelscope.cn"
   },
   "kj:moss-api-vision-beta": {
-   "detail": "cn · free_model · stale · 2026-12-08T21:24:55+08:00 · MOSS-VL-1.0 通过 /v1/responses 处理图片或视频。MOSS-VL-Realtime-1.0 通过 /v1/realtime 的 WebSocket 提供实时视觉。均需 API Key。公开模型表未列固定额度或结束日期，地区可用性待核。",
-   "sig": "231263dd7189c3a6",
+   "detail": "cn · free_model · verified · 2026-12-12T01:36:09+08:00 · MOSS-VL-1.0 通过 /v1/responses 处理图片或视频。MOSS-VL-Realtime-1.0 通过 /v1/realtime 的 WebSocket 提供实时视觉。均需 API Key。公开模型表未列固定额度或结束日期，地区可用性待核。",
+   "sig": "86f2572f5b85da65",
    "source": "kj_free_ai_tokens",
    "title": "MOSS API · MOSS 视觉 API：两款模型 Beta 限时零积分",
    "url": "https://platform.moss.cn/en/docs/models"
   },
   "kj:moss-live-11-launch": {
-   "detail": "cn · limited_promo · stale · 2026-12-08T21:24:55+08:00 · 官网预告 2026 年 12 月 9 日 12:00（北京时间）上线，免费一周。站内按一周推算结束时间为 12 月 16 日 12:00，具体可用性以官方为准。公告未给固定额度。",
-   "sig": "64056bc2597f24e4",
+   "detail": "cn · limited_promo · verified · 2026-12-12T01:36:09+08:00 · 官网预告 2026 年 12 月 9 日 12:00（北京时间）上线，免费一周。站内按一周推算结束时间为 12 月 16 日 12:00，具体可用性以官方为准。公告未给固定额度。",
+   "sig": "e4e295d730bdd652",
    "source": "kj_free_ai_tokens",
    "title": "MOSS API · MOSS-Live 1.1：官方预告 12 月 9 日 12:00 北京时间上线，体验免费一周",
    "url": "https://platform.moss.cn/en/docs/models"
@@ -2845,78 +2845,78 @@
    "url": "https://n8n.io/pricing/"
   },
   "kj:nous-portal-free-models": {
-   "detail": "global · free_model · verified · 2026-12-05T01:32:59+08:00 · 按官方实时清单选标 FREE 的具体模型；官网没有证明截图里的 Qwen4 Max 仍免费，调用额度以账户为准。",
-   "sig": "ea5c126fbc5bd9aa",
+   "detail": "global · free_model · verified · 2026-12-12T03:33:15Z · 按官方实时清单选标 FREE 的具体模型；官网没有证明截图里的 Qwen4 Max 仍免费，调用额度以账户为准。",
+   "sig": "13a00069a20c17a9",
    "source": "kj_free_ai_tokens",
    "title": "Nous Portal · Nous Portal：Solar Mini 4.5 与 Step 3.7 Flash 标示 FREE",
    "url": "https://portal.nousresearch.com/"
   },
   "kj:nvidia-nim": {
-   "detail": "global · free_tier · stale · 2026-12-08T12:30:00+08:00 · 开发者账号完成手机短信验证后生成API Key；本轮账号显示最高40请求/分钟，实际按模型和账号限制。无固定Token/月赠额，不能按RPM推算保证月量。",
-   "sig": "023f498177400e71",
+   "detail": "global · free_tier · verified · 2026-12-12T01:36:09+08:00 · 开发者账号完成手机短信验证后生成API Key；本轮账号显示最高40请求/分钟，实际按模型和账号限制。无固定Token/月赠额，不能按RPM推算保证月量。",
+   "sig": "963e430a99726822",
    "source": "kj_free_ai_tokens",
    "title": "NVIDIA NIM · NVIDIA API Catalog 免费原型推理：按账号速率限流；Nemotron Lightning 普通与流式已实测",
    "url": "https://build.nvidia.com"
   },
   "kj:ohmygpt-glmfree": {
-   "detail": "global · free_tier · verified · 2026-12-07T21:18:23+08:00 · 以官方价格表当前标 Free 的型号为准；清单会调整，调用前先看价格表。",
-   "sig": "2f839c29f27aa6b1",
+   "detail": "global · free_tier · verified · 2026-12-12T03:33:15Z · 以官方价格表当前标 Free 的型号为准；清单会调整，调用前先看价格表。",
+   "sig": "7ab81ee57514c8bc",
    "source": "kj_free_ai_tokens",
    "title": "OhMyGPT · 部分模型在官方价格表标 Free（12-07 见 GLM-4.7-Flash、GLM-4.6V-Flash）",
    "url": "https://www.ohmygpt.com/pricing"
   },
   "kj:ohmygpt-referral": {
-   "detail": "global · signup_bonus · stale · 2026-11-07T22:57:58Z",
-   "sig": "1b19e5fd01f355fa",
+   "detail": "global · free_model · verified · 2026-12-12T01:36:09+08:00 · 按官方模型价目表的零价行调用，价格随价目表调整。价目表未见推荐返利说明（原「好友双方各得 $20」未获官方页面印证，已移除）。",
+   "sig": "c3cc00a46b3f3a72",
    "source": "kj_free_ai_tokens",
-   "title": "OhMyGPT · 官方推荐计划：好友双方各得 $20 额度；另有 GLM-4.7-Flash 等零星免费模型",
+   "title": "OhMyGPT · OhMyGPT 价目表零价行：GLM-4.7-Flash、GLM-4.6V-Flash 输入输出均免费（128K 上下文）；Gemini Decision 1、Jev 为输入付费、输出免费",
    "url": "https://www.ohmygpt.com/pricing"
   },
   "kj:openrouter-boost": {
-   "detail": "global · price_low · verified · 2026-12-03T20:55:00+08:00 · 档位仅陈述官方规则、不引导充值；共享限额不按模型相加；free_model_daily_requests（GET /api/v1/key）为官方日额计数器",
-   "sig": "1353266d6a0713e5",
+   "detail": "global · price_low · verified · 2026-12-12T03:33:15Z · 档位仅陈述官方规则、不引导充值；共享限额不按模型相加；free_model_daily_requests（GET /api/v1/key）为官方日额计数器",
+   "sig": "1db03b3da9625c84",
    "source": "kj_free_ai_tokens",
    "title": "OpenRouter · OpenRouter :free 共池：基础档 50 次/天，高档 1,000 次/天，均 20 次/分钟。高档名义门槛 10 credits，当前从 9 起生效。",
    "url": "https://openrouter.ai/docs/api_reference/limits"
   },
   "kj:openrouter-free": {
-   "detail": "global · free_tier · verified · 2026-12-07T12:39:34+08:00 · :free 模型共用一个请求池：累计购买不足 10 credits 的账号每分钟 20 次、每天 50 次；累计购买至少 10 credits 的账号每分钟 20 次、每天 1,000 次（为吸收充值手续费，高档从 9 credits 起给）。剩余日额用 GET /api/v1/key 的 free_model_daily_requests 查看，超限返回 429 并带 X-RateLimit-*",
-   "sig": "475e029d448f69bd",
+   "detail": "global · free_tier · verified · 2026-12-12T03:33:15Z · :free 模型共用一个请求池：累计购买不足 10 credits 的账号每分钟 20 次、每天 50 次；累计购买至少 10 credits 的账号每分钟 20 次、每天 1,000 次（为吸收充值手续费，高档从 9 credits 起给）。剩余日额用 GET /api/v1/key 的 free_model_daily_requests 查看，超限返回 429 并带 X-RateLimit-*",
+   "sig": "00c8ac7a5d5b812c",
    "source": "kj_free_ai_tokens",
    "title": "OpenRouter · OpenRouter 当前有 11 个 :free 模型，共用免费调用池",
    "url": "https://openrouter.ai/models?max_price=0"
   },
   "kj:qiniu-nemotron-ultra-free": {
-   "detail": "cn · free_model · verified · 2026-12-05T01:32:59+08:00 · 只选模型广场带 Free 的型号，使用适用的七牛云 API Key。官方说明免费模型主要用于体验，日额、有效期及与其他池的关系未公布。",
-   "sig": "4e67476b04353cd7",
+   "detail": "cn · free_model · verified · 2026-12-12T08:57:03+08:00 · 只选模型广场带 Free 的型号，使用适用的七牛云 API Key。官方说明免费模型主要用于体验，日额、有效期及与其他池的关系未公布。",
+   "sig": "bc445c1bafb5a6e0",
    "source": "kj_free_ai_tokens",
    "title": "七牛云 · 七牛云：Nemotron 3 Ultra 550B Free 模型体验",
    "url": "https://www.qiniu.com/ai/models"
   },
   "kj:quwork-free-points": {
-   "detail": "cn · free_tier · verified · 2026-12-07T12:24:25+08:00 · 从官网下载 macOS 或 Windows 客户端。注册后签到。通过端内邀请入口邀请新用户，双方各得 1,000 积分。",
-   "sig": "21920fe605975e76",
+   "detail": "cn · free_tier · verified · 2026-12-12T08:57:03+08:00 · 从官网下载 macOS 或 Windows 客户端。注册后签到。通过端内邀请入口邀请新用户，双方各得 1,000 积分。",
+   "sig": "427d9b923dc62e1a",
    "source": "kj_free_ai_tokens",
    "title": "QuWork · QuWork 新用户注册得 1,000 积分 · 每日签到 100 积分",
    "url": "https://qurwork.com/"
   },
   "kj:reducto-free-150usd": {
-   "detail": "global · signup_bonus · verified · 2026-12-07T14:28:35+08:00 · 用于 Parse、Extract 等文档处理。免费用量耗尽后适用标准费率，额度适用范围见定价和账户。",
-   "sig": "0fb7ecb1741a5b0f",
+   "detail": "global · signup_bonus · verified · 2026-12-12T03:33:15Z · 用于 Parse、Extract 等文档处理。免费用量耗尽后适用标准费率，额度适用范围见定价和账户。",
+   "sig": "398971e21725fb0e",
    "source": "kj_free_ai_tokens",
    "title": "Reducto · Reducto Standard：$150 免费文档处理用量",
    "url": "https://reducto.ai/pricing"
   },
   "kj:runway-free-125": {
-   "detail": "global · signup_bonus · verified · 2026-12-05T01:32:59+08:00 · 一次发放、不刷新，官方列该笔积分不过期。模型与视频出品限制见免费套餐，积分用于生成工具。",
-   "sig": "4b182c68f67aa18c",
+   "detail": "global · signup_bonus · verified · 2026-12-12T08:57:03+08:00 · 一次发放、不刷新，官方列该笔积分不过期。模型与视频出品限制见免费套餐，积分用于生成工具。",
+   "sig": "bb2711b43c5347aa",
    "source": "kj_free_ai_tokens",
    "title": "Runway · Runway 免费档：一次 125 生成积分",
    "url": "https://app.runwayml.com/"
   },
   "kj:sambanova-free": {
-   "detail": "global · free_tier · stale · 2026-12-07T21:18:23+08:00 · 无需绑卡；每分钟最多 20 次，每天最多 20 次。Preview 模型只供评估，另列的 Gemma 不叠加。",
-   "sig": "be605779c1d04adb",
+   "detail": "global · free_tier · verified · 2026-12-12T01:36:09+08:00 · 无需绑卡；每分钟最多 20 次，每天最多 20 次。Preview 模型只供评估，另列的 Gemma 不叠加。",
+   "sig": "4089d485db4040c1",
    "source": "kj_free_ai_tokens",
    "title": "SambaNova · SambaNova 免费评估：gpt-oss-120b 每天最多 20 万 Token",
    "url": "https://cloud.sambanova.ai"
@@ -2929,43 +2929,43 @@
    "url": "https://www.scnet.cn/home/subject/center/index.html"
   },
   "kj:scnet-double11-100m": {
-   "detail": "cn · signup_bonus · verified · 2026-12-05T01:32:59+08:00 · 限活动期新注册账号，每号一次、每日限量；在客户端「新人专享」领取。初始默认 GLM-5.3-Flash，实际型号以到账为准。额度用完前停止，超额自动扣现金余额。",
-   "sig": "de55cbe941034e36",
+   "detail": "cn · signup_bonus · verified · 2026-12-12T03:33:15Z · 限活动期新注册账号，每号一次、每日限量；在客户端「新人专享」领取。初始默认 GLM-5.3-Flash，实际型号以到账为准。额度用完前停止，超额自动扣现金余额。",
+   "sig": "5740dd54738ecaad",
    "source": "kj_free_ai_tokens",
    "title": "国家超算互联网 · 超算互联网年终新人礼：一次性 1 亿 Token，领后 30 天有效",
    "url": "https://www.scnet.cn/home/subject/double11/index.html"
   },
   "kj:sensenova-lite": {
-   "detail": "cn · free_tier · verified · 2026-12-08T12:30:00+08:00 · 12-08 直核官方 Token Plan 页：免费档模型为 SenseNova 6.8 Flash 与 U1.6 Lite（原记录的 Flash Lite/U1 Fast 名称已换代），页标 ¥0/月。",
-   "sig": "d814669e481c24af",
+   "detail": "cn · free_tier · verified · 2026-12-12T03:33:15Z · 12-08 直核官方 Token Plan 页：免费档模型为 SenseNova 6.8 Flash 与 U1.6 Lite（原记录的 Flash Lite/U1 Fast 名称已换代），页标 ¥0/月。",
+   "sig": "06b6721b237000c1",
    "source": "kj_free_ai_tokens",
    "title": "商汤日日新 · 商汤日日新 Token Plan：Free 公测开放（¥0/月），含 SenseNova 6.8 Flash 与 U1.6 Lite，支持 Skills 体系与 OpenClaw 集成",
    "url": "https://www.sensenova.cn/token-plan"
   },
   "kj:siliconflow-freemodels": {
-   "detail": "cn · free_model · stale · 2026-12-08T12:30:00+08:00 · 按官方价表选择当前标为免费的精确型号，资源和额度按模型及账户限流。Xing4.0-29B 已公告 12 月 4 日下线；Xing4.1-Preview 属独立限时活动。",
-   "sig": "7027af9f43fc73da",
+   "detail": "cn · free_model · verified · 2026-12-12T01:36:09+08:00 · 按官方价表选择当前标为免费的精确型号，资源和额度按模型及账户限流。Xing4.0-29B 已公告 12 月 4 日下线；Xing4.1-Preview 属独立限时活动；XingChenAGI 的 3 款语音识别模型自 2026-12-14 00:00（北京时间）起改为按音频时长计费。",
+   "sig": "73f63e55595c95ce",
    "source": "kj_free_ai_tokens",
    "title": "硅基流动 · 硅基流动零价模型：BGE 向量/重排、Hunyuan-MT-7B、PaddleOCR-VL-1.5、Kolors、SenseVoiceSmall 等",
    "url": "https://siliconflow.cn/pricing"
   },
   "kj:somark-oxr-free-api": {
-   "detail": "global · free_model · stale · 2026-12-05T01:32:59+08:00 · 官方公开免费 API 支持文档和图片解析，无需注册或 Key；容量有限、可能排队。按官方资源区访问国内或国际入口。",
-   "sig": "880438ce55498b3d",
+   "detail": "global · free_model · verified · 2026-12-12T01:36:09+08:00 · 官方公开免费 API 支持文档和图片解析，无需注册或 Key；容量有限、可能排队。按官方资源区访问国内或国际入口。",
+   "sig": "e738e547848a5516",
    "source": "kj_free_ai_tokens",
    "title": "SoMark OXR · SoMark OXR：免费文档解析 API",
    "url": "https://somark.cn/oxr"
   },
   "kj:tencenthub-signup": {
-   "detail": "cn · limited_promo · stale · 2026-12-05T01:32:59+08:00 · 每个主账号一次免费体验：控制台「模型广场」右上角“新用户福利免费体验”或「开通管理」页左上角免费体验卡片“领取免费资源”，弹窗勾选模型后立即领取；支持免费体验的模型首次调用时平台自动领取，每个账号每个模型仅可领取一次。免费额度在主账号维度生效、同一账号下所有模型共享，不可转让、不可叠加、不可兑换现金——多模型标称 100 万不按模型数量相加，账本保守只计一份。本期发放截至 2026-12-31（后",
-   "sig": "47b51412f6abc638",
+   "detail": "cn · limited_promo · verified · 2026-12-12T01:36:09+08:00 · 每个主账号一次免费体验：控制台「模型广场」右上角“新用户福利免费体验”或「开通管理」页左上角免费体验卡片“领取免费资源”，弹窗勾选模型后立即领取；支持免费体验的模型首次调用时平台自动领取，每个账号每个模型仅可领取一次。免费额度在主账号维度生效、同一账号下所有模型共享，不可转让、不可叠加、不可兑换现金——多模型标称 100 万不按模型数量相加，账本保守只计一份。本期发放截至 2026-12-31（后",
+   "sig": "41d4d50abe2dcda9",
    "source": "kj_free_ai_tokens",
    "title": "腾讯云 TokenHub · 腾讯云 TokenHub 新人体验包，主账号共享额度：所有语言模型与所有多模态理解模型均提供 100 万 Tokens 免费体验额度、有效期 1 年；视觉模型免费包按积分计（视频生成 YT-Video-HumanActor 50 积分；3D 生成官方体验包表列型号各 100 积分，均 1 年）。控制台「模型广场」或「开通管理」弹窗勾选领取，支持免费体验的模型首次调用自动领取；本期发放截至 2026",
    "url": "https://cloud.tencent.com/document/product/1823/130053"
   },
   "kj:vmodel-new-10usd": {
-   "detail": "global · signup_bonus · verified · 2026-12-05T01:32:59+08:00 · 注册附 $10 试用金，无需订阅或信用卡；按模型和任务收费，以后台为准。",
-   "sig": "ee8ad438150344f8",
+   "detail": "global · signup_bonus · verified · 2026-12-12T03:33:15Z · 注册附 $10 试用金，无需订阅或信用卡；按模型和任务收费，以后台为准。",
+   "sig": "894950e270a31c36",
    "source": "kj_free_ai_tokens",
    "title": "VModel · VModel：新用户 $10 API 额度",
    "url": "https://vmodel.ai/"
@@ -2985,18 +2985,25 @@
    "url": "https://xinghuo.xfyun.cn"
   },
   "kj:zed-pro-trial-5usd": {
-   "detail": "global · signup_bonus · stale · 2026-12-05T01:32:59+08:00 · 在账户页开始试用，无需信用卡。Zed 与 Delta 共用 $5，耗尽或满 14 天结束。",
-   "sig": "e20fa3cc2c5cf390",
+   "detail": "global · signup_bonus · verified · 2026-12-12T01:36:09+08:00 · 在账户页开始试用，无需信用卡。Zed 与 Delta 共用 $5，耗尽或满 14 天结束。",
+   "sig": "8924fa466c8df49f",
    "source": "kj_free_ai_tokens",
    "title": "Zed · Zed Pro 试用：$5 GPT-6 Luna 用量或 14 天，先到者结束",
    "url": "https://dashboard.zed.dev/"
   },
   "kj:zhipu-flash-free": {
-   "detail": "cn · free_tier · verified · 2026-12-08T12:30:00+08:00 · 免费文本和视觉模型的输入、输出为 0 元。GLM-5.3-Flash API 按量计费，限免的是缓存存储。",
-   "sig": "b7a97a81e36ee3c8",
+   "detail": "cn · free_tier · verified · 2026-12-12T01:36:09+08:00 · 免费文本和视觉模型的输入、输出为 0 元。GLM-5.3-Flash API 按量计费，限免的是缓存存储。",
+   "sig": "edc668ef56bdf9d3",
    "source": "kj_free_ai_tokens",
-   "title": "智谱 BigModel · BigModel 定价表列出 8 款免费模型，覆盖文本、视觉、图像与视频生成",
+   "title": "智谱 BigModel · BigModel 定价表列出多款输入输出均 0 元的模型：文本 GLM-4.7-Flash、GLM-4-Flash-250414、GLM-Z1-Flash，视觉 GLM-4.6V-Flash、GLM-4V-Flash、GLM-4.1V-Thinking-Flash，另有免费的 CogView-3-Flash 图像生成档",
    "url": "https://docs.bigmodel.cn/cn/guide/start/pricing.md"
+  },
+  "kj:zhipu-signup": {
+   "detail": "cn · invite_bonus · verified · 2026-12-12T01:36:09+08:00 · 官方活动页「活动五：推荐有礼」：经专属邀请链接注册并完成实名认证的新用户，与邀请人均获赠 2000 万 GLM-4.5-Air Tokens 额度（按标准刊例价计）；被邀请人另得 2500 万 Tokens 新用户礼包。实际到账与适用范围以控制台为准。",
+   "sig": "ab705f129708ef34",
+   "source": "kj_free_ai_tokens",
+   "title": "智谱 BigModel · 智谱 BigModel 官方邀请页显示：新用户 2,000 万 Tokens 体验包",
+   "url": "https://www.bigmodel.cn/invite?icode=eUl1wdEIVwRcyrZiWuHpLZmwcr074zMJTpgMb8zZZvg%3D"
   },
   "leb:016b7ce836f11510": {
    "detail": "<p>Recently I started to outgrow my Synology NAS. I wanted to add some more storage and had some old 6TB WD Blacks hanging around, so I thought - why not a small 2-bay system? They're very cheap. I thought about another Synology but then remembered the UGREEN ",
@@ -3061,13 +3068,6 @@
    "title": "[BONUS CODE] Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and TONS MORE From RackNerd! Get a 1GB VPS for Only $21.99/YEAR!",
    "url": "https://lowendbox.com/blog/bonus-code-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-from-racknerd-get-a-1gb-vps-for-only-21-99-year/"
   },
-  "leb:587c0b859d85db44": {
-   "detail": "<p>$20/year for a VPS is a great price for a VPS anywhere, but when it's in a hard-to-find geography like Japan or Hong Kong...wow! Black Friday magic! This offer comes courtesy of Starry Network (aka StarryDNS). </p> <p>The post <a href=\"https://lowendbox.com",
-   "sig": "9ad58e5bb40fa492",
-   "source": "lowendbox",
-   "title": "[BLACK FRIDAY] Starry Network has a Special $20/Year VPS Offer in Japan, Hong Kong, and MORE! Wow!",
-   "url": "https://lowendbox.com/blog/black-friday-starry-network-has-a-special-20-year-vps-offer-in-japan-hong-kong-and-more-wow/"
-  },
   "leb:6a1bfd1ffb0271c4": {
    "detail": "<p>Welcome, HostCry! They're a Pakistan-based hosting provider who's been in business since 2017, providing a wide range of hosting and domain-related services. Today they're bringing a special offer for our readers: $7.99/month for a 4GB VPS with 2 cores and ",
    "sig": "1694e7f1b11ab19f",
@@ -3095,6 +3095,13 @@
    "source": "lowendbox",
    "title": "[CYBER MONDAY] RackNerd Deals Still Available!! KVM VPS from $15.98/Year, AdminBolt Hosting from $9.49/Year, the New ctrl Panel, and Hundreds of Giveaways!",
    "url": "https://lowendbox.com/blog/cyber-monday-racknerd-deals-still-available-kvm-vps-from-15-98-year-adminbolt-hosting-from-9-49-year-the-new-ctrl-panel-and-hundreds-of-giveaways/"
+  },
+  "leb:b54496281c0bb63d": {
+   "detail": "<p>I guess the guys over at DediRock are not watching their calendars closely, because I got an email this week with an amazing deal!</p> <p>The post <a href=\"https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vp",
+   "sig": "19ac4be18c4ba4e2",
+   "source": "lowendbox",
+   "title": "Hey Guys, Keep This Quiet: DediRock Forgot Black Friday is Over – Get a 2GB VPS for Only $12.88/YEAR!",
+   "url": "https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vps-for-only-12-88-year/"
   },
   "leb:caaaadd0b60db84a": {
    "detail": "<p>A few weeks ago, LowEndTalk put out a call for providers selling GPU containers and AI-friendly VPSes to make themselves known. We've received quite a few replies and we're going to be featuring them over the next couple weeks. Up first: dataforest!</p> <p>",
@@ -3636,78 +3643,78 @@
    "url": "https://openrouter.ai/~recursive/flint-latest:free"
   },
   "perq:ai21-free-trial": {
-   "detail": "$10 credits for 7 days, no credit card · New AI21 accounts · 2026-12-11T06:24:12-05:00",
-   "sig": "cd426d663840a4e1",
+   "detail": "$10 credits for 7 days, no credit card · New AI21 accounts · 2026-12-12T06:21:05-05:00",
+   "sig": "b3cb1cff253b46e1",
    "source": "perq",
    "title": "AI21 Labs · signup credit",
    "url": "https://www.ai21.com/pricing/"
   },
   "perq:akamai-100-credit": {
-   "detail": "US$100 credit for new accounts · New Akamai Cloud accounts · 2026-12-11T06:24:12-05:00",
-   "sig": "bb6699d5bf47da34",
+   "detail": "US$100 credit for new accounts · New Akamai Cloud accounts · 2026-12-12T06:21:05-05:00",
+   "sig": "c4f6d8d76a8c11b1",
    "source": "perq",
    "title": "Akamai Cloud (Linode) · signup credit",
    "url": "https://www.akamai.com/lp/free-credit-100"
   },
   "perq:anyscale-100-credit": {
-   "detail": "$100 credit to get started · New Anyscale accounts · 2026-12-11T06:24:12-05:00",
-   "sig": "f7d9dead3d32b9f6",
+   "detail": "$100 credit to get started · New Anyscale accounts · 2026-12-12T06:21:05-05:00",
+   "sig": "16a67a198243948d",
    "source": "perq",
    "title": "Anyscale · signup credit",
    "url": "https://www.anyscale.com/pricing"
   },
   "perq:aws-activate-credits": {
-   "detail": "Up to $200,000 in AWS Activate Credits (additional credits for AI startups) · Pre-Series B, founded in last 10 years, AWS account on Paid Tier plan · 2026-12-11T06:24:12-05:00",
-   "sig": "351e53f4f7523f51",
+   "detail": "Up to $200,000 in AWS Activate Credits (additional credits for AI startups) · Pre-Series B, founded in last 10 years, AWS account on Paid Tier plan · 2026-12-12T06:21:05-05:00",
+   "sig": "282a1188debf1c4b",
    "source": "perq",
    "title": "AWS · startup program",
    "url": "https://aws.amazon.com/startups/credits/"
   },
   "perq:aws-activate-founders": {
-   "detail": "Up to $5,000 USD in Activate Credits (start with $1,000) · Self-funded startups · 2026-12-11T06:24:12-05:00",
-   "sig": "1c3cca2ad1362c79",
+   "detail": "Up to $5,000 USD in Activate Credits (start with $1,000) · Self-funded startups · 2026-12-12T06:21:05-05:00",
+   "sig": "cafc1be313676416",
    "source": "perq",
    "title": "AWS · startup program",
    "url": "https://aws.amazon.com/startups/credits/"
   },
   "perq:aws-free-tier-credits": {
-   "detail": "Up to $200 in credits ($100 at signup + up to $100 earned) over 6 months · New AWS customers (Free plan) · 2026-12-11T06:24:12-05:00",
-   "sig": "4e24e84ecea410fb",
+   "detail": "Up to $200 in credits ($100 at signup + up to $100 earned) over 6 months · New AWS customers (Free plan) · 2026-12-12T06:21:05-05:00",
+   "sig": "e85ec8889f2989b2",
    "source": "perq",
    "title": "AWS · signup credit",
    "url": "https://aws.amazon.com/free/"
   },
   "perq:azure-for-students": {
-   "detail": "$100 credit to use within 12 months, renewable yearly; no credit card · Full-time university students (school email) · 2026-12-11T06:24:12-05:00",
-   "sig": "da6cd769b457ca99",
+   "detail": "$100 credit to use within 12 months, renewable yearly; no credit card · Full-time university students (school email) · 2026-12-12T06:21:05-05:00",
+   "sig": "8a94359dbb672e02",
    "source": "perq",
    "title": "Microsoft Azure · student/education",
    "url": "https://azure.microsoft.com/en-us/free/students"
   },
   "perq:azure-free-account": {
-   "detail": "$200 credit to use within 30 days + 65+ always-free services · New Azure customers · 2026-12-11T06:24:12-05:00",
-   "sig": "5d359a47104727bd",
+   "detail": "$200 credit to use within 30 days + 65+ always-free services · New Azure customers · 2026-12-12T06:21:05-05:00",
+   "sig": "8f548f8f605852c3",
    "source": "perq",
    "title": "Microsoft Azure · signup credit",
    "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account"
   },
   "perq:baseten-signup-credits": {
-   "detail": "Free credits for new accounts (amount not stated) · New Baseten accounts · 2026-12-11T06:24:12-05:00",
-   "sig": "7219191f79afea9e",
+   "detail": "Free credits for new accounts (amount not stated) · New Baseten accounts · 2026-12-12T06:21:05-05:00",
+   "sig": "8fdc42e2a7d1e620",
    "source": "perq",
    "title": "Baseten · signup credit",
    "url": "https://docs.baseten.co/organization/billing"
   },
   "perq:baseten-startups": {
-   "detail": "Up to $25,000 credits (Dedicated Inference/Training) + up to $2,500 Model APIs · Eligible startups · 2026-12-11T06:24:12-05:00",
-   "sig": "80855a94da5bf66d",
+   "detail": "Up to $25,000 credits (Dedicated Inference/Training) + up to $2,500 Model APIs · Eligible startups · 2026-12-12T06:21:05-05:00",
+   "sig": "2c978e83b4cb1584",
    "source": "perq",
    "title": "Baseten · startup program",
    "url": "https://www.baseten.co/talk-to-us/startup-program"
   },
   "perq:cerebras-promo-credit": {
-   "detail": "One-time $5 promotional credit (expires 30 days after activation) · Accounts that add a valid payment method · 2026-12-11T06:24:12-05:00",
-   "sig": "047db4509f89cf20",
+   "detail": "One-time $5 promotional credit (expires 30 days after activation) · Accounts that add a valid payment method · 2026-12-12T06:21:05-05:00",
+   "sig": "c04e33a0d5653e01",
    "source": "perq",
    "title": "Cerebras · signup credit",
    "url": "https://www.cerebras.ai/pricing"
@@ -3727,50 +3734,50 @@
    "url": "https://claude.com/programs/startups"
   },
   "perq:claude-startups-vc-credits": {
-   "detail": "Up to $100K in additional API credits, claimed through your VC · Startups backed by a VC in Anthropic's partner network · 2026-12-11T06:24:12-05:00",
-   "sig": "d39d2cedef8d9485",
+   "detail": "Up to $100K in additional API credits, claimed through your VC · Startups backed by a VC in Anthropic's partner network · 2026-12-12T06:21:05-05:00",
+   "sig": "bf5a26a34b29950b",
    "source": "perq",
    "title": "Anthropic (Claude) · accelerator perk",
    "url": "https://claude.com/programs/startups"
   },
   "perq:cloudflare-startups": {
-   "detail": "Up to $350k in credits (tiers $10k / $100k / $350k). Effective Dec 1, 2026 and for all incoming startups, Workers AI is not covered by credits; until Dec 1, existing startups have Workers AI covered u · Early-stage companies; Tier 3 needs no minimum funding · 2026-12-11T06:24:12-05:00",
-   "sig": "b8eb44a5c1e6454e",
+   "detail": "Up to $350k in credits (tiers $10k / $100k / $350k). Effective Dec 1, 2026 and for all incoming startups, Workers AI is not covered by credits; until Dec 1, existing startups have Workers AI covered u · Early-stage companies; Tier 3 needs no minimum funding · 2026-12-12T06:21:05-05:00",
+   "sig": "b92ce5702ea6e7bb",
    "source": "perq",
    "title": "Cloudflare · startup program",
    "url": "https://www.cloudflare.com/startups/"
   },
   "perq:cloudflare-workers-ai-free": {
-   "detail": "10,000 Neurons per day free on Workers AI · Anyone on Workers Free or Paid · 2026-12-11T06:24:12-05:00",
-   "sig": "0b5a0360a64b74fe",
+   "detail": "10,000 Neurons per day free on Workers AI · Anyone on Workers Free or Paid · 2026-12-12T06:21:05-05:00",
+   "sig": "242e75a66a7ab001",
    "source": "perq",
    "title": "Cloudflare · free tier",
    "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/"
   },
   "perq:cohere-trial-keys": {
-   "detail": "Free Trial API key (rate-limited; 1,000 API calls/month cap) · All new Cohere accounts · 2026-12-11T06:24:12-05:00",
-   "sig": "ee2716fb1140bb2f",
+   "detail": "Free Trial API key (rate-limited; 1,000 API calls/month cap) · All new Cohere accounts · 2026-12-12T06:21:05-05:00",
+   "sig": "9922c9ae97ced4b4",
    "source": "perq",
    "title": "Cohere · free tier",
    "url": "https://cohere.com/pricing"
   },
   "perq:databricks-trial": {
-   "detail": "Up to $400 in free usage on trial · New Databricks trial accounts · 2026-12-11T06:24:12-05:00",
-   "sig": "86530c0cf35a777c",
+   "detail": "Up to $400 in free usage on trial · New Databricks trial accounts · 2026-12-12T06:21:05-05:00",
+   "sig": "908f6e522339cddf",
    "source": "perq",
    "title": "Databricks · signup credit",
    "url": "https://www.databricks.com/try-databricks"
   },
   "perq:daytona-free-compute": {
-   "detail": "$200 in free compute included · New Daytona accounts · 2026-12-11T06:24:12-05:00",
-   "sig": "af77474c59b6553a",
+   "detail": "$200 in free compute included · New Daytona accounts · 2026-12-12T06:21:05-05:00",
+   "sig": "c515d8b9aa715179",
    "source": "perq",
    "title": "Daytona · signup credit",
    "url": "https://www.daytona.io/pricing"
   },
   "perq:daytona-startup-grid": {
-   "detail": "Up to $100k in Daytona credits · Startups · 2026-12-11T06:24:12-05:00",
-   "sig": "a17b8f948c279c3c",
+   "detail": "Up to $100k in Daytona credits · Startups · 2026-12-12T06:21:05-05:00",
+   "sig": "93ab48ef4a7b51f4",
    "source": "perq",
    "title": "Daytona · startup program",
    "url": "https://www.daytona.io/startups"
@@ -3783,148 +3790,148 @@
    "url": "https://www.digitalocean.com/startups"
   },
   "perq:e2b-hobby-credit": {
-   "detail": "$100 one-time usage credit (Hobby, no credit card) · New E2B accounts · 2026-12-11T06:24:12-05:00",
-   "sig": "6589e87d4e1038a0",
+   "detail": "$100 one-time usage credit (Hobby, no credit card) · New E2B accounts · 2026-12-12T06:21:05-05:00",
+   "sig": "eb720f3a6ac74c57",
    "source": "perq",
    "title": "E2B · signup credit",
    "url": "https://e2b.dev/pricing"
   },
   "perq:e2b-startups": {
-   "detail": "One-time $20,000 in E2B credits + Pro tier · Startups raised <$5M, <3 years old, first-time E2B users · 2026-12-11T06:24:12-05:00",
-   "sig": "f9756a37ff95a724",
+   "detail": "One-time $20,000 in E2B credits + Pro tier · Startups raised <$5M, <3 years old, first-time E2B users · 2026-12-12T06:21:05-05:00",
+   "sig": "599152b9400c1292",
    "source": "perq",
    "title": "E2B · startup program",
    "url": "https://e2b.dev/startups"
   },
   "perq:fireworks-starter-credit": {
-   "detail": "$1 starter credit · New Fireworks accounts · 2026-12-11T06:24:12-05:00",
-   "sig": "e3b0ee3171017032",
+   "detail": "$1 starter credit · New Fireworks accounts · 2026-12-12T06:21:05-05:00",
+   "sig": "213e947215e69852",
    "source": "perq",
    "title": "Fireworks AI · signup credit",
    "url": "https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit"
   },
   "perq:fireworks-startups": {
-   "detail": "Fireworks for Startups program credits (amount not stated publicly) · Private for-profit, founded within 5 years, VC-backed >$500k, not Series D+ · 2026-12-11T06:24:12-05:00",
-   "sig": "f2f0526db6339828",
+   "detail": "Fireworks for Startups program credits (amount not stated publicly) · Private for-profit, founded within 5 years, VC-backed >$500k, not Series D+ · 2026-12-12T06:21:05-05:00",
+   "sig": "87a3403828294de6",
    "source": "perq",
    "title": "Fireworks AI · startup program",
    "url": "https://fireworks.ai/blog/fireworks-startup-program-credits"
   },
   "perq:gcp-free-trial-300": {
-   "detail": "$300 in free credit for new customers · New Google Cloud customers · 2026-12-11T06:24:12-05:00",
-   "sig": "75d677577b742695",
+   "detail": "$300 in free credit for new customers · New Google Cloud customers · 2026-12-12T06:21:05-05:00",
+   "sig": "b95335f0a1306e3e",
    "source": "perq",
    "title": "Google Cloud · signup credit",
    "url": "https://cloud.google.com/free"
   },
   "perq:gcp-startup-ai-tier": {
-   "detail": "Up to $350,000 Google Cloud credits over 2 years (AI-first: 100% up to $250,000 in Year 1) · AI startups using Gemini; Pre-Seed/Seed within 5 yrs or Series A within 12 months; founded within 5 years; not >$5,000 GCP credits before · 2026-12-11T06:24:12-05:00",
-   "sig": "3c43023b0895b70c",
+   "detail": "Up to $350,000 Google Cloud credits over 2 years (AI-first: 100% up to $250,000 in Year 1) · AI startups using Gemini; Pre-Seed/Seed within 5 yrs or Series A within 12 months; founded within 5 years; not >$5,000 GCP credits before · 2026-12-12T06:21:05-05:00",
+   "sig": "142132e5350ba7a8",
    "source": "perq",
    "title": "Google Cloud · startup program",
    "url": "https://cloud.google.com/startup/ai"
   },
   "perq:gcp-startup-program": {
-   "detail": "Up to $350,000 in Cloud credits over two years · Startups; tiers by stage (see page) · 2026-12-11T06:24:12-05:00",
-   "sig": "4715f672bdfb089c",
+   "detail": "Up to $350,000 in Cloud credits over two years · Startups; tiers by stage (see page) · 2026-12-12T06:21:05-05:00",
+   "sig": "502efd8609c87d77",
    "source": "perq",
    "title": "Google Cloud · startup program",
    "url": "https://cloud.google.com/startup"
   },
   "perq:gemini-api-free-tier": {
-   "detail": "Free of charge input/output on Free Tier models (rate-limited) · Anyone with an AI Studio API key (free tier project) · 2026-12-11T06:24:12-05:00",
-   "sig": "03703dfeee9db489",
+   "detail": "Free of charge input/output on Free Tier models (rate-limited) · Anyone with an AI Studio API key (free tier project) · 2026-12-12T06:21:05-05:00",
+   "sig": "b0256412a124ce79",
    "source": "perq",
    "title": "Google (Gemini API) · free tier",
    "url": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   "perq:github-copilot-free": {
-   "detail": "Copilot Free plan ($0, limited chat and agent usage) · Any GitHub user · 2026-12-11T06:24:12-05:00",
-   "sig": "477ec1270ad5c85a",
+   "detail": "Copilot Free plan ($0, limited chat and agent usage) · Any GitHub user · 2026-12-12T06:21:05-05:00",
+   "sig": "0ca75247fd47d686",
    "source": "perq",
    "title": "GitHub Copilot · free tier",
    "url": "https://github.com/features/copilot/plans"
   },
   "perq:github-pack-camber": {
-   "detail": "Free Camber Student plan: 40 compute hours, 50 GB storage, 50 agent messages/month · GitHub Student Pack members · 2026-12-11T06:24:12-05:00",
-   "sig": "4d53fa470c558e88",
+   "detail": "Free Camber Student plan: 40 compute hours, 50 GB storage, 50 agent messages/month · GitHub Student Pack members · 2026-12-12T06:21:05-05:00",
+   "sig": "9480216dd7b4438c",
    "source": "perq",
    "title": "Camber (via GitHub Student Pack) · student/education",
    "url": "https://education.github.com/pack"
   },
   "perq:github-pack-heroku": {
-   "detail": "$13 USD/month credit for 24 months · GitHub Student Pack members · 2026-12-11T06:24:12-05:00",
-   "sig": "a70ed8f118894e91",
+   "detail": "$13 USD/month credit for 24 months · GitHub Student Pack members · 2026-12-12T06:21:05-05:00",
+   "sig": "158e7ca6edd08357",
    "source": "perq",
    "title": "Heroku (via GitHub Student Pack) · student/education",
    "url": "https://education.github.com/pack"
   },
   "perq:github-student-pack": {
-   "detail": "Student Developer Pack (incl. $100 Azure credit, Heroku $13/month for 24 months, more) · Verified students 13+ (Azure offer 18+) · 2026-12-11T06:24:12-05:00",
-   "sig": "dc052adcfe799017",
+   "detail": "Student Developer Pack (incl. $100 Azure credit, Heroku $13/month for 24 months, more) · Verified students 13+ (Azure offer 18+) · 2026-12-12T06:21:05-05:00",
+   "sig": "12d73dea92212a38",
    "source": "perq",
    "title": "GitHub · student/education",
    "url": "https://education.github.com/pack"
   },
   "perq:groq-free-plan": {
-   "detail": "Free Plan with per-model rate limits (RPM/RPD/TPM/TPD) · Anyone with a GroqCloud account · 2026-12-11T06:24:12-05:00",
-   "sig": "31700aab0c63aaec",
+   "detail": "Free Plan with per-model rate limits (RPM/RPD/TPM/TPD) · Anyone with a GroqCloud account · 2026-12-12T06:21:05-05:00",
+   "sig": "af643231a76450c3",
    "source": "perq",
    "title": "Groq · free tier",
    "url": "https://console.groq.com/docs/rate-limits"
   },
   "perq:hf-community-gpu-grants": {
-   "detail": "Community GPU Grants for Spaces + free CPU Basic hardware · Builders of community Spaces · 2026-12-11T06:24:12-05:00",
-   "sig": "a4927b024a8fccf5",
+   "detail": "Community GPU Grants for Spaces + free CPU Basic hardware · Builders of community Spaces · 2026-12-12T06:21:05-05:00",
+   "sig": "25d9dc25dff90f77",
    "source": "perq",
    "title": "Hugging Face · free tier",
    "url": "https://huggingface.co/docs/hub/spaces-gpus"
   },
   "perq:ibm-cloud-powervs2500": {
-   "detail": "USD 2,500 in credits for IBM Power Virtual Server · New PowerVS users per IBM terms · 2026-12-11T06:24:12-05:00",
-   "sig": "dc087f9fbdcf977a",
+   "detail": "USD 2,500 in credits for IBM Power Virtual Server · New PowerVS users per IBM terms · 2026-12-12T06:21:05-05:00",
+   "sig": "5d3545ff4e5b153b",
    "source": "perq",
    "title": "IBM Cloud · promo code",
    "url": "https://www.ibm.com/products/offers-and-discounts"
   },
   "perq:ibm-cloud-trycos": {
-   "detail": "Up to USD 500 in free credits for first 3 months (Cloud Object Storage) · New IBM Cloud users provisioning COS · 2026-12-11T06:24:12-05:00",
-   "sig": "443328646ca1d858",
+   "detail": "Up to USD 500 in free credits for first 3 months (Cloud Object Storage) · New IBM Cloud users provisioning COS · 2026-12-12T06:21:05-05:00",
+   "sig": "54f779a7b7ec2eff",
    "source": "perq",
    "title": "IBM Cloud · promo code",
    "url": "https://www.ibm.com/products/cloud/free"
   },
   "perq:ibm-cloud-vpc1000": {
-   "detail": "USD 1,000 credit for 120 days on Bare Metal Servers for VPC (excludes GPU profiles) · Net-new IBM Cloud accounts · 2026-12-11T06:24:12-05:00",
-   "sig": "107b14ab9b582d94",
+   "detail": "USD 1,000 credit for 120 days on Bare Metal Servers for VPC (excludes GPU profiles) · Net-new IBM Cloud accounts · 2026-12-12T06:21:05-05:00",
+   "sig": "ef7d9baf6340804d",
    "source": "perq",
    "title": "IBM Cloud · promo code",
    "url": "https://www.ibm.com/products/cloud/free"
   },
   "perq:jina-free-tokens": {
-   "detail": "10M free tokens with every new API key · New API keys · 2026-12-11T06:24:12-05:00",
-   "sig": "27d10b5d319b145a",
+   "detail": "10M free tokens with every new API key · New API keys · 2026-12-12T06:21:05-05:00",
+   "sig": "43aa4dceae741ec0",
    "source": "perq",
    "title": "Jina AI · free tier",
    "url": "https://jina.ai/reader/"
   },
   "perq:kaggle-free-gpu": {
-   "detail": "Free access to NVIDIA Tesla P100 GPUs in notebooks (weekly quota) · Kaggle users (phone-verified) · 2026-12-11T06:24:12-05:00",
-   "sig": "ef552ee29274920b",
+   "detail": "Free access to NVIDIA Tesla P100 GPUs in notebooks (weekly quota) · Kaggle users (phone-verified) · 2026-12-12T06:21:05-05:00",
+   "sig": "7bb15b4005651194",
    "source": "perq",
    "title": "Kaggle · free tier",
    "url": "https://www.kaggle.com/docs/efficient-gpu-usage"
   },
   "perq:lambda-research-grant": {
-   "detail": "Up to $5,000 in cloud credits for qualifying researchers · Qualifying researchers · 2026-12-11T06:24:12-05:00",
-   "sig": "a2ed7396d97b7131",
+   "detail": "Up to $5,000 in cloud credits for qualifying researchers · Qualifying researchers · 2026-12-12T06:21:05-05:00",
+   "sig": "46b5b5fea05d1dcf",
    "source": "perq",
    "title": "Lambda · student/education",
    "url": "https://lambda.ai/research"
   },
   "perq:mistral-free-mode": {
-   "detail": "Free mode: monthly allowance for trying Vibe and Studio (no API usage) · Any Mistral Studio account · 2026-12-11T06:24:12-05:00",
-   "sig": "1b2e31a187520dab",
+   "detail": "Free mode: monthly allowance for trying Vibe and Studio (no API usage) · Any Mistral Studio account · 2026-12-12T06:21:05-05:00",
+   "sig": "1332b4d0aad1c779",
    "source": "perq",
    "title": "Mistral AI · free tier",
    "url": "https://docs.mistral.ai/admin/billing-usage/usage-limits"
@@ -3937,64 +3944,64 @@
    "url": "https://mistral.ai/pricing/"
   },
   "perq:modal-academic-grants": {
-   "detail": "Up to $10k free compute credits for academics · Graduate students, labs, researchers · 2026-12-11T06:24:12-05:00",
-   "sig": "fd84736267983f1b",
+   "detail": "Up to $10k free compute credits for academics · Graduate students, labs, researchers · 2026-12-12T06:21:05-05:00",
+   "sig": "fb69d2b4ae7d05a4",
    "source": "perq",
    "title": "Modal · student/education",
    "url": "https://modal.com/pricing"
   },
   "perq:modal-starter-30": {
-   "detail": "$30/month free compute credits (Starter plan) · Anyone on Modal Starter · 2026-12-11T06:24:12-05:00",
-   "sig": "5353a8f5cf356aa4",
+   "detail": "$30/month free compute credits (Starter plan) · Anyone on Modal Starter · 2026-12-12T06:21:05-05:00",
+   "sig": "a65abea26aaa6e6e",
    "source": "perq",
    "title": "Modal · free tier",
    "url": "https://modal.com/pricing"
   },
   "perq:modal-startups": {
-   "detail": "Startup credits for VC-backed startups (tiered; see page) · Raised VC from Modal partner network or >$1m from any fund · 2026-12-11T06:24:12-05:00",
-   "sig": "544b02e259de4f08",
+   "detail": "Startup credits for VC-backed startups (tiered; see page) · Raised VC from Modal partner network or >$1m from any fund · 2026-12-12T06:21:05-05:00",
+   "sig": "0e771f30da32f8ad",
    "source": "perq",
    "title": "Modal · startup program",
    "url": "https://modal.com/startups"
   },
   "perq:mongodb-for-startups": {
-   "detail": "Up to $15,000 in MongoDB Atlas credits + Voyage AI tokens (tiered: Inspire/Grow/Innovate/Scale) · Bootstrapped through VC-backed startups · 2026-12-11T06:24:12-05:00",
-   "sig": "c775ab985f7bb765",
+   "detail": "Up to $15,000 in MongoDB Atlas credits + Voyage AI tokens (tiered: Inspire/Grow/Innovate/Scale) · Bootstrapped through VC-backed startups · 2026-12-12T06:21:05-05:00",
+   "sig": "92b4bf6a7ec24448",
    "source": "perq",
    "title": "MongoDB · startup program",
    "url": "https://www.mongodb.com/solutions/startups"
   },
   "perq:motherduck-lite": {
-   "detail": "Lite plan starting from $0 · Solo practitioners · 2026-12-11T06:24:12-05:00",
-   "sig": "8b8304e2d7d1eef0",
+   "detail": "Lite plan starting from $0 · Solo practitioners · 2026-12-12T06:21:05-05:00",
+   "sig": "f18268f65d5eb40a",
    "source": "perq",
    "title": "MotherDuck · free tier",
    "url": "https://motherduck.com/product/pricing/"
   },
   "perq:ms-for-startups": {
-   "detail": "Up to $150,000 in Startup credits (unlock up to $5,000 via business verification early on) · Startups (Microsoft for Startups) · 2026-12-11T06:24:12-05:00",
-   "sig": "b1817043bba4c2bc",
+   "detail": "Up to $150,000 in Startup credits (unlock up to $5,000 via business verification early on) · Startups (Microsoft for Startups) · 2026-12-12T06:21:05-05:00",
+   "sig": "7c3e9c543ba84d8a",
    "source": "perq",
    "title": "Microsoft · startup program",
    "url": "https://www.microsoft.com/en-us/startups"
   },
   "perq:nebius-startups": {
-   "detail": "Up to $50,000 in credits for Nebius AI Cloud or Token Factory, plus 100,000 Tavily credits, via approved VC partners · Companies that have raised $5M or more from an approved Nebius venture partner (both conditions apply) · 2026-12-11T06:24:12-05:00",
-   "sig": "77c8283339d9bb9d",
+   "detail": "Up to $50,000 in credits for Nebius AI Cloud or Token Factory, plus 100,000 Tavily credits, via approved VC partners · Companies that have raised $5M or more from an approved Nebius venture partner (both conditions apply) · 2026-12-12T06:21:05-05:00",
+   "sig": "4b25cb3ef92f8e3d",
    "source": "perq",
    "title": "Nebius · accelerator perk",
    "url": "https://nebius.com/startups"
   },
   "perq:neon-free": {
-   "detail": "Free Postgres plan, no time limit, no card (100 CU-hours/project) · Anyone · 2026-12-11T06:24:12-05:00",
-   "sig": "e234e8d5058899e6",
+   "detail": "Free Postgres plan, no time limit, no card (100 CU-hours/project) · Anyone · 2026-12-12T06:21:05-05:00",
+   "sig": "251bb66eb2b1fb46",
    "source": "perq",
    "title": "Neon · free tier",
    "url": "https://neon.com/pricing"
   },
   "perq:neon-startups": {
-   "detail": "Up to $200K in credits for Neon and Databricks (self-funded: up to $1,000 Neon credits) · Self-funded (<$1M) or VC-backed (≥$1M / recognized accelerator) · 2026-12-11T06:24:12-05:00",
-   "sig": "b0b9390daadf0f3b",
+   "detail": "Up to $200K in credits for Neon and Databricks (self-funded: up to $1,000 Neon credits) · Self-funded (<$1M) or VC-backed (≥$1M / recognized accelerator) · 2026-12-12T06:21:05-05:00",
+   "sig": "070d4544c415c3f6",
    "source": "perq",
    "title": "Neon / Databricks · startup program",
    "url": "https://neon.com/startups"
@@ -4007,134 +4014,134 @@
    "url": "https://novita.ai/pricing"
   },
   "perq:nvidia-inception": {
-   "detail": "Free cloud credits from NVIDIA and partners + partner offers (amount not stated) · AI startups · 2026-12-11T06:24:12-05:00",
-   "sig": "f3012ca58bbe3276",
+   "detail": "Free cloud credits from NVIDIA and partners + partner offers (amount not stated) · AI startups · 2026-12-12T06:21:05-05:00",
+   "sig": "310e804f82d9c3a6",
    "source": "perq",
    "title": "NVIDIA · startup program",
    "url": "https://www.nvidia.com/en-us/startups/"
   },
   "perq:openai-data-sharing-free-tokens": {
-   "detail": "Free daily token quota (e.g. 1M tokens/day on eligible models) when sharing traffic with OpenAI · Eligible API orgs that enable data sharing (offer shown in settings) · 2026-12-11T06:24:12-05:00",
-   "sig": "fd275fd682fb5bc6",
+   "detail": "Free daily token quota (e.g. 1M tokens/day on eligible models) when sharing traffic with OpenAI · Eligible API orgs that enable data sharing (offer shown in settings) · 2026-12-12T06:21:05-05:00",
+   "sig": "5e1f86b7e6dcf7e4",
    "source": "perq",
    "title": "OpenAI · free tier",
    "url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai"
   },
   "perq:openai-researcher-access": {
-   "detail": "Up to $1,000 of OpenAI API credits, valid 12 months · Researchers (esp. with limited resources); reviewed quarterly · 2026-12-11T06:24:12-05:00",
-   "sig": "bf3ac97f69989876",
+   "detail": "Up to $1,000 of OpenAI API credits, valid 12 months · Researchers (esp. with limited resources); reviewed quarterly · 2026-12-12T06:21:05-05:00",
+   "sig": "5517e06626caf5d9",
    "source": "perq",
    "title": "OpenAI · student/education",
    "url": "https://openai.com/form/researcher-access-program/"
   },
   "perq:openai-startups-vc": {
-   "detail": "API credits + dedicated support through eligible VC partners (amount not stated) · Startups backed by eligible OpenAI VC partners · 2026-12-11T06:24:12-05:00",
-   "sig": "29a997796c0c7530",
+   "detail": "API credits + dedicated support through eligible VC partners (amount not stated) · Startups backed by eligible OpenAI VC partners · 2026-12-12T06:21:05-05:00",
+   "sig": "501d27db734ab2d0",
    "source": "perq",
    "title": "OpenAI · startup program",
    "url": "https://openai.com/business/why-openai/startups/"
   },
   "perq:openrouter-free-models": {
-   "detail": "Free :free model variants — 50 requests/day (1,000/day after buying 10 credits), 20 RPM · Any OpenRouter account · 2026-12-11T06:24:12-05:00",
-   "sig": "cac85e1bccf096ad",
+   "detail": "Free :free model variants — 50 requests/day (1,000/day after buying 10 credits), 20 RPM · Any OpenRouter account · 2026-12-12T06:21:05-05:00",
+   "sig": "14be74375b8f7731",
    "source": "perq",
    "title": "OpenRouter · free tier",
    "url": "https://openrouter.ai/pricing"
   },
   "perq:oracle-free-tier": {
-   "detail": "US$300 cloud credit for 30 days + Always Free services · New Oracle Cloud accounts in select countries · 2026-12-11T06:24:12-05:00",
-   "sig": "003b4c502cf6a149",
+   "detail": "US$300 cloud credit for 30 days + Always Free services · New Oracle Cloud accounts in select countries · 2026-12-12T06:21:05-05:00",
+   "sig": "8262aab9dcba8e4e",
    "source": "perq",
    "title": "Oracle Cloud · signup credit",
    "url": "https://www.oracle.com/cloud/free/"
   },
   "perq:ovhcloud-startup-program": {
-   "detail": "€10,000 free cloud credits (Start) up to €100,000 (Scale) · Startups / scaleups · 2026-12-11T06:24:12-05:00",
-   "sig": "c9d53785d6f0fb64",
+   "detail": "€10,000 free cloud credits (Start) up to €100,000 (Scale) · Startups / scaleups · 2026-12-12T06:21:05-05:00",
+   "sig": "f10399941ee8590c",
    "source": "perq",
    "title": "OVHcloud · startup program",
    "url": "https://startup.ovhcloud.com/en/"
   },
   "perq:paperspace-free-gpu": {
-   "detail": "Free GPU tier for Gradient notebooks · Free account holders · 2026-12-11T06:24:12-05:00",
-   "sig": "3217fc560884b2ab",
+   "detail": "Free GPU tier for Gradient notebooks · Free account holders · 2026-12-12T06:21:05-05:00",
+   "sig": "b3d2c6e95230fd54",
    "source": "perq",
    "title": "Paperspace (DigitalOcean) · free tier",
    "url": "https://www.paperspace.com/pricing"
   },
   "perq:perplexity-decider-free-output": {
-   "detail": "pplx-decider models: free output tokens, $0.02/$0.01 per 1M input · Perplexity API users · 2026-12-11T06:24:12-05:00",
-   "sig": "bec6f8ccdb3e7e4a",
+   "detail": "pplx-decider models: free output tokens, $0.02/$0.01 per 1M input · Perplexity API users · 2026-12-12T06:21:05-05:00",
+   "sig": "45fa147bbb9929d5",
    "source": "perq",
    "title": "Perplexity · free tier",
    "url": "https://docs.perplexity.ai/docs/getting-started/pricing"
   },
   "perq:pinecone-standard-trial": {
-   "detail": "3-week Standard trial includes $300 credit · New Standard-plan trial users · 2026-12-11T06:24:12-05:00",
-   "sig": "9b65d1688ceee74d",
+   "detail": "3-week Standard trial includes $300 credit · New Standard-plan trial users · 2026-12-12T06:21:05-05:00",
+   "sig": "a729d023f0bb7b51",
    "source": "perq",
    "title": "Pinecone · signup credit",
    "url": "https://www.pinecone.io/pricing/"
   },
   "perq:pinecone-startups": {
-   "detail": "Free Standard Tier + Pro Support, plus usage credits and discounts · <100 employees, Series A or earlier · 2026-12-11T06:24:12-05:00",
-   "sig": "de2bce508b87e4b0",
+   "detail": "Free Standard Tier + Pro Support, plus usage credits and discounts · <100 employees, Series A or earlier · 2026-12-12T06:21:05-05:00",
+   "sig": "d33678c6014fc937",
    "source": "perq",
    "title": "Pinecone · startup program",
    "url": "https://www.pinecone.io/startup-program/"
   },
   "perq:qdrant-for-startups": {
-   "detail": "Cloud discount valid 12 months · Pre-seed/Seed/Series A, <5 years old, <$5M funding · 2026-12-11T06:24:12-05:00",
-   "sig": "30b8d3f28fccb821",
+   "detail": "Cloud discount valid 12 months · Pre-seed/Seed/Series A, <5 years old, <$5M funding · 2026-12-12T06:21:05-05:00",
+   "sig": "52c1bc9414a73073",
    "source": "perq",
    "title": "Qdrant · startup program",
    "url": "https://qdrant.tech/qdrant-for-startups/"
   },
   "perq:qdrant-free-tier": {
-   "detail": "Free forever single-node cluster (1GB RAM / 4GB disk) · Anyone · 2026-12-11T06:24:12-05:00",
-   "sig": "ad70fe48bea534a9",
+   "detail": "Free forever single-node cluster (1GB RAM / 4GB disk) · Anyone · 2026-12-12T06:21:05-05:00",
+   "sig": "28763313c9e0571e",
    "source": "perq",
    "title": "Qdrant · free tier",
    "url": "https://qdrant.tech/pricing/"
   },
   "perq:runpod-growth-tier": {
-   "detail": "$10K bonus credits on a $25K commit, or $25K bonus on a $50K commit (Growth Track) · VC-backed startups with production workloads · 2026-12-11T06:24:12-05:00",
-   "sig": "ec4315f4f84efbba",
+   "detail": "$10K bonus credits on a $25K commit, or $25K bonus on a $50K commit (Growth Track) · VC-backed startups with production workloads · 2026-12-12T06:21:05-05:00",
+   "sig": "f826ac663780c091",
    "source": "perq",
    "title": "RunPod · startup program",
    "url": "https://www.runpod.io/startup-program"
   },
   "perq:runpod-starter-tier": {
-   "detail": "$1K in free credits (Starter tier, startups that raised under $1M) · Earlier-stage startups with real AI workloads · 2026-12-11T06:24:12-05:00",
-   "sig": "20ddc8806b6b4702",
+   "detail": "$1K in free credits (Starter tier, startups that raised under $1M) · Earlier-stage startups with real AI workloads · 2026-12-12T06:21:05-05:00",
+   "sig": "0f2b372075f47a81",
    "source": "perq",
    "title": "RunPod · startup program",
    "url": "https://www.runpod.io/startup-program"
   },
   "perq:sambanova-community-credits": {
-   "detail": "Opportunity to earn credits via SambaNova Developer Community · SambaNova Cloud developers · 2026-12-11T06:24:12-05:00",
-   "sig": "f9c3f3c9162f1644",
+   "detail": "Opportunity to earn credits via SambaNova Developer Community · SambaNova Cloud developers · 2026-12-12T06:21:05-05:00",
+   "sig": "0a612cf85afc9b66",
    "source": "perq",
    "title": "SambaNova · free tier",
    "url": "https://cloud.sambanova.ai/plans"
   },
   "perq:scaleway-startup-program": {
-   "detail": "Up to €36,000 cost-coverage for cloud services · Startups from pre-seed to Series A (tiered) · 2026-12-11T06:24:12-05:00",
-   "sig": "99d8764901ab09f0",
+   "detail": "Up to €36,000 cost-coverage for cloud services · Startups from pre-seed to Series A (tiered) · 2026-12-12T06:21:05-05:00",
+   "sig": "3c0aeb8ea287173f",
    "source": "perq",
    "title": "Scaleway · startup program",
    "url": "https://www.scaleway.com/en/startup-program/"
   },
   "perq:snowflake-trial": {
-   "detail": "30-day trial with $400 in free credits · New Snowflake accounts · 2026-12-11T06:24:12-05:00",
-   "sig": "20d6b86d3fe3e2db",
+   "detail": "30-day trial with $400 in free credits · New Snowflake accounts · 2026-12-12T06:21:05-05:00",
+   "sig": "950aa7eea47731a5",
    "source": "perq",
    "title": "Snowflake · signup credit",
    "url": "https://signup.snowflake.com/"
   },
   "perq:supabase-free": {
-   "detail": "Free plan: unlimited API requests, 50,000 MAU, 500 MB DB · Anyone · 2026-12-11T06:24:12-05:00",
-   "sig": "8ab9fa82f4bb9174",
+   "detail": "Free plan: unlimited API requests, 50,000 MAU, 500 MB DB · Anyone · 2026-12-12T06:21:05-05:00",
+   "sig": "45bd18ca0a52beb2",
    "source": "perq",
    "title": "Supabase · free tier",
    "url": "https://supabase.com/pricing"
@@ -4147,53 +4154,60 @@
    "url": "https://www.together.ai/pricing"
   },
   "perq:together-startup-accelerator": {
-   "detail": "Up to $50K in free platform credits ($15K <$5M raised; $30K $5–10M; $50K >$10M) · Selected AI startups, funding-gated tiers · 2026-12-11T06:24:12-05:00",
-   "sig": "e59bbdc4c751d5a0",
+   "detail": "Up to $50K in free platform credits ($15K <$5M raised; $30K $5–10M; $50K >$10M) · Selected AI startups, funding-gated tiers · 2026-12-12T06:21:05-05:00",
+   "sig": "1dd09d4040544c30",
    "source": "perq",
    "title": "Together AI · startup program",
    "url": "https://www.together.ai/startup-accelerator"
   },
   "perq:upstash-vector-free": {
-   "detail": "Free vector DB, 10K daily query/update limit · Anyone · 2026-12-11T06:24:12-05:00",
-   "sig": "c8717189f5cbc239",
+   "detail": "Free vector DB, 10K daily query/update limit · Anyone · 2026-12-12T06:21:05-05:00",
+   "sig": "1f8916ccc41ebd57",
    "source": "perq",
    "title": "Upstash · free tier",
    "url": "https://upstash.com/pricing/vector"
   },
   "perq:vercel-ai-gateway-free": {
-   "detail": "$5/month AI Gateway credit included on every team · Every Vercel team · 2026-12-11T06:24:12-05:00",
-   "sig": "4f3eb617d637f18b",
+   "detail": "$5/month AI Gateway credit included on every team · Every Vercel team · 2026-12-12T06:21:05-05:00",
+   "sig": "da6e8dbca7613d86",
    "source": "perq",
    "title": "Vercel · free tier",
    "url": "https://vercel.com/docs/ai-gateway/pricing"
   },
   "perq:vercel-startups": {
-   "detail": "Up to $30,000 in Flexible Commitment Amount + Enterprise-tier access · Eligible startups · 2026-12-11T06:24:12-05:00",
-   "sig": "608ead948ab29d70",
+   "detail": "Up to $30,000 in Flexible Commitment Amount + Enterprise-tier access · Eligible startups · 2026-12-12T06:21:05-05:00",
+   "sig": "efbbcbd53e4ef8a9",
    "source": "perq",
    "title": "Vercel · startup program",
    "url": "https://vercel.com/startups"
   },
   "perq:voyage-free-tokens": {
-   "detail": "First 200 million tokens free per account (voyage-4 family embeddings) · Every Voyage account · 2026-12-11T06:24:12-05:00",
-   "sig": "fa480c8f2c181031",
+   "detail": "First 200 million tokens free per account (voyage-4 family embeddings) · Every Voyage account · 2026-12-12T06:21:05-05:00",
+   "sig": "a25de127bdbe627c",
    "source": "perq",
    "title": "Voyage AI (MongoDB) · free tier",
    "url": "https://docs.voyageai.com/docs/pricing"
   },
   "perq:weaviate-free-forever": {
-   "detail": "Free Forever cluster ($0/mo, 100,000 objects, 1 GB memory) · 1 cluster per user · 2026-12-11T06:24:12-05:00",
-   "sig": "b9aa8721235970d5",
+   "detail": "Free Forever cluster ($0/mo, 100,000 objects, 1 GB memory) · 1 cluster per user · 2026-12-12T06:21:05-05:00",
+   "sig": "02614f3305ec76c4",
    "source": "perq",
    "title": "Weaviate · free tier",
    "url": "https://weaviate.io/pricing"
   },
   "perq:zilliz-free": {
-   "detail": "Free plan: 5 GB storage, 2.5M vCUs/month · Anyone · 2026-12-11T06:24:12-05:00",
-   "sig": "18b53e0133c2dc5c",
+   "detail": "Free plan: 5 GB storage, 2.5M vCUs/month · Anyone · 2026-12-12T06:21:05-05:00",
+   "sig": "ead817bbce5caad7",
    "source": "perq",
    "title": "Zilliz Cloud · free tier",
    "url": "https://zilliz.com/pricing"
+  },
+  "ph:0af213ce6a27c87e": {
+   "detail": "<p> Free, on-device photo and video search </p> <p> <a href=\"https://www.producthunt.com/products/floodlight?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.prod",
+   "sig": "7d71afb20891978b",
+   "source": "producthunt",
+   "title": "Floodlight",
+   "url": "tag:www.producthunt.com,2005:Post/1346463"
   },
   "ph:244c9ddd27048a50": {
    "detail": "<p> Fine-tune a 1B LLM on your machine. No cloud GPU. </p> <p> <a href=\"https://www.producthunt.com/products/frugl-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://",
@@ -4202,166 +4216,152 @@
    "title": "frugl",
    "url": "tag:www.producthunt.com,2005:Post/1354313"
   },
-  "ph:9b181b5872687165": {
-   "detail": "<p> precise weather data anytime via API or download buttons </p> <p> <a href=\"https://www.producthunt.com/products/global-weather-data?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> ",
-   "sig": "998abe8829e7aa8d",
+  "ph:b05467a6a4f522a3": {
+   "detail": "<p> AI sales agent: finds customers, runs demos, closes deals </p> <p> <a href=\"https://www.producthunt.com/products/soloriff?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=",
+   "sig": "8bca338d169aa332",
    "source": "producthunt",
-   "title": "Global Weather Data",
-   "url": "tag:www.producthunt.com,2005:Post/1351273"
+   "title": "SoloRiff",
+   "url": "tag:www.producthunt.com,2005:Post/1356257"
   },
-  "ph:db7c3bd4473d1de7": {
-   "detail": "<p> One API for background jobs and webhooks </p> <p> <a href=\"https://www.producthunt.com/products/sendmq?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.produc",
-   "sig": "003370476b1636e3",
-   "source": "producthunt",
-   "title": "SendMQ",
-   "url": "tag:www.producthunt.com,2005:Post/1352505"
-  },
-  "qbitai:756199f9b6431095": {
-   "detail": "触觉训练数据暴涨近10倍",
-   "sig": "166a546b263afb11",
-   "source": "qbitai",
-   "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-   "url": "https://www.qbitai.com/2026/12/516393.html"
-  },
-  "sd:07d64638c34a6490": {
-   "detail": "*Samsung 85-Inch Class QN70H Series Neo QLED Mini LED 4K Smart TV (2026)* is *$1,440 (Reg. $1,997.99) + Free Shipping* at Amazon *Price drop:* * Price drop to $1,440 (lowest price on CCC; was...",
-   "sig": "bfd03eefb11dc350",
+  "sd:1443e93dabd0f082": {
+   "detail": "Keeps drinks ice cold for 24+ hours with less refilling positive aspect Three-position lid lets you sip, pour, or seal completely positive aspect Narrow base fits most car cup holders...",
+   "sig": "69b0e62122a1fdde",
    "source": "slickdeals_gpu",
-   "title": "Samsung 85\" Class QN70H Neo QLED Mini LED 4K Smart TV (2026) $1,440 + Free Shipping $1440",
-   "url": "https://slickdeals.net/f/20515788-samsung-85-class-qn70h-neo-qled-mini-led-4k-smart-tv-2026-1-440-free-shipping-1440?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Meadow | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
+   "url": "https://slickdeals.net/f/20517909-stanley-quencher-h2-0-flow-state-tumbler-14-oz-meadow-handle-and-straw-3-position-lid-cup-holder-compatible-for-travel-insulated-stainless-steel-cup-bpa-free?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:13a118e07a786ec5": {
-   "detail": "Finally solves the problem of pci-e switch chip based multiple m.2 adapters being expensive while requiring 8x wired sockets, while most only sometimes have bifurcation if they give up their gpu...",
-   "sig": "a5b4a362e6b6840f",
+  "sd:2039ee00ea443bc3": {
+   "detail": "The HP OmniBook 5 14\" 2K OLED Touchscreen Laptop (Starlit Blue, 8GB/256GB) is on sale at Best Buy for $449.99, down from its $799.99 comparable value with no promo code required. It pairs an Intel...",
+   "sig": "e5f4f498f5b3db86",
    "source": "slickdeals_gpu",
-   "title": "IO Crest SY-PEX50133 SouthBridge Max PCIe 4.0 x4 Multi-Function Expansion Card 4x M.2 NVMe, 4x SATA III, 2x USB-C (20G/10G), 2x USB-A (10G), No Bifurcation Required $119.99 Newegg",
-   "url": "https://slickdeals.net/f/20514024-io-crest-sy-pex50133-southbridge-max-pcie-4-0-x4-multi-function-expansion-card-4x-m-2-nvme-4x-sata-iii-2x-usb-c-20g-10g-2x-usb-a-10g-no-bifurcation-required-119-99-newegg?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "HP OmniBook 5 14\" 2K OLED Touchscreen Laptop (2026, Starlit Blue) – $449.99 (44% Off)",
+   "url": "https://slickdeals.net/f/20520951-hp-omnibook-5-14-2k-oled-touchscreen-laptop-2026-starlit-blue-449-99-44-off?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:1ff9e8475f9a9628": {
-   "detail": "Open-box condition available, shipping/pickup may vary by location (Open-Box) Lenovo Yoga 7a 2-in-1 14\" 2K OLED Touch: AMD Ryzen AI 7 445 (2026), 24GB RAM, 512GB SSD [bestbuy.com] * Excellent...",
-   "sig": "13a088ed04e496db",
+  "sd:20e076cd05020a93": {
+   "detail": "https://www.costco.com/p/-/sonos-...4000324652 $759.99 $140 OFF was $899.99 $140 OFF $140 manufacturer's savings is valid 12/11/26 through 01/02/27. While supplies last.",
+   "sig": "b61175c0ca9aafc5",
    "source": "slickdeals_gpu",
-   "title": "(Open-Box) Lenovo Yoga 7a 2-in-1 14\" 2K OLED Touch: AMD Ryzen AI 7 445 (2026), 24GB RAM, 512GB SSD from $749.99 @Best Buy",
-   "url": "https://slickdeals.net/f/20515215-open-box-lenovo-yoga-7a-2-in-1-14-2k-oled-touch-amd-ryzen-ai-7-445-2026-24gb-ram-512gb-ssd-from-749-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "Costco Online Offer:Sonos Sub (Gen 4) Wireless Subwoofer $759.99",
+   "url": "https://slickdeals.net/f/20518932-costco-online-offer-sonos-sub-gen-4-wireless-subwoofer-759-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:3144a833bda893fb": {
-   "detail": "LG - 55\" Class B6E OLED AI 4K Smart webOS TV with Perfect Black and Vivid Color (2026) https://www.bestbuy.com/product/l...JJ8VPZZ7PZ",
-   "sig": "1f3339555ba826ad",
+  "sd:4542c9895519b403": {
+   "detail": "$4.10 Winter White https://www.walmart.com/ip/No-Bou...9673707427 Mostly XXS Many options available Prices vary by size and style/color",
+   "sig": "019e63ea431c5b3f",
    "source": "slickdeals_gpu",
-   "title": "LG - 55\" Class B6E OLED AI 4K Smart webOS TV with Perfect Black and Vivid Color (2026) $699.99",
-   "url": "https://slickdeals.net/f/20513907-lg-55-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026-699-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "No Boundaries Cloud Core Sleepwear Romper $4.1",
+   "url": "https://slickdeals.net/f/20518038-no-boundaries-cloud-core-sleepwear-romper-4-1?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:324ce9c874d28516": {
-   "detail": "Merlin AI is offering a Lifetime GO Subscription for $9 14 chat and code models GPT 6.1 Sol Gemini 4 Carbon GPT 6.1 Terra Gemini 4 Argon Gemini 4 Hydrogen Claude...",
-   "sig": "25c58bf631b3cda1",
+  "sd:4f0f72cd67ec1e0d": {
+   "detail": "https://www.bestbuy.com/product/b...J3GWRYG3C6",
+   "sig": "a4500afc2edf3ca0",
    "source": "slickdeals_gpu",
-   "title": "Merlin AI - Lifetime Go Subscription - $9",
-   "url": "https://slickdeals.net/f/20514957-merlin-ai-lifetime-go-subscription-9?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "BIRDFY - Smart Bird Feeder Cedar D with Solar Panel, 2K QHD Camera, Lifetime Free AI Bird ID, Slow Motion, Night Vision, Durable - Brown $109.99 Bestbuy.com",
+   "url": "https://slickdeals.net/f/20520195-birdfy-smart-bird-feeder-cedar-d-with-solar-panel-2k-qhd-camera-lifetime-free-ai-bird-id-slow-motion-night-vision-durable-brown-109-99-bestbuy-com?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:3cf8c8e2d27ec664": {
-   "detail": "Samsung - 65” Class S84H Series OLED 4K UHD SamsungVision AI Smart Tizen TV 2026 https://www.bestbuy.com/product/s...JJGRF87Q6W",
-   "sig": "57cf1bb67624c3ad",
+  "sd:5d276b9724d8f840": {
+   "detail": "https://www.amazon.com/Cloud-Atla...84CS&psc=1",
+   "sig": "277a6db43789e617",
    "source": "slickdeals_gpu",
-   "title": "Samsung - 65” Class S84H Series OLED 4K UHD SamsungVision AI Smart Tizen TV 2026 at BestBuy $900",
-   "url": "https://slickdeals.net/f/20513796-samsung-65-class-s84h-series-oled-4k-uhd-samsungvision-ai-smart-tizen-tv-2026-at-bestbuy-900?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "Cloud Atlas - Limited Edition Steelbook 4K Ultra HD + Blu-ray $24.99 Amazon.com",
+   "url": "https://slickdeals.net/f/20518329-cloud-atlas-limited-edition-steelbook-4k-ultra-hd-blu-ray-24-99-amazon-com?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:3fa67be04fa1bfc1": {
-   "detail": "Limited time deal! This deal is for the Core Black / Cloud White / Core White color. *Other colors will have a different price*. This specific color is popular right now so get a pair while you can!...",
-   "sig": "fe2f7552f6151bbe",
+  "sd:5eca7de63dc7455f": {
+   "detail": "https://www.walmart.com/ip/No-Bou...0099855564 Many options available Prices vary by size and style/color",
+   "sig": "173659363fb05619",
    "source": "slickdeals_gpu",
-   "title": "adidas Gazelle Bold Shoes Core Black (various colors & sizes) women's shoes $60.00",
-   "url": "https://slickdeals.net/f/20512989-adidas-gazelle-bold-shoes-core-black-various-colors-sizes-women-s-shoes-60-00?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "No Boundaries Cloud Core Sleepwear Shorts $2.61+",
+   "url": "https://slickdeals.net/f/20518080-no-boundaries-cloud-core-sleepwear-shorts-2-61?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:405bb23a224b9f3f": {
-   "detail": "https://www.costco.com/p/-/420100...29db5257-0 $600 OFF $600 manufacturer's savings is valid 12/10/26 through 12/20/26. While supplies last. Limit 2 per member. P Intel Gaming - Built for...",
-   "sig": "4d676e22b47b95eb",
+  "sd:66fe8d2d227c0552": {
+   "detail": "https://www.walmart.com/ip/No-Bou...0170660533 Many options available Prices vary by size and style/color",
+   "sig": "bf08387304c3f262",
    "source": "slickdeals_gpu",
-   "title": "HP OmniBook X 14\" Touchscreen Laptop - Intel Core Ultra 9 386H - Copilot+ PC - 3K (2880 x 1800) OLED - 32GB Memory - 1TB SSD - Windows 11 Home $1499.99 free shipping Costco.com",
-   "url": "https://slickdeals.net/f/20513670-hp-omnibook-x-14-touchscreen-laptop-intel-core-ultra-9-386h-copilot-pc-3k-2880-x-1800-oled-32gb-memory-1tb-ssd-windows-11-home-1499-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "No Boundaries Cloud Core Scoop Neck Sleep Tee $2.52+",
+   "url": "https://slickdeals.net/f/20518047-no-boundaries-cloud-core-scoop-neck-sleep-tee-2-52?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:59257fd4c522bcd1": {
-   "detail": "24 hr sale Features & details 5 GAMES INCLUDED. UNLOCK MORE WITH PLAY PASS. Playground comes with Fruit Ninja, Starri, Whac-a-Mole, Go Keeper, and Party Fowl. A separate purchase of a 3-Month...",
-   "sig": "a2e14b04dd22d297",
+  "sd:6cd90da56734c840": {
+   "detail": "*SPECS:*[LIST][*]Processor: AMD Ryzen AI Max+ 388 Processor (3.60 GHz up to 5.00 GHz)[*]Operating System: Windows 11 Home 64[*]Operating System Language: Windows 11 Home 64 English[*]Microsoft...",
+   "sig": "51cc2c6eeb74b920",
    "source": "slickdeals_gpu",
-   "title": "64GB Nex Playground Interactive Game System $199 + Free S&H",
-   "url": "https://slickdeals.net/f/20513019-64gb-nex-playground-interactive-game-system-199-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "Lenovo Legion 7a Gen 11: 15.3\" QHD+ OLED 165Hz, Ryzen AI Max+ 388, Radeon 8060S, 32GB LPDDR5, 1TB $1849.99",
+   "url": "https://slickdeals.net/f/20518122-lenovo-legion-7a-gen-11-15-3-qhd-oled-165hz-ryzen-ai-max-388-radeon-8060s-32gb-lpddr5-1tb-1849-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:639c1e209142fb6e": {
-   "detail": "https://www.bestbuy.com/product/s...JJGRF3QXZ7",
-   "sig": "85eb5346102dc13c",
+  "sd:72033d3ac0a4500f": {
+   "detail": "https://www.walmart.com/ip/No-Bou...9640602604 Many options available Prices vary by size and style/color",
+   "sig": "c759bf80e43390a6",
    "source": "slickdeals_gpu",
-   "title": "Samsung - 75” Class QN80H Series Neo QLED Mini LED 4K UHD SamsungVision AI Smart Tizen TV (2026) $1299.99 Bestbuy.com",
-   "url": "https://slickdeals.net/f/20513808-samsung-75-class-qn80h-series-neo-qled-mini-led-4k-uhd-samsungvision-ai-smart-tizen-tv-2026-1299-99-bestbuy-com?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "No Boundaries Cloud Core Sleepwear Tube Top $2+",
+   "url": "https://slickdeals.net/f/20518098-no-boundaries-cloud-core-sleepwear-tube-top-2?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:9c19f7f2e8d55b48": {
-   "detail": "*SPECS:*[list][*]AMD Ryzen AI 400 Series AMD Ryzen 7 445 (6-core / 12-thread, up to 4.6 GHz boost) Processor[*]16\" 1920x1200 IPS Touchscreen, 350 nits, 120Hz Display[*]16GB LPDDR5X Memory...",
-   "sig": "74f3178acb0e5b4b",
+  "sd:784f1d780b8e8434": {
+   "detail": "Amazon [amazon.com] has *Ray-Ban Meta Gen 2 Headliner Smart AI Glasses (Matte Black/Clear)* on sale for *$284*. *Shipping is free*.",
+   "sig": "57244f74f242cec6",
    "source": "slickdeals_gpu",
-   "title": "Acer Swift Go 16: 16\" FHD+ IPS 120Hz Touch, Ryzen 7 445, 16GB LPDDR5, 512GB SSD $699.99",
-   "url": "https://slickdeals.net/f/20512776-acer-swift-go-16-16-fhd-ips-120hz-touch-ryzen-7-445-16gb-lpddr5-512gb-ssd-699-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "Ray-Ban Meta Gen 2 Headliner Smart AI Glasses (Matte Black/Clear) $284 + Free Shipping",
+   "url": "https://slickdeals.net/f/20519808-ray-ban-meta-gen-2-headliner-smart-ai-glasses-matte-black-clear-284-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:9d6d1f96c05d8b8d": {
-   "detail": "TT Nature Official via Amazon [amazon.com] has **26-Oz TT Nature Glass Hummingbird Feeder w/ Solar-Powered 2K Camera & Ant Moat** on sale for *$19.99* when you enter promo code TCM2V31E at checkout....",
-   "sig": "30bf1af04f36d409",
+  "sd:876e4a779960aac0": {
+   "detail": "Taiofan *Rechargeable Electric Hand Warmers with LED Display and 3 second Heat Up* $7.99 AC Long-Lasting Heat with LED Display, 4-Level Heating - AI Precision Temperature Control, 2-in-1 Magnetic...",
+   "sig": "4d94488f6cbe3c4b",
    "source": "slickdeals_gpu",
-   "title": "26-Oz TT Nature Glass Hummingbird Feeder w/ Solar-Powered 2K Camera & Ant Moat $19.99 + Free Shipping w/ Prime or on $35+",
-   "url": "https://slickdeals.net/f/20515395-26-oz-tt-nature-glass-hummingbird-feeder-w-solar-powered-2k-camera-ant-moat-19-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "Taiofan Rechargeable Electric Hand Warmers with LED Display and 3 second Heat Up $7.99 AC",
+   "url": "https://slickdeals.net/f/20519106-taiofan-rechargeable-electric-hand-warmers-with-led-display-and-3-second-heat-up-7-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:a4e080b9b47df4af": {
-   "detail": "Acer Swift AI 16\" on sale for $778 after coupon code NICEFIND10 Intel® Core™ Ultra X7 Series 3 Series 358H processor Hexadeca-core 1.90 GHz Intel® Arc™ Graphics B390 16\" WQXGA+ (2880 x...",
-   "sig": "8582f582dc1573d6",
+  "sd:8fdf46a60851df92": {
+   "detail": "Item 1989296 $25 OFF *Valid 12/5/26 through 12/31/26*. While supplies last. _________________________________ IF find in store: $69.97 --------------------------------- * No Monthly Fees *...",
+   "sig": "63ef11bf2950ec92",
    "source": "slickdeals_gpu",
-   "title": "Acer Swift AI 16\" Intel Core Ultra X7 358H | 16GB LPDDR5X | 1TB SSD | Win11 | REFURBISHED",
-   "url": "https://slickdeals.net/f/20513652-acer-swift-ai-16-intel-core-ultra-x7-358h-16gb-lpddr5x-1tb-ssd-win11-refurbished?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "[Costco Members] - eufy Floodlight with Pan and Tilt Security Camera - Until 12/31/2026 $94.99",
+   "url": "https://slickdeals.net/f/20519628-costco-members-eufy-floodlight-with-pan-and-tilt-security-camera-until-12-31-2026-94-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:aac166eae81b3470": {
-   "detail": "Lenovo - Yoga 7a 2-in-1 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 7 445 (2026)- 24GB Memory - 512GB Storage - Copilot+ PC - Seashell https://www.bestbuy.com/product/l...JJGH3KXVWW",
-   "sig": "d2b70421067c4bb8",
+  "sd:9553163a60e52b02": {
+   "detail": "https://www.walmart.com/ip/No-Bou...9689660112 Many options available Prices vary by size and style/color",
+   "sig": "b8bc14dfea140ddc",
    "source": "slickdeals_gpu",
-   "title": "Lenovo - Yoga 7a 2-in-1 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 7 445 (2026)- 24GB Memory - 512GB Storage - Copilot+ PC - Seashell $999.99",
-   "url": "https://slickdeals.net/f/20513985-lenovo-yoga-7a-2-in-1-14-2k-oled-touchscreen-laptop-amd-ryzen-ai-7-445-2026-24gb-memory-512gb-storage-copilot-pc-seashell-999-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "No Boundaries Cloud Core Sleepwear Scoop Neck Top $2.14+",
+   "url": "https://slickdeals.net/f/20518062-no-boundaries-cloud-core-sleepwear-scoop-neck-top-2-14?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:ae5c273735c3ad07": {
-   "detail": "Samsung - 65” Class QN80H Series Neo QLED Mini LED 4K UHD SamsungVision AI Smart Tizen TV (2026) *$999.99* Free shipping. https://www.bestbuy.com/product/s...JJGRF3QXKJ",
-   "sig": "650f51b7c5d20d52",
+  "sd:97b75edb0b1a2fc5": {
+   "detail": "On sale for $40 - extra 50% off with promo code: *FLASH50SALE*. Shipping is free. https://www.ebay.com/itm/15750186...9018513920",
+   "sig": "db28a54eb3482bbb",
    "source": "slickdeals_gpu",
-   "title": "Samsung - 65” Class QN80H Series Neo QLED Mini LED 4K UHD SamsungVision AI Smart Tizen TV (2026) $999.99",
-   "url": "https://slickdeals.net/f/20513847-samsung-65-class-qn80h-series-neo-qled-mini-led-4k-uhd-samsungvision-ai-smart-tizen-tv-2026-999-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "adidas men Advantage Shoes (Cloud White / Cloud White / Green) - $20 + FS",
+   "url": "https://slickdeals.net/f/20518236-adidas-men-advantage-shoes-cloud-white-cloud-white-green-20-fs?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:b2cb1329b68717e3": {
-   "detail": "https://www.bestbuy.com/product/s...JJGRF3QXZV",
-   "sig": "d525c861446c801d",
+  "sd:a4a46809968d011e": {
+   "detail": "*DETAILS: *[list][*]AI Thermal Imaging: Analyze thermal data in real time to detect temperature changes, identify hotspots, and reveal hidden issues in darkness, smoke, or fog.[*]One-Touch Privacy...",
+   "sig": "efcbd2a152f2b53c",
    "source": "slickdeals_gpu",
-   "title": "Samsung - 85” Class QN80H Series Neo QLED Mini LED 4K UHD SamsungVision AI Smart Tizen TV (2026) $1799.99 Bestbuy.com",
-   "url": "https://slickdeals.net/f/20513826-samsung-85-class-qn80h-series-neo-qled-mini-led-4k-uhd-samsungvision-ai-smart-tizen-tv-2026-1799-99-bestbuy-com?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "OUKITEL WP500 5G Ultra Thermal Imaging Rugged Phone, Dimensity 8300, 12GB/1TB, 108MP, IP68/IP69K + MIL-STD-810H $699.99",
+   "url": "https://slickdeals.net/f/20517999-oukitel-wp500-5g-ultra-thermal-imaging-rugged-phone-dimensity-8300-12gb-1tb-108mp-ip68-ip69k-mil-std-810h-699-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:c462c85034ce48c9": {
-   "detail": "https://www.bestbuy.com/product/l...JJ8VPZZJ35 also available from costco which includes Allstate 3-Year Protection Plan Bundle Included For 5 Years of Total Coverage*...",
-   "sig": "c6cd5548b52ffc4b",
+  "sd:b352a5b97ca025d6": {
+   "detail": "roborock RockMow X130H Robot Lawn Mower, Wire-Free 4WD Robotic Lawn Mower with Full-Band RTK + Quad-Vision Navigation, Auto Mapping, Multi-Sensor AI Obstacle Avoidance, 80% Slope, Covers Up to 1 Acre...",
+   "sig": "d9e50d9a123c713e",
    "source": "slickdeals_gpu",
-   "title": "LG 77\" B6E OLED AI 4K Smart webOS TV with Perfect Black and Vivid Color (2026) $1499.99",
-   "url": "https://slickdeals.net/f/20514048-lg-77-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026-1499-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "roborock RockMow X130H Robot Lawn Mower, Wire-Free 4WD Robotic Lawn Mower with Full-Band RTK + Quad-Vision Navigation, Auto Mapping $1799.98",
+   "url": "https://slickdeals.net/f/20519409-roborock-rockmow-x130h-robot-lawn-mower-wire-free-4wd-robotic-lawn-mower-with-full-band-rtk-quad-vision-navigation-auto-mapping-1799-98?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:c4e912f525d58791": {
-   "detail": "TT Nature Official via Amazon [amazon.com] has **TT Nature Solar-Powered Squirrel-Resistant Metal Bird Feeder w/ 2K Camera** on sale for *$24.99* when you apply promo code AUQG9YAP at checkout....",
-   "sig": "680071ece7a20d25",
+  "sd:c62d68617c10beca": {
+   "detail": "Mostly XXS Winter White $3.57+ https://www.walmart.com/ip/No-Bou...9653508275 Many options available Prices vary by size and style/color https://www.walmart.com/ip/No-Bou...653508275+",
+   "sig": "362d0cefc21fe240",
    "source": "slickdeals_gpu",
-   "title": "TT Nature Solar-Powered Squirrel-Resistant Metal Bird Feeder w/ 2K Camera $24.99 + Free Shipping w/ Prime or on $35+",
-   "url": "https://slickdeals.net/f/20515908-tt-nature-solar-powered-squirrel-resistant-metal-bird-feeder-w-2k-camera-24-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "No Boundaries Cloud Core Sleepwear Slip $3.57+",
+   "url": "https://slickdeals.net/f/20518023-no-boundaries-cloud-core-sleepwear-slip-3-57?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:d62f1393b00107ba": {
-   "detail": "Amazon [amazon.com] has *2-Pack WYZE Cam Pan v3 1080p Indoor/Outdoor Security Camera w/ 360° Pan/Tilt & Color Night Vision* on sale for *$52.98*. *Shipping is free*. Note: Outdoor Power Adapter...",
-   "sig": "b9552954e2d18c54",
+  "sd:c687742a50f60287": {
+   "detail": "Detailed Specifications:[list][*]Operating System: Windows 11 Home (Copilot+ PC)[*]Processor: Intel Core Ultra 7 355 (49 TOPS NPU)[*]Processor Speed: 1.7 GHz base, up to 4.7 GHz boost[*]CPU Cores /...",
+   "sig": "55fad88f24ead37e",
    "source": "slickdeals_gpu",
-   "title": "2-Pack WYZE Cam Pan v3 1080p Indoor/Outdoor Security Camera w/ 360° Pan/Tilt & Color Night Vision $52.98 + Free Shipping",
-   "url": "https://slickdeals.net/f/20514267-2-pack-wyze-cam-pan-v3-1080p-indoor-outdoor-security-camera-w-360-pan-tilt-color-night-vision-52-98-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "HP OmniBook 3: 16\" FHD+ IPS, Intel Core Ultra 7 355, 16GB DDR5, 1TB SSD w/ 2-Year HP Care Pack with Accidental Damage Protection $799.99",
+   "url": "https://slickdeals.net/f/20520966-hp-omnibook-3-16-fhd-ips-intel-core-ultra-7-355-16gb-ddr5-1tb-ssd-w-2-year-hp-care-pack-with-accidental-damage-protection-799-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
-  "sd:f25e77675bec25c0": {
-   "detail": "Apple Airpods 5 with Wireless Charging Case and Touch Controls. $45 OFF $104 Shipped or Pick up at Sams Club I think this is the best deal that I have seen for the superior version of the...",
-   "sig": "17b36f533bff372f",
+  "sd:cfc4bc0cc20ff25c": {
+   "detail": "Save up to $300 on select 13\" / 15\" MacBook Air (M5) *Today only.* Free shipping or store pickup if available. _Available_[list][*]MacBook Air 13\" Laptop - M5 chip w/ 10-core CPU and 8-core...",
+   "sig": "93d283861efa71c9",
    "source": "slickdeals_gpu",
-   "title": "AirPods 5 With Wireless Charging Case and Touch Controls $45 OFF SamsClub.com $104 Shipped or Pick-Up",
-   "url": "https://slickdeals.net/f/20513931-airpods-5-with-wireless-charging-case-and-touch-controls-45-off-samsclub-com-104-shipped-or-pick-up?utm_source=rss&utm_content=def&utm_medium=RSS2"
+   "title": "Save up to $300 on select 13\" / 15\" MacBook Air (M5)",
+   "url": "https://slickdeals.net/f/20520099-save-up-to-300-on-select-13-15-macbook-air-m5?utm_source=rss&utm_content=def&utm_medium=RSS2"
   },
   "taofai:ably": {
    "detail": "免费档 $0/月：最多 500 MAU（月活跃用户）；消息留存 1 个月；社区与邮件支持（尽力而为）；受平台公平使用政策约束；全套餐共用 WebSocket 边缘基础设施（12 个区域、750+ PoPs） · 注册账号即可开始（官网 Start for free），免费档无合约承诺 · 长期免费档（官网口径 No commitment，随时可升级），付费 Pro $29/月起 · 核实 2026-12-08 · 真正免费",
@@ -4560,8 +4560,8 @@
    "url": "https://aws.amazon.com/bedrock/agentcore/pricing/"
   },
   "taofai:boson-ai": {
-   "detail": "新账户 $10 free trial credit（官方文档口径）；Higgs TTS 3 $0.015/1K 字符；Higgs Realtime 输入 $0.0023/分钟、输出 $0.014/分钟 · 官网注册新账户即带 $10 试用额度；全部 API 为预付按量计费；官方未明示绑卡要求 · 官方未公布试用额度的有效期（网传 12 个月未获官方证实） · 核实 2026-12-04 · 免费试用",
-   "sig": "0313e6ab1cccb06c",
+   "detail": "新账户 $10 free trial credit（官方文档口径）；Higgs TTS 3 $0.015/1K 字符；Higgs Realtime 输入 $0.0023/分钟、输出 $0.014/分钟 · 官网注册新账户即带 $10 试用额度；全部 API 为预付按量计费；官方未明示绑卡要求 · 官方未公布试用额度的有效期（网传 12 个月未获官方证实） · 核实 2026-12-12 · 免费试用",
+   "sig": "66ffe33711dae0f9",
    "source": "taofai",
    "title": "Boson AI",
    "url": "https://www.boson.ai/pricing"
@@ -4832,9 +4832,16 @@
    "title": "Fish Audio",
    "url": "https://fish.audio/"
   },
+  "taofai:flatinbox": {
+   "detail": "免费档 $0、免绑卡：不限成员、地址与域名数，每月发信 500 封、收信 5,000 封，10 GB 存储，旧邮箱免费迁入（官网首页 2026-12-12 直拉实读） · 注册账号并接入自有域名即可用免费档，不绑卡 · 长期免费档，以官网当前页面为准 · 核实 2026-12-12 · 真正免费",
+   "sig": "c21524d9640240d1",
+   "source": "taofai",
+   "title": "FlatInbox",
+   "url": "https://flatinbox.com"
+  },
   "taofai:fluxgravity": {
-   "detail": "免费档一次性 100 积分（领取后 30 天有效，不续发） · 官网注册免费账号即可，免绑卡 · 积分 30 天有效、过期作废；免费档账号本身长期保留 · 核实 2026-12-04 · 免费试用",
-   "sig": "cb81516b703276dd",
+   "detail": "免费档一次性 100 积分（领取后 30 天有效，不续发） · 官网注册免费账号即可，免绑卡 · 积分 30 天有效、过期作废；免费档账号本身长期保留 · 核实 2026-12-12 · 免费试用",
+   "sig": "bc713368155b0005",
    "source": "taofai",
    "title": "FluxGravity",
    "url": "https://fluxgravity.io/"
@@ -4876,7 +4883,7 @@
   },
   "taofai:free-gpu-compare": {
    "detail": "Kaggle 每周 30 小时 T4×2＋20 小时 TPU；魔搭 A10 一次性 36 小时＋CPU 长期免费；Lightning 一次性约 50 小时；Modal 每月 $30 额度；Paperspace 免费档公开项目可用 GPU；ZeroGPU 每天 5 分钟大显存；Colab 免费 GPU 不保证 · 无统一领取条件：按对照表选定平台后，去各家资源页看额度、绑卡与截止再申请 · 各家额度周期不同，见对照表 · 核实 2026-",
-   "sig": "47df1af53fe9d1dc",
+   "sig": "e340a1529b8b1568",
    "source": "taofai",
    "title": "免费 GPU 怎么选",
    "url": "https://taofai.com/resources/free-gpu-compare"
@@ -4889,15 +4896,15 @@
    "url": "https://friendli.ai/"
   },
   "taofai:github-copilot-student": {
-   "detail": "Copilot Pro 免费（学生） · 须为在读学生，经 GitHub Education 学生身份验证（学校邮箱或学籍材料）；AI Credits 为每月额度，聊天/Agent 仅自动模型选择 · 在读期间，毕业后 12 个月内可续 · 核实 2026-12-03 · 真正免费",
-   "sig": "52f2e14271a4defd",
+   "detail": "Copilot Pro 免费（学生） · 须为在读学生，经 GitHub Education 学生身份验证（学校邮箱或学籍材料）；AI Credits 为每月额度，聊天/Agent 仅自动模型选择 · 在读期间，毕业后 12 个月内可续 · 核实 2026-12-12 · 真正免费",
+   "sig": "135b4c03a07cda2f",
    "source": "taofai",
    "title": "GitHub Copilot 学生版",
    "url": "https://education.github.com/pack"
   },
   "taofai:github-student-pack": {
-   "detail": "100 多家合作方学生福利包 · 须为在读学生，经 GitHub Education 学生身份验证；各合作方权益在各自页面单独领取，条件以对方为准 · 在读期间，每 12 个月复验一次 · 核实 2026-12-03 · 真正免费",
-   "sig": "28d92aee3a8d83d3",
+   "detail": "100 多家合作方学生福利包 · 须为在读学生，经 GitHub Education 学生身份验证；各合作方权益在各自页面单独领取，条件以对方为准 · 在读期间，每 12 个月复验一次 · 核实 2026-12-12 · 真正免费",
+   "sig": "f2ac250f87c53235",
    "source": "taofai",
    "title": "GitHub 学生开发者包",
    "url": "https://education.github.com/pack"
@@ -4966,15 +4973,15 @@
    "url": "https://hex.tech/pricing/"
   },
   "taofai:hf-zerogpu": {
-   "detail": "免费账号每天 5 分钟 GPU 时间；RTX Pro 6000 Blackwell（large 半卡 48GB、xlarge 整卡 96GB） · 邮箱注册，不绑卡；自建 ZeroGPU Space 需验证邮箱＋账号满 30 天，最多建 2 个 · 每天刷新免费时长 · 核实 2026-12-04 · 真正免费",
-   "sig": "462e5248394c5032",
+   "detail": "免费账号每天 5 分钟 GPU 时间；RTX Pro 6000 Blackwell（large 半卡 48GB、xlarge 整卡 96GB） · 邮箱注册，不绑卡；自建 ZeroGPU Space 需验证邮箱＋账号满 30 天，最多建 2 个 · 每天刷新免费时长 · 核实 2026-12-12 · 真正免费",
+   "sig": "02f127cf86b3d6b2",
    "source": "taofai",
    "title": "Hugging Face ZeroGPU",
    "url": "https://huggingface.co/"
   },
   "taofai:hpc-ai": {
-   "detail": "全员 $2 免费额度（上线推广）；官方试算约 430 万输入 Token＋107 万输出 Token（按 Minimax M2.5 价格、典型 Agent 工作流估算） · 官网注册后在 Models Console 领取免费券；官方介绍未提绑卡要求 · 一次性赠额；官方未公布推广截止日期与赠额有效期 · 核实 2026-12-05 · 免费试用",
-   "sig": "8036c55a2eba1f51",
+   "detail": "全员 $2 免费额度（上线推广）；官方试算约 430 万输入 Token＋107 万输出 Token（按 Minimax M2.5 价格、典型 Agent 工作流估算） · 官网注册后在 Models Console 领取免费券；官方介绍未提绑卡要求 · 一次性赠额；官方未公布推广截止日期与赠额有效期 · 核实 2026-12-12 · 免费试用",
+   "sig": "b0889f1e88872738",
    "source": "taofai",
    "title": "HPC-AI Model APIs",
    "url": "https://www.hpc-ai.com/model-apis"
@@ -5043,8 +5050,8 @@
    "url": "https://www.jetbrains.com/student/"
   },
   "taofai:jigsawstack": {
-   "detail": "免费版每月 100 万 token，全部模型开放 · 免绑卡开通免费版；免费版须在网站页脚放置 JigsawStack 徽标；限 1 个项目、1 名成员 · 按月周期重置；免费版到量暂停请求至下个周期，不自动扣费 · 核实 2026-12-10 · 真正免费",
-   "sig": "8edb2f3c2f70ec2d",
+   "detail": "免费版每月 100 万 token，全部小模型开放 · 免绑卡开通免费版；免费版须在网站页脚放置 JigsawStack 徽标；限 1 个项目、1 名成员 · 按月周期重置；免费版到量暂停请求至下个周期，不自动扣费 · 核实 2026-12-10 · 真正免费",
+   "sig": "69576507630614ab",
    "source": "taofai",
    "title": "JigsawStack",
    "url": "https://jigsawstack.com/"
@@ -5099,8 +5106,8 @@
    "url": "https://kling.ai/"
   },
   "taofai:krisp-api": {
-   "detail": "新账号 $30 免费额度（开发者 API） · 官网注册开发者账号（定价页未把绑卡列为领取条件） · 免费额度有效 12 个月；充值额度同样 12 个月，月度类额度不结转 · 核实 2026-12-03 · 免费试用",
-   "sig": "66b95e719e040ffd",
+   "detail": "新账号 $30 免费额度（开发者 API） · 官网注册开发者账号（定价页未把绑卡列为领取条件） · 免费额度有效 12 个月；充值额度同样 12 个月，月度类额度不结转 · 核实 2026-12-12 · 免费试用",
+   "sig": "770f06c5ec71e183",
    "source": "taofai",
    "title": "Krisp 语音 AI API",
    "url": "https://krisp.ai/pricing/"
@@ -5281,8 +5288,8 @@
    "url": "https://nango.dev/"
   },
   "taofai:nebius-builder": {
-   "detail": "$25 Nebius Token Factory 额度＋$25 Tavily 额度（官方服务条款口径） · 填官方注册表（姓名、邮箱、公司或学校、角色、国家、在做项目说明）并通过验证 · 促销额度自发放起 90 天过期，不退款、不可转让 · 核实 2026-12-04 · 免费试用",
-   "sig": "b5c48a02e05c4faa",
+   "detail": "$25 Nebius Token Factory 额度＋$25 Tavily 额度（官方服务条款口径） · 填官方注册表（姓名、邮箱、公司或学校、角色、国家、在做项目说明）并通过验证 · 促销额度自发放起 90 天过期，不退款、不可转让 · 核实 2026-12-12 · 免费试用",
+   "sig": "b08f18d6bab1b9fb",
    "source": "taofai",
    "title": "Nebius AI Builder 计划",
    "url": "https://nebius.com/blog/posts/introducing-the-nebius-ai-builder-program"
@@ -5652,8 +5659,8 @@
    "url": "https://sentry.io/pricing/"
   },
   "taofai:serper": {
-   "detail": "新账号 2500 次免费查询（一次性） · 官网注册，不绑卡 · 免费查询一次性发放、不按月续发；付费额度包自购买起 6 个月有效 · 核实 2026-12-04 · 免费试用",
-   "sig": "129561c3f9651d7a",
+   "detail": "新账号 2500 次免费查询（一次性） · 官网注册，不绑卡 · 免费查询一次性发放、不按月续发；付费额度包自购买起 6 个月有效 · 核实 2026-12-12 · 免费试用",
+   "sig": "41f8a7d63c688de5",
    "source": "taofai",
    "title": "Serper",
    "url": "https://serper.dev/"
@@ -5860,6 +5867,13 @@
    "source": "taofai",
    "title": "Weights & Biases",
    "url": "https://wandb.ai/"
+  },
+  "taofai:waymatrix": {
+   "detail": "免费档 $0、免绑卡：每月 25,000 个矩阵元素，单请求最高 100×100，每分钟最高 60 次请求（官网定价口径 2026-12-12 直拉实读）；付费 Starter $29/月为 500,000 个元素/月 · 官网领免费 API Key 即可用，不绑卡、无需销售沟通 · 长期免费档，以官网当前页面为准 · 核实 2026-12-12 · 真正免费",
+   "sig": "0b8817ed081790e2",
+   "source": "taofai",
+   "title": "WayMatrix",
+   "url": "https://www.waymatrix.io"
   },
   "taofai:weaviate": {
    "detail": "Free 档：10 万 objects、1 GB 内存、10 GB 磁盘 · 不绑卡；旧 14 天 sandbox 口径已作废 · 长期免费档（always free） · 核实 2026-12-11 · 真正免费",
@@ -6092,13 +6106,6 @@
    "title": "Wiro · Wiro for Students",
    "url": "https://that.promo/wiro-student-credits"
   },
-  "tp:07cf9d7c4cda2c1e": {
-   "detail": "AI coding tools · $50 · New accounts. No credit card is required. · ongoing",
-   "sig": "73f8ecc6a89f8bba",
-   "source": "that_promo",
-   "title": "Runloop · Runloop Free Pro Trial",
-   "url": "https://that.promo/runloop-free-pro-trial-credits"
-  },
   "tp:0c44a2cce2999443": {
    "detail": "Hosting · ongoing",
    "sig": "9f8d3b7ca1b748d5",
@@ -6232,13 +6239,6 @@
    "title": "SignalShelf · SignalShelf 1,000 free credits",
    "url": "https://that.promo/signalshelf-1000-free-credits"
   },
-  "tp:507256fb5d93175e": {
-   "detail": "Model APIs · Limited spots; the number of spots is not stated · through Dec 31 (year not stated)",
-   "sig": "4272d6a088db8d02",
-   "source": "that_promo",
-   "title": "Asari AI · Asari AI $100 free inference credits",
-   "url": "https://that.promo/asari-ai-100-free-credits"
-  },
   "tp:543baae9474899a6": {
    "detail": "AI coding tools · Open source maintainers and active contributors with a personal Qoder account in a supported region, a GitHub account at least 2 years old, and public open source activity in the last 90 days. Applica · ongoing",
    "sig": "60d760eca0401dce",
@@ -6267,12 +6267,12 @@
    "title": "Mozilla Tabstack · Tabstack 10,000 free credits",
    "url": "https://that.promo/mozilla-tabstack-free-credits"
   },
-  "tp:61dfa22df49e97bc": {
-   "detail": "Monitoring · $6,000 · Companies with less than $10M in total funding raised, less than 5 years old, building a product that uses LLMs or AI agents, with a live product or working prototype. Solo founders can apply. · ongoing",
-   "sig": "5a8ab96b72fe6b0c",
+  "tp:61e9f901756a4db9": {
+   "detail": "Dev tools · Early-stage startups (Pre-Seed to Series A) founded in the past 5 years, with a company website and associated emails and a Vonage API account, that are not an existing managed customer. Backing by a  · ongoing",
+   "sig": "5b0b2e2f5b4e9e3b",
    "source": "that_promo",
-   "title": "Future AGI · Future AGI Startup Program",
-   "url": "https://that.promo/future-agi-startup-program"
+   "title": "Vonage · Vonage for Startups: up to $75,000 API credits",
+   "url": "https://that.promo/vonage-for-startups-credits"
   },
   "tp:66291a61a36aaba7": {
    "detail": "GPU and compute · $100 · Anyone can sign up for the Hobby plan; the official pricing page states no further eligibility limits · ongoing",
@@ -6435,6 +6435,13 @@
    "title": "TinyFish · TinyFish Student Program",
    "url": "https://that.promo/tinyfish-student-program"
   },
+  "tp:c88c6bd6c5b7cec9": {
+   "detail": "Hackathons · 2026-12-13T23:59:00-12:00",
+   "sig": "9cf96ae07e6e25ab",
+   "source": "that_promo",
+   "title": "Adaption · Adaption credits for Apart Research Rogue AI sprint",
+   "url": "https://that.promo/adaption-apart-research-rogue-ai-sprint-credits"
+  },
   "tp:c97f76b1647003d9": {
    "detail": "Model APIs · New accounts; no other eligibility is stated · ongoing",
    "sig": "759c9c893b9b23eb",
@@ -6469,6 +6476,13 @@
    "source": "that_promo",
    "title": "Searlo · Searlo free credits",
    "url": "https://that.promo/searlo-free-credits"
+  },
+  "tp:d107d29176ba7b6c": {
+   "detail": "Data and search APIs · ongoing",
+   "sig": "ceca4d26846da97a",
+   "source": "that_promo",
+   "title": "Epochal · Epochal API credits for students and researchers",
+   "url": "https://that.promo/epochal-student-researcher-api-credits"
   },
   "tp:d4d97f336441d695": {
    "detail": "Model APIs · Researchers and research teams in the natural sciences, engineering, and related interdisciplinary fields. Applicants are selected by review. · First cohort applications close Dec 8 (year not stated on the official page). More cohorts will open soon.",
