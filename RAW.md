@@ -1,6 +1,6 @@
-# 源数据快照 · 2026-12-30 14:58
+# 源数据快照 · 2026-12-31 15:02
 
-共 1087 条，来自 25 个源（未经模型处理）。
+共 1088 条，来自 24 个源（未经模型处理）。
 
 ## aifree（80）
 
@@ -396,30 +396,28 @@
 - **aweshare · aweshare 社区 Hub** — <https://github.com/wehuman01/aweshare/blob/main/docs/community-hub/README_cn.md>
   - 社区模型共享枢纽，发邮件到 peng@wehuman.top 即可申请。生产者暴露自己的后端（Ollama、vLLM 或 API 账号），消费者通过标准 OpenAI/Anthropic/Responses SDK 对接一个 URL 即可调用。模型列表动态变化（官方 README 原话「别问本页，问 hub——列表会变」），代表车道如 hub/glm-5.3、hub/deepseek-v4-pro · 并发与每日 token 预算由生产者设定；hub 全局消费者名额当前 10 个，生产者不设限 · 申请制：向 peng@wehuman.top 发送申请邮件。2026-10-11 复核官方 RE
 
-## freecloud（11）
+## freecloud（10）
 
 - **aliyun · OpenClaw / Hermes 云端部署** — <https://www.aliyun.com/activity/ecs/clawdbot>
-  - ¥68 · 轻量服务器与 Token Plan 组合，适合搭建自己的常驻 AI 助手。 · 组合购起价；机型、地域与套餐以会场可选项为准。 · 状态 verified · 核验 2026-12-30
+  - ¥68 · 轻量服务器与 Token Plan 组合，适合搭建自己的常驻 AI 助手。 · 组合购起价；机型、地域与套餐以会场可选项为准。 · 状态 verified · 核验 2026-12-31
 - **aliyun · Qoder AI 编程优惠** — <https://www.aliyun.com/benefit>
   - ¥19.9 · 从代码补全到项目任务，探索 AI 编程工具的活动套餐。 · 会场宣传起价；订阅周期和适用套餐请在活动页选择。 · 状态 stale · 核验 2026-11-27
 - **aliyun · 千问办公活动套餐** — <https://www.aliyun.com/benefit>
   - ¥29.9 · 围绕研究、文档与任务执行的 AI 办公订阅。 · 会场宣传起价；个人版和企业版的权益与计费不同。 · 状态 stale · 核验 2026-11-28
 - **aliyun · 秒悟 Pro 个人进阶版** — <https://www.aliyun.com/minisite/goods>
-  - ¥39 · 通过自然语言创作前后端应用，适合快速验证产品想法。 · 个人进阶版；价格来自官方会场，套餐权益以购买页为准。 · 状态 verified · 核验 2026-12-30
+  - ¥39 · 通过自然语言创作前后端应用，适合快速验证产品想法。 · 个人进阶版；价格来自官方会场，套餐权益以购买页为准。 · 状态 verified · 核验 2026-12-31
 - **experiential-labs · Experiential Labs 免费模型 API** — <https://www.experientiallabs.ai/pricing>
   - 100 万 token / 天 · 通过 API 批量做摘要、分类和打标签，免费模型共享每日额度。 · GPT-6 Luna、DeepSeek V4.1 Flash 和 Clef 共享每天 100 万输入与输出 token，每日 UTC 00:00 重置。验证支付卡时临时扣款 $1，随后退回。 · 状态 stale · 核验 2026-12-07
 - **hoody · Hoody 免费 Linux 环境** — <https://hoody.com/pricing/>
   - 免费 · 最多 3 个 Linux 环境，适合网站预览和轻量采集。 · 每人一份免费配额，免绑卡。最多 3 个 Linux 环境共享 2 核 CPU、3 GB 内存和 20 GB 存储。开通视账号资格与可用容量而定。 · 状态 stale · 核验 2026-12-16
 - **tencent · Lighthouse Agent 4 核 4G** — <https://cloud.tencent.com/act>
-  - ¥38 · 面向 AI Agent 的云服务器，新客年度入门配置。 · 限新客；进入腾讯云会场选择对应机型、地域与库存。 · 状态 verified · 核验 2026-12-30
+  - ¥38 · 面向 AI Agent 的云服务器，新客年度入门配置。 · 限新客；进入腾讯云会场选择对应机型、地域与库存。 · 状态 verified · 核验 2026-12-31
 - **tencent · WorkBuddy AI 办公** — <https://cloud.tencent.com/product/workbuddy>
-  - 双倍 Credits · 用 AI 完成文档、表格与日常工作，查看最新订阅活动。 · 新购、续费、扩容赠送积分的具体范围以官方活动说明为准。 · 状态 verified · 核验 2026-12-30
+  - 双倍 Credits · 用 AI 完成文档、表格与日常工作，查看最新订阅活动。 · 新购、续费、扩容赠送积分的具体范围以官方活动说明为准。 · 状态 verified · 核验 2026-12-31
 - **tencent · 腾讯云 Token Plan** — <https://cloud.tencent.com/act>
-  - ¥28 · 多款国产大模型组合订阅，用于 Agent 与编程工具。 · 会场宣传起价；模型、积分和订阅条件请查看当前套餐。 · 状态 verified · 核验 2026-12-30
+  - ¥28 · 多款国产大模型组合订阅，用于 Agent 与编程工具。 · 会场宣传起价；模型、积分和订阅条件请查看当前套餐。 · 状态 verified · 核验 2026-12-31
 - **tencent · 腾讯云轻量应用服务器** — <https://cloud.tencent.com/act>
-  - ¥109 · 适合个人网站、小型应用与海外业务的轻量云主机。 · 新用户起价；进入服务器专区核对地域、带宽与购买条件。 · 状态 verified · 核验 2026-12-30
-- **tencent · 腾讯云轻量应用服务器 · 海外 Linux** — <https://cloud.tencent.com/act/pro/lhsale>
-  - ¥99 · 海外 2 核 Linux 限时付费优惠，活动至 12 月 30 日。12/12 实购地点为美国硅谷，当前地域和库存请登录核对。 · 12 月 12 日硅谷实购样本：Linux，2 核、2 GB 内存、40 GB 系统盘，活动档标示 20 Mbps。国内站实名认证的新老用户可参与，按活动规则限购。登录活动页，在「新老同享」选择「轻量 海外2核(Linux)」。首年报价、账号资格、可选地域、库存、续费价格及附加费用以实际结算为准。 · 状态 observed
+  - ¥109 · 适合个人网站、小型应用与海外业务的轻量云主机。 · 新用户起价；进入服务器专区核对地域、带宽与购买条件。 · 状态 verified · 核验 2026-12-31
 
 ## freellmhub（95）
 
@@ -665,41 +663,41 @@
 
 ## github_releases（4）
 
-- **Niko1221/Strata v0.2.46** — <https://github.com/Niko1221/Strata/releases/tag/v0.2.46>
-  - 2026-12-29T20:15:00Z Strata 0.2.46
+- **Niko1221/Strata v0.2.47** — <https://github.com/Niko1221/Strata/releases/tag/v0.2.47>
+  - 2026-12-30T15:16:12Z Strata 0.2.47
 - **ggml-org/llama.cpp v1.2.0** — <https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0>
   - 2026-12-16T10:52:54Z v1.2.0
 - **jesdga95/basalt v0.12.0** — <https://github.com/jesdga95/basalt/releases/tag/v0.12.0>
   - 2026-12-28T23:50:08Z Basalt 0.12.0
-- **unslothai/unsloth v0.1.943-beta** — <https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta>
-  - 2026-12-28T15:48:55Z Unsloth Dynamic v3.5 + Reimagined Images + Audio + Video
+- **unslothai/unsloth v0.1.944-beta** — <https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta>
+  - 2026-12-30T13:15:14Z Meet Unsloth Creative Studio
 
 ## hf_strata（12）
 
 - **strata-engine/Hy4-Flash-Strata** — <https://huggingface.co/strata-engine/Hy4-Flash-Strata>
-  - likes 129 · downloads 0 · created 2026-11-21T11:07:58.000Z · image-text-to-text
+  - likes 130 · downloads 0 · created 2026-11-21T11:07:58.000Z · image-text-to-text
 - **strata-engine/Hy4.1-Flash-Strata** — <https://huggingface.co/strata-engine/Hy4.1-Flash-Strata>
-  - likes 17 · downloads 11556 · created 2026-12-24T21:26:54.000Z · image-text-to-text
+  - likes 19 · downloads 13300 · created 2026-12-24T21:26:54.000Z · image-text-to-text
 - **strata-engine/Inkling-2-Mini-DFlash2** — <https://huggingface.co/strata-engine/Inkling-2-Mini-DFlash2>
   - likes 21 · downloads 0 · created 2026-11-27T06:01:52.000Z ·
 - **strata-engine/Inkling-2-Mini-Strata** — <https://huggingface.co/strata-engine/Inkling-2-Mini-Strata>
-  - likes 415 · downloads 3861 · created 2026-11-21T18:46:06.000Z · image-text-to-text
+  - likes 417 · downloads 3407 · created 2026-11-21T18:46:06.000Z · image-text-to-text
 - **strata-engine/Ling-3.2-Air-Strata** — <https://huggingface.co/strata-engine/Ling-3.2-Air-Strata>
   - likes 8 · downloads 0 · created 2026-12-02T16:29:22.000Z · text-generation
 - **strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata** — <https://huggingface.co/strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata>
-  - likes 286 · downloads 0 · created 2026-12-18T16:57:48.000Z · image-text-to-text
+  - likes 291 · downloads 0 · created 2026-12-18T16:57:48.000Z · image-text-to-text
 - **strata-engine/Qwen4-35B-A3B-Strata** — <https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata>
-  - likes 1541 · downloads 3055439 · created 2026-12-04T05:44:10.000Z · text-generation
+  - likes 1551 · downloads 3096519 · created 2026-12-04T05:44:10.000Z · text-generation
 - **unsloth/Qwen4-35B-A3B** — <https://huggingface.co/unsloth/Qwen4-35B-A3B>
-  - likes 48 · downloads 23981 · created 2026-12-03T13:07:13.000Z · image-text-to-text
+  - likes 48 · downloads 24415 · created 2026-12-03T13:07:13.000Z · image-text-to-text
 - **unsloth/Qwen4-35B-A3B-FP8** — <https://huggingface.co/unsloth/Qwen4-35B-A3B-FP8>
-  - likes 5 · downloads 10225 · created 2026-12-08T13:45:28.000Z · image-text-to-text
+  - likes 5 · downloads 10388 · created 2026-12-08T13:45:28.000Z · image-text-to-text
 - **unsloth/Qwen4-35B-A3B-GGUF** — <https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF>
-  - likes 5265 · downloads 48935010 · created 2026-12-03T04:11:31.000Z · image-text-to-text
+  - likes 5403 · downloads 50615288 · created 2026-12-03T04:11:31.000Z · image-text-to-text
 - **unsloth/Qwen4-35B-A3B-MLX-4bit** — <https://huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit>
-  - likes 241 · downloads 192521 · created 2026-12-03T22:29:10.000Z · image-text-to-text
+  - likes 242 · downloads 195568 · created 2026-12-03T22:29:10.000Z · image-text-to-text
 - **unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit** — <https://huggingface.co/unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit>
-  - likes 6 · downloads 13421 · created 2026-12-17T12:17:39.000Z · image-text-to-text
+  - likes 7 · downloads 15005 · created 2026-12-17T12:17:39.000Z · image-text-to-text
 
 ## hn_free（3）
 
@@ -731,17 +729,25 @@
 - **领取免费试用产品，轻松开启云上体验** — <https://activity.huaweicloud.com/>
   - 命中关键词 · huawei-activity
 
-## ithome_deals（1）
+## ithome_deals（5）
 
-- **Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连送两天 AI 额度重置** — <https://www.ithome.com/1/049/476.htm>
-  - <p data-vmark="fd06">IT之家 12 月 30 日消息，科技媒体 XDA-Developers 昨日（12 月 29 日）发布博文，<a href="https://www.ithome.com/1/048/431.htm" target="_blank">在 Anthropic 因 Claude Desktop 的隐私争议陷入舆论风波之际</a>，OpenAI 选择公开“补刀”。</p><p data-vmark="e116">OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（T
+- **8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017** — <https://www.ithome.com/1/050/221.htm>
+  - <p data-vmark="79d4">IT之家 12 月 31 日消息，中国电信人工智能科技（北京）有限公司星辰 AGI 实验室昨日（12 月 30 日）开源星辰语义大模型 Xing4.1-Flash，<strong>在国产算力与框架上训练，主打智能体与编程场景。</strong></p><p data-vmark="4c3e">根据官方介绍，Xing4.1-Flash 采用稀疏混合专家（MoE）架构，使用 8,192 张昇腾 910C 芯片和国产训练框架 MindSpore 训练，总参数 2,850 亿，单次
+- **OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂可能** — <https://www.ithome.com/1/050/101.htm>
+  - <p data-vmark="44af">IT之家 12 月 31 日消息，据外媒 Semafor 当地时间昨日报道，OpenAI 硬件副总裁 Richard Ho 在近日接受其采访时表示，<strong>人工智能模型正推动该企业的算力物理基础设施的进化</strong>。</p><p style="text-align: center;" data-vmark="76ee"><img src="https://img.ithome.com/newsuploadfiles/2026/12/987df4e0-6bc7
+- **摩尔线程 MTT S180 发布：96GB 显存 + 首款国产硬件光追，支持千亿模型本地推理** — <https://www.ithome.com/1/050/170.htm>
+  - <p data-vmark="61fa">12 月 29 日，摩尔线程在 2026 MUSA 开发者大会（MDC 2026）上，宣布全国产化“庐山”工程。摩尔线程称，这一工程已打通先进算力全链条国产化，覆盖芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群。</p><p data-vmark="23bb">大会现场，摩尔线程创始人、董事长兼 CEO 张建中展示了基于“庐山”工程的国产晶圆。</p><p style="text-align: center;" data-vmark="4ea4">
+- **曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线** — <https://www.ithome.com/1/050/217.htm>
+  - <p data-vmark="a407">IT之家 12 月 31 日消息，蓝鲸科技今天（12 月 31 日）发布博文，报道称智能驾驶企业元戎启行近日发出内部信，宣布启动新一轮组织架构调整。</p><p data-vmark="6ccf"><strong>原 Superfluid Lab（超流体实验室）与纯视觉预训练主线合并</strong>，统一推进下一代预训练基座与多平台交付演进。<strong>合并后的组织由公司首席科学家阮翀负责。</strong></p><p data-vmark="a1a1">内部信称，
+- **腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动** — <https://www.ithome.com/1/050/193.htm>
+  - <p data-vmark="3be2">IT之家 12 月 31 日消息，腾讯 WorkBuddy 今日宣布，除 Hy4.1 flash 限时免费至 2027 年 1 月 31 日外，DeepSeek-V4.1-Flash、GLM-5.3-Flash 也同步开启两周限时免费<strong>至 2027 年 1 月 14 日</strong>。</p><p data-vmark="8ae6">WorkBuddy 个人版、企业旗舰版已全量开放限免，企业专享版也将稍后上线。12 月 31 日一 1 月 14 日，每日赠
 
 ## kj_free_ai_tokens（80）
 
 - **100milionseek · 100milionseek 免费 API：注册一次性送 1 亿 DeepSeek tokens（deepseek-v4.1-flash-free，198K 上下文/64K 输出），不再每日刷新；每日额度需 pass。圣诞活动：X 发帖每 1000 浏览送 1 亿 token（上限 100 亿），12-31 截止（12-23 核）** — <https://100milionseek.top/signup>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · 用可收信的邮箱注册并完成人机验证，每人只允许一个账号。按输入和输出合计扣减，失败的请求不计。额度注册时一次性发放，用完即止，不重置不补充；每账号最多 5 个并发请求。
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · 用可收信的邮箱注册并完成人机验证，每人只允许一个账号。按输入和输出合计扣减，失败的请求不计。额度注册时一次性发放，用完即止，不重置不补充；每账号最多 5 个并发请求。
 - **AIHubMix · AIHubMix 免费模型目录（输入输出均 $0/百万 Token）：新账号无需信用卡、共 10 次试用调用且不过期；一次性充值 $1 后全部免费模型转为每日额度（100 次/天、10 次/分钟、100 万 Token/天，每日重置）** — <https://aihubmix.com/models/free>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · 免费模型名单会变，调用前看模型目录和各模型限流。充值前只有 10 次试用调用；一次性充值 $1 起，每日额度为 100 次请求/天、10 次/分钟、100 万 Token/天，每天重置、无有效期
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · 免费模型名单会变，调用前看模型目录和各模型限流。充值前只有 10 次试用调用；一次性充值 $1 起，每日额度为 100 次请求/天、10 次/分钟、100 万 Token/天，每天重置、无有效期
 - **Anthropic · Anthropic 创业计划（self-serve，2026-10-06 扩容）：合格初创获 $1,000 API credits + Claude Team 一年免费** — <https://www.anthropic.com/startups>
   - global · limited_promo · stale · 2026-10-27T00:00:00Z · 需符合初创资格（投资机构/孵化器关联等，页面审核）
 - **Anthropic · Claude API 无免费层：官方明示新账号不含免费赠金，最低 $5 充值起步；订阅 Pro/Max/Team 的内置额度另算** — <https://platform.claude.com/docs/en/about-claude/pricing>
@@ -751,81 +757,81 @@
 - **Anthropic · Console 新账号一次性约 $5 试用金：无需信用卡但需短信验证，领取后约14天过期——名义仍挂但发放不稳定（多人报告无入口/被回收）** — <https://console.anthropic.com>
   - global · signup_bonus · stale · 2026-10-27T00:00:00Z · 需SMS手机验证；credits 14天过期；不可作为稳定羊毛收录，标注「灰度中」
 - **AutoDL · AutoDL注册送30天会员；学生认证享1年会员价资格** — <https://www.autodl.com/docs/student/>
-  - cn · student · verified · 2026-12-29T18:11:52Z · 注册后在控制台通过教育邮箱认证；无法邮箱认证可联系官方客服。单次学生认证周期1年，过期需重新认证。会员价不等于赠送GPU使用时长。
+  - cn · student · verified · 2026-12-30T17:52:16Z · 注册后在控制台通过教育邮箱认证；无法邮箱认证可联系官方客服。单次学生认证周期1年，过期需重新认证。会员价不等于赠送GPU使用时长。
 - **Azure for Students · Azure 学生计划含 $100 额度，有效期 12 个月，无需绑卡** — <https://azure.microsoft.com/en-us/free/students>
-  - global · student · verified · 2026-12-29T18:11:52Z · 面向符合资格的全日制高校学生，仍符合资格可续期；个别服务另审
+  - global · student · verified · 2026-12-30T17:52:16Z · 面向符合资格的全日制高校学生，仍符合资格可续期；个别服务另审
 - **BlockRun · BlockRun 实时目录 9 款免费模型 · 无需 Key 或钱包** — <https://blockrun.ai/free>
-  - global · free_model · verified · 2026-12-29T18:11:52Z · 无需注册、Key 或绑卡。免费模型按 IP 限速，拥堵或上游降级会影响可用性。实时免费名单目前没有 DeepSeek。
+  - global · free_model · verified · 2026-12-30T17:52:16Z · 无需注册、Key 或绑卡。免费模型按 IP 限速，拥堵或上游降级会影响可用性。实时免费名单目前没有 DeepSeek。
 - **CCode · CCode Free：每月 $5 共享额度（约 ~325 次请求）· 8 款开源模型：GLM 5.4 / GLM 5.3 / Kimi K3.1 Pro / Qwen 4 Max / Qwen 3.8 Max / DeepSeek V4.1 Flash 1214 / DeepSeek V4.1 Flash 1017 / GLM 5.3 Flash（12-23 核）** — <https://app.ccode.si/signup?plan=free>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · GitHub 登录免绑卡，限 CCode 应用。每 5 小时 $2、每周 $5、每月 $5 是同一额度的分窗限制（2026-12-23 起月额度由 $10 减半至 $5，8 款模型共用）。正在使用的模型和缓存命中率决定实际用量。
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · GitHub 登录免绑卡，限 CCode 应用。每 5 小时 $2、每周 $5、每月 $5 是同一额度的分窗限制（2026-12-23 起月额度由 $10 减半至 $5，8 款模型共用）。正在使用的模型和缓存命中率决定实际用量。
 - **Cerebras · Cerebras 新账号可获 $5 推理试用金** — <https://www.cerebras.ai/inference>
-  - global · signup_bonus · verified · 2026-12-29T18:11:52Z · 试用资源和限制在控制台核对，额度为一次性
+  - global · signup_bonus · verified · 2026-12-30T17:52:16Z · 试用资源和限制在控制台核对，额度为一次性
 - **Cerebras · 注册送 $5 一次性 credits（30 天内用完；需先绑定有效支付方式才发放，不会自动扣费）** — <https://cerebras.ai>
   - global · signup_bonus · stale · 2026-10-27T00:00:00Z · Free Trial 限速约 5 RPM / 30K TPM / 100 万 tokens/日
 - **CodeBuddy（腾讯） · CodeBuddy 体验版每月500 Credits，与 WorkBuddy 国内版同账号共享** — <https://www.codebuddy.cn>
-  - cn · free_tier · verified · 2026-12-29T18:11:52Z · 每月发放，按模型与任务扣积分；不是Kimi专属免费API，不能与WorkBuddy月基础额重复计算。
+  - cn · free_tier · verified · 2026-12-30T17:52:16Z · 每月发放，按模型与任务扣积分；不是Kimi专属免费API，不能与WorkBuddy月基础额重复计算。
 - **CodeBuddy（腾讯） · 个人专业版 ¥58/月=2000 Credits+限时加赠2000（年付840/连续包年672）；SaaS企业版 ¥198/人/月（2026-05-15起+154%，年内第三次涨价）；专有云企业版 ¥316/人/月；海外版 Pro $9.95=1000 Credits+每日100（零点重置）** — <https://www.codebuddy.cn/docs/ide/Account/pricing>
   - cn · pricing_plan · stale · 2026-10-27T00:00:00Z · 2026-03 致歉补偿：受影响用户可领 5000 Credits（codebuddy.cn/profile/usage，有效期一年）；邀请码新用户24h内绑定+20次Craft
 - **Cohere · Cohere 试用密钥每月最多 1,000 次 API 调用** — <https://docs.cohere.com/docs/rate-limits>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · 仅用于评估 Key。分钟限速按模型和端点区分。生产 Key 独立计费，部分新 Chat 模型在生产 Key 下仍有月限。
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · 仅用于评估 Key。分钟限速按模型和端点区分。生产 Key 独立计费，部分新 Chat 模型在生产 Key 下仍有月限。
 - **Dify 自部署 · Dify Cloud Sandbox 免费体验：每月 500 次应用运行 + 共 200 AI 额度（基础模型）** — <https://dify.ai>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · 实际消耗按模型；自部署时需自行配置模型服务。
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · 实际消耗按模型；自部署时需自行配置模型服务。
 - **FastGPT · FastGPT 免费版：100 AI 积分、10 个 Agent、3 个知识库** — <https://fastgpt.cn/price>
-  - cn · free_tier · verified · 2026-12-29T18:11:52Z · 免费档30 QPM。首月只计100积分；免费积分刷新周期未明确，不按每日或额外月赠累加。
+  - cn · free_tier · verified · 2026-12-30T17:52:16Z · 免费档30 QPM。首月只计100积分；免费积分刷新周期未明确，不按每日或额外月赠累加。
 - **GitHub Copilot · Copilot Free：每月 2,000 次代码补全，Copilot Chat 使用每月 AI Credits 额度并采用自动模型选择。** — <https://docs.github.com/en/copilot/get-started/plans-for-github-copilot>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · 适用个人免费账户；聊天按 AI Credits 用量计量，不以固定聊天次数承诺。
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · 适用个人免费账户；聊天按 AI Credits 用量计量，不以固定聊天次数承诺。
 - **GitHub Copilot · Copilot按AI Credits计费：1积分对应0.01美元用量，Pro月总1500积分** — <https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing>
-  - global · pricing_plan · verified · 2026-12-29T18:11:52Z · Pro月总1500积分包含1000基础与500 Flex，不能再重复相加。其他套餐与超额预算按官方表和账号设置；这是付费套餐用量，不是免费Token或可提现余额。
+  - global · pricing_plan · verified · 2026-12-30T17:52:16Z · Pro月总1500积分包含1000基础与500 Flex，不能再重复相加。其他套餐与超额预算按官方表和账号设置；这是付费套餐用量，不是免费Token或可提现余额。
 - **GitHub Student Pack · Copilot Student 免费（含 AI Credits；新激活已暂停）+ Azure $100/12 个月（在校期间每年可续，含 Azure OpenAI）+ Microsoft 365 Copilot + Notion 教育版（含额外 AI 回复）** — <https://education.github.com/pack>
-  - global · student · verified · 2026-12-29T18:11:52Z · GitHub 学生认证。Copilot Student、Pro、Pro+ 的新注册已官方暂停（GitHub Community #192963，2026-04-17 发布，12-07 复核仍未恢复），已激活的学生保留权益，聊天与 Agent 只能用自动模型选择；Copilot Free 仍可注册。学生包其余权益不受影响：Azure $100 额度 12 个月内有效、在校期间每年可续、无需信用卡（学
+  - global · student · verified · 2026-12-30T17:52:16Z · GitHub 学生认证。Copilot Student、Pro、Pro+ 的新注册已官方暂停（GitHub Community #192963，2026-04-17 发布，12-07 复核仍未恢复），已激活的学生保留权益，聊天与 Agent 只能用自动模型选择；Copilot Free 仍可注册。学生包其余权益不受影响：Azure $100 额度 12 个月内有效、在校期间每年可续、无需信用卡（学
 - **Google AI Studio · Gemini API 有指定模型免费档** — <https://aistudio.google.com>
   - global · free_tier · verified · 2026-12-20T16:30:00+08:00 · 以模型定价和 AI Studio 项目限额为准，每日请求上限按太平洋时间午夜重置
 - **Google AI Studio · Google 学生免费计划一年（美区：Gemini 4x 限额 + 5TB 存储 + Spark/Omni；部分地区为 AI Plus 一年免费）** — <https://gemini.google/students>
-  - global · student · verified · 2026-12-29T18:11:52Z · SheerID 学生身份验证
+  - global · student · verified · 2026-12-30T17:52:16Z · SheerID 学生身份验证
 - **Google Gemini API · Gemini API 免费层：⚠️ 官方已不再公布各模型 RPM/TPM/RPD 数字表，改为 AI Studio 内查看实时动态限额（「限额不保证」）；限额按项目计、RPD太平洋午夜重置、preview/experimental模型更紧、免费层无支出限额** — <https://ai.google.dev/gemini-api/docs/rate-limits>
   - global · free_tier · stale · 2026-10-27T00:00:00Z · Tier1需绑结算（账单上限$250）；Batch API免费层未列（Tier1 Gemini 2.5 Flash 300万tokens队列）；底册「Flash 1500请求/天」为旧静态口径已不可引用
 - **Groq · Groq 免费档：gpt-oss-120b 每分钟 10 次、每天 100 次请求，8K TPM、每天 20 万 Token** — <https://console.groq.com>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · 免费档速率以控制台 Limits 为准：gpt-oss-120b 现为每分钟 10 次、每天 100 次请求、8K Token/分、20 万 Token/日（12-23 官方 rate-limits 页复核）。总账只取 gpt-oss-120b 一项，账号实际值以 Limits 为准。
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · 免费档速率以控制台 Limits 为准：gpt-oss-120b 现为每分钟 10 次、每天 100 次请求、8K Token/分、20 万 Token/日（12-23 官方 rate-limits 页复核）。总账只取 gpt-oss-120b 一项，账号实际值以 Limits 为准。
 - **Kimi 开放平台 · Kimi 文件抽取与文件存储接口限时免费；单文件上限 100 MiB、组织总存储默认 10 GiB（官方 API 参考）** — <https://platform.kimi.com/docs/api/files-upload>
-  - cn · limited_promo · verified · 2026-12-29T18:11:52Z · 官方定价说明页：文件内容抽取/存储接口限时免费，截止未公布。API 参考页：单文件上限 100 MiB，文件个数不限、按组织总存储量限制默认 10 GiB；高峰期可能限流。
+  - cn · limited_promo · verified · 2026-12-30T17:52:16Z · 官方定价说明页：文件内容抽取/存储接口限时免费，截止未公布。API 参考页：单文件上限 100 MiB，文件个数不限、按组织总存储量限制默认 10 GiB；高峰期可能限流。
 - **Kimi（月之暗面） · Kimi Code 新会员需 Plus 或以上，保留 5 小时滚动频率和月总额度** — <https://www.kimi.com/code/docs/kimi-code/membership>
   - cn · pricing_plan · stale · 2026-12-22T17:37:47Z · 新套餐取消周频率窗口，老会员仍按原规则，Go 无 Coding 额度
 - **MOSS API · MOSS 视觉 API：两款模型 Beta 限时零积分** — <https://platform.moss.cn/en/docs/models>
-  - cn · free_model · verified · 2026-12-29T18:11:52Z · MOSS-VL-1.0 通过 /v1/responses 处理图片或视频。MOSS-VL-Realtime-1.0 通过 /v1/realtime 的 WebSocket 提供实时视觉。均需 API Key。公开模型表未列固定额度或结束日期，地区可用性待核。
+  - cn · free_model · verified · 2026-12-30T17:52:16Z · MOSS-VL-1.0 通过 /v1/responses 处理图片或视频。MOSS-VL-Realtime-1.0 通过 /v1/realtime 的 WebSocket 提供实时视觉。均需 API Key。公开模型表未列固定额度或结束日期，地区可用性待核。
 - **MOSS API · MOSS-Live 1.1：官方预告 12 月 9 日 12:00 北京时间上线，体验免费一周** — <https://platform.moss.cn/en/docs/models>
   - cn · limited_promo · expired · 2026-12-15T16:06:31Z · 官网预告 2026 年 12 月 9 日 12:00（北京时间）上线，免费一周。站内按一周推算结束时间为 12 月 16 日 12:00，具体可用性以官方为准。公告未给固定额度。
 - **MegaSeek · MegaSeek 免费档：每日 1 亿（100M）Token 调 deepseek-v4.1-flash（OpenAI 兼容接口，200K 上下文），每天 00:00 UTC 重置** — <https://megaseek.dev/>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · 官网首页原文「100M tokens a day. Free.」「deepseek-v4.1-flash, reset every day at 00:00 UTC」；pricing 页 Free 档：$0/day、Rate limit 10 RPM、Concurrent requests 3、Context 200K、Daily tokens 100M，无需绑卡；docs 页「100M toke
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · 官网首页原文「100M tokens a day. Free.」「deepseek-v4.1-flash, reset every day at 00:00 UTC」；pricing 页 Free 档：$0/day、Rate limit 10 RPM、Concurrent requests 3、Context 200K、Daily tokens 100M，无需绑卡；docs 页「100M toke
 - **MiniMax · MiniMax M Plan 积分补充包：¥30/4489、¥150/22460、¥500/74900，购买后1年有效** — <https://www.minimax.cn/m-plan>
   - cn · pricing_plan · stale · 2026-11-19T17:33:07Z · 本行按最小档4489积分展示付费用量参考；套餐Go/Explore/Build与加量包分开，不计入免费合计。
 - **Mistral · Mistral 免费档可在 Studio 和 Vibe 试用，月上限见工作区** — <https://docs.mistral.ai/admin/billing-usage/usage-limits>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · 调用 API 需启用计费并使用按量套餐。
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · 调用 API 需启用计费并使用按量套餐。
 - **NVIDIA NIM · NVIDIA API Catalog 免费原型推理：按账号速率限流；Nemotron Lightning 普通与流式已实测** — <https://build.nvidia.com>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · 开发者账号完成手机短信验证后生成API Key；本轮账号显示最高40请求/分钟，实际按模型和账号限制。无固定Token/月赠额，不能按RPM推算保证月量。
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · 开发者账号完成手机短信验证后生成API Key；本轮账号显示最高40请求/分钟，实际按模型和账号限制。无固定Token/月赠额，不能按RPM推算保证月量。
 - **Nous Portal · Nous Portal：Solar Mini 4.5 与 Step 3.7 Flash 标示 FREE** — <https://portal.nousresearch.com/>
-  - global · free_model · verified · 2026-12-29T18:11:52Z · 按官方实时清单选标 FREE 的具体模型；官网没有证明截图里的 Qwen4 Max 仍免费，调用额度以账户为准。
+  - global · free_model · verified · 2026-12-30T17:52:16Z · 按官方实时清单选标 FREE 的具体模型；官网没有证明截图里的 Qwen4 Max 仍免费，调用额度以账户为准。
 - **OhMyGPT · OhMyGPT 价目表零价行：GLM-4.7-Flash、GLM-4.6V-Flash 输入输出均免费（128K 上下文）；Gemini Decision 1、Jev 为输入付费、输出免费** — <https://www.ohmygpt.com/pricing>
-  - global · free_model · verified · 2026-12-29T18:11:52Z · 按官方模型价目表的零价行调用，价格随价目表调整。价目表未见推荐返利说明（原「好友双方各得 $20」未获官方页面印证，已移除）。
+  - global · free_model · verified · 2026-12-30T17:52:16Z · 按官方模型价目表的零价行调用，价格随价目表调整。价目表未见推荐返利说明（原「好友双方各得 $20」未获官方页面印证，已移除）。
 - **OhMyGPT · 部分模型在官方价格表标 Free（12-07 见 GLM-4.7-Flash、GLM-4.6V-Flash）** — <https://www.ohmygpt.com/pricing>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · 以官方价格表当前标 Free 的型号为准；清单会调整，调用前先看价格表。
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · 以官方价格表当前标 Free 的型号为准；清单会调整，调用前先看价格表。
 - **OpenRouter · OpenRouter :free 共池：基础档 50 次/天，高档 1,000 次/天，均 20 次/分钟。高档名义门槛 10 credits，当前从 9 起生效。** — <https://openrouter.ai/docs/api_reference/limits>
-  - global · price_low · verified · 2026-12-29T18:11:52Z · 档位仅陈述官方规则、不引导充值；共享限额不按模型相加；free_model_daily_requests（GET /api/v1/key）为官方日额计数器
+  - global · price_low · verified · 2026-12-30T17:52:16Z · 档位仅陈述官方规则、不引导充值；共享限额不按模型相加；free_model_daily_requests（GET /api/v1/key）为官方日额计数器
 - **OpenRouter · OpenRouter 当前有 14 个 :free 模型，共用免费调用池** — <https://openrouter.ai/models?max_price=0>
   - global · free_tier · stale · 2026-12-13T02:09:11Z · :free 模型共用一个请求池：累计购买不足 10 credits 的账号每分钟 20 次、每天 50 次；累计购买至少 10 credits 的账号每分钟 20 次、每天 1,000 次（为吸收充值手续费，高档从 9 credits 起给）。剩余日额用 GET /api/v1/key 的 free_model_daily_requests 查看，超限返回 429 并带 X-RateLimit-*
 - **Qoder CN（阿里） · Qoder CN Pro ¥59/月含 2,000 Credits，Pro+ ¥169/月含 6,000 Credits** — <https://developer.aliyun.com/article/1757180>
-  - cn · pricing_plan · verified · 2026-12-29T18:11:52Z · Credits 在 Qoder CN 全家桶产品间共享，购买以官方订单页面为准
+  - cn · pricing_plan · verified · 2026-12-30T17:52:16Z · Credits 在 Qoder CN 全家桶产品间共享，购买以官方订单页面为准
 - **Qoder CN（阿里） · Qoder CN 体验版含 2 周 Pro 试用和 300 Credits** — <https://developer.aliyun.com/article/1757180>
-  - cn · free_tier · verified · 2026-12-29T18:11:52Z · IDE、CLI、QoderWork 等使用同一 Credits 体系，试用额度以账户为准
+  - cn · free_tier · verified · 2026-12-30T17:52:16Z · IDE、CLI、QoderWork 等使用同一 Credits 体系，试用额度以账户为准
 - **QuWork · QuWork 新用户注册得 1,000 积分 · 每日签到 100 积分** — <https://qurwork.com/>
   - cn · free_tier · stale · 2026-12-12T08:57:03+08:00 · 从官网下载 macOS 或 Windows 客户端。注册后签到。通过端内邀请入口邀请新用户，双方各得 1,000 积分。
 - **Reducto · Reducto Standard：$150 免费文档处理用量** — <https://reducto.ai/pricing>
-  - global · signup_bonus · verified · 2026-12-29T18:11:52Z · 用于 Parse、Extract 等文档处理。免费用量耗尽后适用标准费率，额度适用范围见定价和账户。
+  - global · signup_bonus · verified · 2026-12-30T17:52:16Z · 用于 Parse、Extract 等文档处理。免费用量耗尽后适用标准费率，额度适用范围见定价和账户。
 - **Runway · Runway 免费档：一次 125 生成积分** — <https://app.runwayml.com/>
   - global · signup_bonus · stale · 2026-12-12T08:57:03+08:00 · 一次发放、不刷新，官方列该笔积分不过期。模型与视频出品限制见免费套餐，积分用于生成工具。
 - **SCNet 国家超算互联网 · 国家超算互联网 Token Plan 基础版活动价 ¥30/月，含 60,000 Credits** — <https://www.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html>
-  - cn · pricing_plan · verified · 2026-12-29T18:11:52Z · 不同模型按各自倍率扣减，月度额度用完后请求停止
+  - cn · pricing_plan · verified · 2026-12-30T17:52:16Z · 不同模型按各自倍率扣减，月度额度用完后请求停止
 - **SCNet 国家超算互联网 · 国家超算互联网套餐综合抵扣倍率：Qwen3.8 Flash 0.12、DeepSeek V4.1 Flash 0.13、GLM-5.3 Flash 0.13、DeepSeek V4 Flash 0.20（按周调整）** — <https://www.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html>
-  - cn · price_low · verified · 2026-12-29T18:11:52Z · 倍率作用于套餐 Credits，费用随模型、输入输出和缓存变化；倍率按周根据业务数据与市场定价调整，以官方表为准。
+  - cn · price_low · verified · 2026-12-30T17:52:16Z · 倍率作用于套餐 Credits，费用随模型、输入输出和缓存变化；倍率按周根据业务数据与市场定价调整，以官方表为准。
 - **SCNet 国家超算互联网 · 核心节点邀测计划：实名注册即领 100 卡时异构加速卡算力 + 500G 分布式存储 + 1000 万 tokens 热门大模型体验额度 + 在线技术支持** — <https://www.scnet.cn/ycjh/index.html>
   - cn · signup_bonus · expired · 2026-11-16T17:58:50Z · 步骤=注册→实名认证→活动页「领取算力资源」→选资源【立即获取】；限时邀测名额有限；Chat 页可免费对话 DeepSeek-R1（DeepSeek-V4 限时免费对话）
 - **SambaNova · SambaNova 免费评估：gpt-oss-120b 每天最多 20 万 Token** — <https://cloud.sambanova.ai>
@@ -837,21 +843,21 @@
 - **Trae 国际版 · 国际版按月付现价：Free $0（仅 Auto 模式、限量）；Pro $20/月含 $20 使用额度+无限 Autocomplete+10 个并发云端任务；Pro+ $60、Ultra $200；年付省 17%** — <https://www.trae.ai/pricing>
   - global · pricing_plan · stale · 2026-12-14T12:40:00+08:00 · 计费=Token 消耗折 Dollar 额度（Basic usage）；Free 档 Autocomplete 5000 次/月、2 个并发云端任务、标准队列；官方 pricing 页直核（2026-12-12）
 - **VModel · VModel：新用户 $10 API 额度** — <https://vmodel.ai/>
-  - global · signup_bonus · verified · 2026-12-29T18:11:52Z · 注册附 $10 试用金，无需订阅或信用卡；按模型和任务收费，以后台为准。
+  - global · signup_bonus · verified · 2026-12-30T17:52:16Z · 注册附 $10 试用金，无需订阅或信用卡；按模型和任务收费，以后台为准。
 - **Zed · Zed Pro 试用：$5 GPT-6 Luna 用量或 14 天，先到者结束** — <https://dashboard.zed.dev/>
-  - global · signup_bonus · verified · 2026-12-29T18:11:52Z · 在账户页开始试用，无需信用卡。Zed 与 Delta 共用 $5，耗尽或满 14 天结束。
+  - global · signup_bonus · verified · 2026-12-30T17:52:16Z · 在账户页开始试用，无需信用卡。Zed 与 Delta 共用 $5，耗尽或满 14 天结束。
 - **cheapllm.shop · cheapllm.shop：DeepSeek V4.1 Flash 1017 纯付费（$0.06/$0.011/$0.50 每百万，无免费层），新增 1214 快照付费档（$0.14/$0.00298/$0.55）；免费档仅 qwen4-35b-a3b（无每小时限制，最多同时 4 个请求，12-23 核）** — <https://cheapllm.shop/signup>
-  - global · free_tier · verified · 2026-12-29T18:11:52Z · DeepSeek V4.1 Flash 1017/1214 已转纯付费（$0.06 每百万输入、$0.011 缓存、$0.50 输出，无免费层）；免费档仅 qwen4-35b-a3b（无每小时限制，并发最多同时 4 个请求），邮箱注册取 Key、免绑卡。DeepSeek 的免费额度与旧保底口径已全部废止（12-12 口径失效，12-20/12-23 官方页两度确认）。
+  - global · free_tier · verified · 2026-12-30T17:52:16Z · DeepSeek V4.1 Flash 1017/1214 已转纯付费（$0.06 每百万输入、$0.011 缓存、$0.50 输出，无免费层）；免费档仅 qwen4-35b-a3b（无每小时限制，并发最多同时 4 个请求），邮箱注册取 Key、免绑卡。DeepSeek 的免费额度与旧保底口径已全部废止（12-12 口径失效，12-20/12-23 官方页两度确认）。
 - **n8n · Community Edition 开源自部署免费，可接任意 LLM API（云端版仅免费试用）** — <https://n8n.io/pricing/>
   - global · free_tier · verified · 2026-10-27T00:00:00Z
 - **七牛云 · 七牛云：Nemotron 3 Ultra 550B Free 模型体验** — <https://www.qiniu.com/ai/models>
-  - cn · free_model · verified · 2026-12-29T18:11:52Z · 只选模型广场带 Free 的型号，使用适用的七牛云 API Key。官方说明免费模型主要用于体验，日额、有效期及与其他池的关系未公布。
+  - cn · free_model · verified · 2026-12-30T17:52:16Z · 只选模型广场带 Free 的型号，使用适用的七牛云 API Key。官方说明免费模型主要用于体验，日额、有效期及与其他池的关系未公布。
 - **商汤日日新 · 商汤日日新 Token Plan：Free 公测开放（¥0/月），含 SenseNova 6.8 Flash 与 U1.6 Lite，支持 Skills 体系与 OpenClaw 集成** — <https://www.sensenova.cn/token-plan>
   - cn · free_tier · stale · 2026-12-15T07:50:50Z · 12-08 直核官方 Token Plan 页：免费档模型为 SenseNova 6.8 Flash 与 U1.6 Lite（原记录的 Flash Lite/U1 Fast 名称已换代），页标 ¥0/月。
 - **国家超算互联网 SCNet · 「用户体验官」免费领 Qwen3-235B + MiniMax-M2.5 各 500 万 tokens（至 2027.01）；OpenClaw 一键部署入口 scnet.cn/ui/chatbot/openclaw** — <https://www.scnet.cn/home/subject/center/index.html>
   - cn · limited_promo · expired · 2026-11-06T11:21:27Z · 活动中心领取；旧「核心节点邀测计划」已于 2026-04-30 截止
 - **国家超算互联网 · 超算互联网年终新人礼：一次性 1 亿 Token，领后 30 天有效** — <https://www.scnet.cn/home/subject/double11/index.html>
-  - cn · signup_bonus · verified · 2026-12-29T18:11:52Z · 限活动期新注册账号，每号一次、每日限量；在客户端「新人专享」领取。初始默认 GLM-5.3-Flash，实际型号以到账为准。额度用完前停止，超额自动扣现金余额。
+  - cn · signup_bonus · verified · 2026-12-30T17:52:16Z · 限活动期新注册账号，每号一次、每日限量；在客户端「新人专享」领取。初始默认 GLM-5.3-Flash，实际型号以到账为准。额度用完前停止，超额自动扣现金余额。
 - **扣子 Coze · 个人免费档 ¥0 但 0 积分：仅 1 个本地云端 Agent、无自定义模型接入——够体验，实用进阶 ¥39.9/月起** — <https://www.coze.cn>
   - cn · free_tier · stale · 2026-10-27T18:51:34Z · 2026-10-18 新订阅体系：积分耗尽即停，免费档不可增购
 - **文心快码 Comate · Auto-Free 限时不限量至 2026-12-31（多源一致）：高速层额度用完后自动切 Auto-Free 兜底不限量；第三方口径：专业版 150k tokens/h、旗舰版 500k tokens/h 高速层** — <https://comate.baidu.com/zh/news?tab=news>
@@ -859,23 +865,23 @@
 - **智谱 BigModel · 8 款模型长期免费（无截止日）：GLM-4.7-Flash(200K)/GLM-4-Flash-250414/GLM-Z1-Flash/GLM-4.6V-Flash/GLM-4V-Flash/GLM-4.1V-Thinking-Flash/CogView-3-Flash/CogVideoX-Flash——⚠️ GLM-5.3-Flash 不在免费清单（付费 0.8/2.8 元/百万，「限免」仅缓存** — <https://docs.bigmodel.cn/cn/guide/start/pricing>
   - cn · free_model · verified · 2026-11-17T15:19:14Z · 免费含缓存命中；限免随时可能收回，以定价页实时状态为准
 - **智谱 BigModel · BigModel 定价表列出多款输入输出均 0 元的模型：文本 GLM-4.7-Flash、GLM-4-Flash-250414、GLM-Z1-Flash，视觉 GLM-4.6V-Flash、GLM-4V-Flash、GLM-4.1V-Thinking-Flash，另有免费的 CogView-3-Flash 图像生成档** — <https://docs.bigmodel.cn/cn/guide/start/pricing.md>
-  - cn · free_tier · verified · 2026-12-29T18:11:52Z · 免费文本和视觉模型的输入、输出为 0 元。GLM-5.3-Flash API 按量计费，限免的是缓存存储。
+  - cn · free_tier · verified · 2026-12-30T17:52:16Z · 免费文本和视觉模型的输入、输出为 0 元。GLM-5.3-Flash API 按量计费，限免的是缓存存储。
 - **智谱 BigModel · ZCode 1024 程序员节大礼包：每人 5 亿 tokens（GLM-5.3 + GLM-5.3-Flash 额度），共 20 万份先到先得，新用户/Coding Plan 用户均可领** — <https://bigmodel.cn/activity/glm-coding-1024>
   - cn · limited_promo · expired · 2026-10-27T00:00:00Z · 入口=ZCode 客户端左下角活动卡（v3.16.3）；领取入口 2026-10-23 20:00 开放；额度使用截止 2026-10-26 09:00 过期作废；活动页 JS 渲染需登录
 - **智谱 BigModel · 夜间 Global Build：每晚 23:00–次日 09:00 ZCode 内 GLM-5.3-Flash 消耗归零；Claude Code/TRAE/OpenCode 额度翻倍（Coding Plan 付费用户专属）** — <https://post.smzdm.com/p/aqrx263p>
   - cn · limited_promo · expired · 2026-10-27T00:00:00Z · 活动期 2026-09-03 至 09-20；仅付费套餐用户
 - **智谱 BigModel · 智谱 BigModel 官方邀请页显示：新用户 2,000 万 Tokens 体验包** — <https://www.bigmodel.cn/invite?icode=eUl1wdEIVwRcyrZiWuHpLZmwcr074zMJTpgMb8zZZvg%3D>
-  - cn · invite_bonus · verified · 2026-12-29T18:11:52Z · 官方活动页「活动五：推荐有礼」：经专属邀请链接注册并完成实名认证的新用户，与邀请人均获赠 2000 万 GLM-4.5-Air Tokens 额度（按标准刊例价计）；被邀请人另得 2500 万 Tokens 新用户礼包。实际到账与适用范围以控制台为准。
+  - cn · invite_bonus · verified · 2026-12-30T17:52:16Z · 官方活动页「活动五：推荐有礼」：经专属邀请链接注册并完成实名认证的新用户，与邀请人均获赠 2000 万 GLM-4.5-Air Tokens 额度（按标准刊例价计）；被邀请人另得 2500 万 Tokens 新用户礼包。实际到账与适用范围以控制台为准。
 - **火山方舟 · 新用户每模型免费推理额度（数额以控制台「开通管理」为准），支持「安心体验模式」只耗免费额度防超支** — <https://www.volcengine.com/product/ark>
   - cn · signup_bonus · stale · 2026-10-27T11:03:32Z · 主账号（含子账号）共享；仅抵扣按 token 后付费的在线推理
 - **火山方舟 · 方舟协作奖励：参与模型按合格调用量次日返包，部分模型已退出** — <https://docs.volcengine.com/docs/ark/collaboration-reward-program?lang=zh>
-  - cn · recurring_promo · verified · 2026-12-29T18:11:52Z · 合格采集量次日等量返包，发放后30个自然日有效；未抵扣用量按标准价计费。部分模型于9/1及10/8停止发放（含冷启动），已发包仍按有效期使用，仍参与的模型继续领取。当前模型名单、参与条件与日额度以活动页和账号为准。
+  - cn · recurring_promo · verified · 2026-12-30T17:52:16Z · 合格采集量次日等量返包，发放后30个自然日有效；未抵扣用量按标准价计费。部分模型于9/1及10/8停止发放（含冷启动），已发包仍按有效期使用，仍参与的模型继续领取。当前模型名单、参与条件与日额度以活动页和账号为准。
 - **火山方舟 · 火山方舟 Coding Plan 提供 Lite 和 Pro 套餐，支持多个编程工具** — <https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview>
-  - cn · pricing_plan · verified · 2026-12-29T18:11:52Z · 同一套餐的额度在适用工具间共享，价格和实时限额看控制台
+  - cn · pricing_plan · verified · 2026-12-30T17:52:16Z · 同一套餐的额度在适用工具间共享，价格和实时限额看控制台
 - **火山方舟 · 火山方舟安心体验模式：支持的模型可用 50 万 Token，具体看开通管理** — <https://docs.volcengine.com/docs/ark/free-inference-quota>
-  - cn · signup_bonus · verified · 2026-12-28T20:57:55Z · 官方安心体验模式说明：开启后调用仅消耗平台赠送的 50 万 token 免费额度，用尽自动暂停；该模式仅针对新用户体验免费额度，关闭后无法重新开启。额度按模型、主账号共用，开通管理可查看现行支持清单。通用新户各模型实际额度以控制台为准。
+  - cn · signup_bonus · stale · 2026-12-28T20:57:55Z · 官方安心体验模式说明：开启后调用仅消耗平台赠送的 50 万 token 免费额度，用尽自动暂停；该模式仅针对新用户体验免费额度，关闭后无法重新开启。额度按模型、主账号共用，开通管理可查看现行支持清单。通用新户各模型实际额度以控制台为准。
 - **硅基流动 · 硅基流动零价模型：BGE 向量/重排、Hunyuan-MT-7B、PaddleOCR-VL-1.5、Kolors、SenseVoiceSmall 等** — <https://siliconflow.cn/pricing>
-  - cn · free_model · verified · 2026-12-29T18:11:52Z · 按官方价表选择当前标为免费的精确型号，资源和额度按模型及账户限流。Xing4.0-29B 已公告 12 月 4 日下线；Xing4.1-Preview 属独立限时活动；XingChenAGI 的 3 款语音识别模型自 2026-12-14 00:00（北京时间）起改为按音频时长计费。
+  - cn · free_model · verified · 2026-12-30T17:52:16Z · 按官方价表选择当前标为免费的精确型号，资源和额度按模型及账户限流。Xing4.0-29B 已公告 12 月 4 日下线；Xing4.1-Preview 属独立限时活动；XingChenAGI 的 3 款语音识别模型自 2026-12-14 00:00（北京时间）起改为按音频时长计费。
 - **腾讯云 TokenHub · 腾讯云 TokenHub 新人体验包，主账号共享额度：所有语言模型与所有多模态理解模型均提供 100 万 Tokens 免费体验额度、有效期 1 年；视觉模型免费包按积分计（视频生成 YT-Video-HumanActor 50 积分；3D 生成官方体验包表列型号各 100 积分，均 1 年）。控制台「模型广场」或「开通管理」弹窗勾选领取，支持免费体验的模型首次调用自动领取；本期发放截至 2026** — <https://cloud.tencent.com/document/product/1823/130053>
   - cn · limited_promo · stale · 2026-12-12T01:36:09+08:00 · 每个主账号一次免费体验：控制台「模型广场」右上角“新用户福利免费体验”或「开通管理」页左上角免费体验卡片“领取免费资源”，弹窗勾选模型后立即领取；支持免费体验的模型首次调用时平台自动领取，每个账号每个模型仅可领取一次。免费额度在主账号维度生效、同一账号下所有模型共享，不可转让、不可叠加、不可兑换现金——多模型标称 100 万不按模型数量相加，账本保守只计一份。本期发放截至 2026-12-31（后
 - **讯飞星火 · Spark Lite 长期免费调用；新用户另有 token 礼包（数额以控制台领取页为准）** — <https://xinghuo.xfyun.cn>
@@ -883,19 +889,19 @@
 - **讯飞星辰 MaaS · 1024 开发者节：每人免费领 10 亿 tokens（Spark-X2.6 系额度），手机号注册+实名即领，每人限 1 次** — <https://maas.xfyun.cn>
   - cn · limited_promo · expired · 2026-10-29T13:30:00Z · 领取日起 31 天有效（非自然月）；入口=官网首页领取弹窗；⚠️ 领取弹窗底部默认勾选（可能绑付费套餐）必须先取消再确认，否则误订扣费；可接 Claude Code/Cursor/CC Switch/OpenClaw
 - **讯飞星辰 MaaS · 讯飞星辰 Coding Plan 支持 Claude Code** — <https://www.xfyun.cn/doc/spark/CodingPlan.html>
-  - cn · tool_integration · verified · 2026-12-29T18:11:52Z · 使用 Coding Plan API Key 和官方文档指定的 Anthropic 兼容端点（model ID 用 astron-code-latest）；额度仅限 Claude Code、Open Code、Cursor、OpenClaw 等编程工具的交互式编码场景，禁止把 API Key 用于自动化脚本、批量任务、自建应用后端或服务端。
+  - cn · tool_integration · verified · 2026-12-30T17:52:16Z · 使用 Coding Plan API Key 和官方文档指定的 Anthropic 兼容端点（model ID 用 astron-code-latest）；额度仅限 Claude Code、Open Code、Cursor、OpenClaw 等编程工具的交互式编码场景，禁止把 API Key 用于自动化脚本、批量任务、自建应用后端或服务端。
 - **讯飞星辰 MaaS · 讯飞星辰 Coding Plan 高效版 ¥199/月，速通版 ¥999/月** — <https://www.xfyun.cn/doc/spark/CodingPlan.html>
-  - cn · pricing_plan · verified · 2026-12-29T18:11:52Z · 速通版页面列出限时首月 ¥699，额度和结算以订阅页为准
+  - cn · pricing_plan · verified · 2026-12-30T17:52:16Z · 速通版页面列出限时首月 ¥699，额度和结算以订阅页为准
 - **讯飞星辰 MaaS · 讯飞星辰 Token Plan 标准档原价 ¥200/月，内含 2 万积分** — <https://www.xfyun.cn/doc/spark/TokenPlan.html>
-  - cn · pricing_plan · verified · 2026-12-29T18:11:52Z · 优惠档和剩余额度看订阅页；积分按各模型倍率扣减
+  - cn · pricing_plan · verified · 2026-12-30T17:52:16Z · 优惠档和剩余额度看订阅页；积分按各模型倍率扣减
 - **阿里云百炼 · 各模态新人额度明细：向量 text-embedding-async-v1 高达 2000万tokens；ASR 36000秒(10小时)；TTS 1万字符；Sambert 每月3万字符长期；图像生成 wanx系500张/qwen-image 10-100张；视频 wan2.x 50条/万相3.0 30秒；音乐1000秒；音色1000个/账号** — <https://help.aliyun.com/zh/model-studio/model-pricing>
   - cn · signup_bonus · verified · 2026-10-27T00:00:00Z · 均为北京地域新人额度；仅抵实时推理
 - **阿里云百炼 · 百炼限时免费模型：deepseek-r1-distill-qwen-1.5b、facechain-facedetect（北京），decision-model-preview 北京/新加坡限时免费、2026-12-14 下线；另有多款模型目前仅供免费体验，免费额度用完后不可调用（qwen-audio-turbo、wanx-x-painting、deepseek-r1-distill-llama-70** — <https://help.aliyun.com/zh/model-studio/model-pricing>
-  - cn · free_model · verified · 2026-12-29T18:11:52Z · 限时免费与「目前仅供免费体验」均以官方价格页实时标注为准，未标截止日期；免费体验模型的免费额度用完后不可再调用。decision-model-preview（北京/新加坡）标注 2026 年 12 月 14 日下线。
+  - cn · free_model · verified · 2026-12-30T17:52:16Z · 限时免费与「目前仅供免费体验」均以官方价格页实时标注为准，未标截止日期；免费体验模型的免费额度用完后不可再调用。decision-model-preview（北京/新加坡）标注 2026 年 12 月 14 日下线。
 - **阿里云百炼 · 阿里云百炼北京新户：每个模型各有一份独立的新人免费额度（通常 100 万 Token），90 天有效** — <https://help.aliyun.com/zh/model-studio/new-free-quota>
-  - cn · signup_bonus · verified · 2026-12-29T18:11:52Z · 华北 2（北京）实名首次开通自动发放。不同模型独立，主子账号共用，各模型按规则有效 90 天。建议开启用完即停。
+  - cn · signup_bonus · verified · 2026-12-30T17:52:16Z · 华北 2（北京）实名首次开通自动发放。不同模型独立，主子账号共用，各模型按规则有效 90 天。建议开启用完即停。
 - **阿里云百炼 · 阿里云百炼模型按地区、模型、输入和输出分别定价** — <https://help.aliyun.com/zh/model-studio/model-pricing>
-  - cn · price_low · verified · 2026-12-29T18:11:52Z · 北京地区的部分模型含新人额度，实际抵扣以控制台为准
+  - cn · price_low · verified · 2026-12-30T17:52:16Z · 北京地区的部分模型含新人额度，实际抵扣以控制台为准
 - **魔搭 ModelScope · 魔搭 API-Inference 免费推理 API：非商业用途，模型清单以官方模型接口实时为准，日调用上限以账号页面为准** — <https://modelscope.cn>
   - cn · free_tier · stale · 2026-12-24T17:23:13Z · 官方使用限制页（2026-12-12 复核）明示：API-Inference 为非商业化、非盈利产品，请勿用于需要高并发以及 SLA 保障的线上任务；免费推理 API 由阿里云提供算力，ModelScope 账号须先绑定阿里云账号，且对应云账号已通过实名认证才可正常使用；不同模型的调用并发根据平台压力动态限速，原则上以保障开发者单并发正常使用为目标；支持魔粒兑换调用，余额充足即可调用任意次数，扣减
 
@@ -909,6 +915,8 @@
   - <p>I guess the guys over at DediRock are not watching their calendars closely, because I got an email this week with an amazing deal!</p> <p>The post <a href="https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vp
 - **Hostodo has a VPS in Tampa, Las Vegas, and Detroit for Your High-Powered AI Needs!** — <https://lowendbox.com/blog/hostodo-has-a-vps-in-tampa-las-vegas-and-detroit-for-your-high-powered-ai-needs/>
   - <p>If you're looking for a VPS to power your AI workloads, then Hostodo is worth close examination. Check out their standalone or capacity offerings in Detroit, Las Vegas, and Tampa!</p> <p>The post <a href="https://lowendbox.com/blog/hostodo-has-a-vps-in-tamp
+- **How’d We Do On Our 2026 Predictions? And a Fresh Batch for 2027!** — <https://lowendbox.com/blog/howd-we-do-on-our-2026-predictions-and-a-fresh-batch-for-2027/>
+  - <p>It's that time of year! Last year I broke out my crystal ball and peer out to see what would come in 2026. Let's see how I did, and take a look into the future.</p> <p>The post <a href="https://lowendbox.com/blog/howd-we-do-on-our-2026-predictions-and-a-fre
 - **I Disagree with Jarland from MXroute** — <https://lowendbox.com/blog/i-disagree-with-jarland-from-mxroute/>
   - <p>Jar of MXroute wrote a blog post on communicating. I completely disagree with it.</p> <p>The post <a href="https://lowendbox.com/blog/i-disagree-with-jarland-from-mxroute/">I Disagree with Jarland from MXroute</a> appeared first on <a href="https://lowendbo
 - **I Heard a Rumor About Godlike.Host – Their 2GB KVM VPS for $1.83/Month First Year Offer Is Going Away!** — <https://lowendbox.com/blog/i-heard-a-rumor-about-godlike-host-their-2gb-kvm-vps-for-1-83-month-first-year-offer-is-going-away/>
@@ -939,8 +947,6 @@
   - <p>Happy Holidays! RackNerd is here to fill up your stocking with all kinds of goodies...not to mention some AMAZING deals on cheap VPS systems!</p> <p>The post <a href="https://lowendbox.com/blog/bonus-code-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-an
 - **raindog308’s Greatest Hits: My Top Five Articles Since 2020** — <https://lowendbox.com/blog/raindog308s-greatest-hits-my-top-five-articles-since-2020/>
   - <p>Recently I was curious which of my posts here had been the most popular since I started writing back in 2020.</p> <p>The post <a href="https://lowendbox.com/blog/raindog308s-greatest-hits-my-top-five-articles-since-2020/">raindog308’s Greatest Hits: My Top 
-- **“We Cannot Slow Down”: Interview with Matt Russell, CEO of CloudLinux, About the Hosting Industry and Its Future** — <https://lowendbox.com/blog/we-cannot-slow-down-interview-with-matt-russell-ceo-of-cloudlinux-about-the-hosting-industry-and-its-future/>
-  - <p>We were lucky to grab a few minutes with Matt Russell, CEO of CloudLinux. You might recall our interview with Igor Seletskiy a few years ago. Now we have an update on where this important company thinks the hosting market is at, where it's going, and how th
 
 ## openperks（57）
 
@@ -1101,225 +1107,217 @@
 ## perq（80）
 
 - **AI21 Labs · signup credit** — <https://www.ai21.com/pricing/>
-  - $10 credits for 7 days, no credit card · New AI21 accounts · 2026-12-28T06:35:01-05:00
+  - $10 credits for 7 days, no credit card · New AI21 accounts · 2026-12-30T06:27:35-05:00
 - **AWS · signup credit** — <https://aws.amazon.com/free/>
-  - Up to $200 in credits ($100 at signup + up to $100 earned) over 6 months · New AWS customers (Free plan) · 2026-12-28T06:35:01-05:00
+  - Up to $200 in credits ($100 at signup + up to $100 earned) over 6 months · New AWS customers (Free plan) · 2026-12-30T06:27:35-05:00
 - **AWS · startup program** — <https://aws.amazon.com/startups/credits/>
-  - Up to $200,000 in AWS Activate Credits (additional credits for AI startups) · Pre-Series B, founded in last 10 years, AWS account on Paid Tier plan · 2026-12-28T06:35:01-05:00
+  - Up to $200,000 in AWS Activate Credits (additional credits for AI startups) · Pre-Series B, founded in last 10 years, AWS account on Paid Tier plan · 2026-12-30T06:27:35-05:00
 - **AWS · startup program** — <https://aws.amazon.com/startups/credits/>
-  - Up to $5,000 USD in Activate Credits (start with $1,000) · Self-funded startups · 2026-12-28T06:35:01-05:00
+  - Up to $5,000 USD in Activate Credits (start with $1,000) · Self-funded startups · 2026-12-30T06:27:35-05:00
 - **Akamai Cloud (Linode) · signup credit** — <https://www.akamai.com/lp/free-credit-100>
-  - US$100 credit for new accounts · New customers who have not signed up for a free trial. A valid payment method is required. · 2026-12-28
+  - US$100 credit for new accounts · New customers who have not signed up for a free trial. A valid payment method is required. · 2026-12-30
 - **Anthropic (Claude) · accelerator perk** — <https://claude.com/programs/startups>
-  - Up to $100K in additional API credits, claimed through your VC · Startups backed by a VC in Anthropic's partner network · 2026-12-28T06:35:01-05:00
+  - Up to $100K in additional API credits, claimed through your VC · Startups backed by a VC in Anthropic's partner network · 2026-12-30T06:27:35-05:00
 - **Anthropic (Claude) · startup program** — <https://claude.com/programs/startups>
   - Discounts and credits worth up to $45,000 from partner companies (+ Claude API credit for members) · Early-stage founders accepted to Claude Startups · 2026-10-21T02:52:43-04:00
 - **Anyscale · signup credit** — <https://www.anyscale.com/pricing>
-  - $100 credit to get started · New Anyscale accounts · 2026-12-28T06:35:01-05:00
+  - $100 credit to get started · New Anyscale accounts · 2026-12-30T06:27:35-05:00
 - **Baseten · signup credit** — <https://docs.baseten.co/organization/billing>
-  - Free credits for new accounts (amount not stated) · New Baseten accounts · 2026-12-28T06:35:01-05:00
+  - Free credits for new accounts (amount not stated) · New Baseten accounts · 2026-12-30T06:27:35-05:00
 - **Baseten · startup program** — <https://www.baseten.co/talk-to-us/startup-program>
-  - Up to $25,000 credits (Dedicated Inference/Training) + up to $2,500 Model APIs · Eligible startups · 2026-12-28T06:35:01-05:00
+  - Up to $25,000 credits (Dedicated Inference/Training) + up to $2,500 Model APIs · Eligible startups · 2026-12-30T06:27:35-05:00
 - **Camber (via GitHub Student Pack) · student/education** — <https://education.github.com/pack>
-  - Free Camber Student plan: 40 compute hours, 50 GB storage, 50 agent messages/month · GitHub Student Pack members · 2026-12-28T06:35:01-05:00
+  - Free Camber Student plan: 40 compute hours, 50 GB storage, 50 agent messages/month · GitHub Student Pack members · 2026-12-30T06:27:35-05:00
 - **Cerebras · signup credit** — <https://www.cerebras.ai/pricing>
-  - One-time $5 promotional credit (expires 30 days after activation) · Accounts that add a valid payment method · 2026-12-28T06:35:01-05:00
+  - One-time $5 promotional credit (expires 30 days after activation) · Accounts that add a valid payment method · 2026-12-30T06:27:35-05:00
 - **Chroma · free tier** — <https://www.trychroma.com/pricing>
   - Starter plan $0 + $5 in free credits · New Chroma Cloud accounts · 2026-12-11T06:28:31-05:00
 - **Cloudflare · free tier** — <https://developers.cloudflare.com/workers-ai/platform/pricing/>
-  - 10,000 Neurons per day free on Workers AI · Anyone on Workers Free or Paid · 2026-12-28T06:35:01-05:00
+  - 10,000 Neurons per day free on Workers AI · Anyone on Workers Free or Paid · 2026-12-30T06:27:35-05:00
 - **Cloudflare · startup program** — <https://www.cloudflare.com/startups/>
-  - Up to $350k in credits (tiers $10k / $100k / $350k). Workers AI is not covered by credits from Dec 1, 2026; AI Gateway is not covered. R2 is capped at $2,500 / $5,000 / $10,000 and PlanetScale at $2,5 · Early-stage companies; Tier 3 needs no minimum funding · 2026-12-28T06:35:01-05:00
+  - Up to $350k in credits (tiers $10k / $100k / $350k). Workers AI is not covered by credits from Dec 1, 2026; AI Gateway is not covered. R2 is capped at $2,500 / $5,000 / $10,000 and PlanetScale at $2,5 · Early-stage companies; Tier 3 needs no minimum funding · 2026-12-30T06:27:35-05:00
 - **Cohere · free tier** — <https://cohere.com/pricing>
-  - Free Trial API key (rate-limited; 1,000 API calls/month cap) · All new Cohere accounts · 2026-12-28T06:35:01-05:00
+  - Free Trial API key (rate-limited; 1,000 API calls/month cap) · All new Cohere accounts · 2026-12-30T06:27:35-05:00
 - **Databricks · signup credit** — <https://www.databricks.com/try-databricks>
-  - Up to $400 in free usage on trial · New Databricks trial accounts · 2026-12-28T06:35:01-05:00
-- **Daytona · signup credit** — <https://www.daytona.io/pricing>
-  - $200 in free compute included · New Daytona accounts · 2026-12-28T06:35:01-05:00
-- **Daytona · startup program** — <https://www.daytona.io/startups>
-  - Up to $100k in Daytona credits · Startups · 2026-12-28T06:35:01-05:00
+  - Up to $400 in free usage on trial · New Databricks trial accounts · 2026-12-30T06:27:35-05:00
+- **Daytona · signup credit** — <https://www.daytona.com/pricing>
+  - Up to $200 in compute credits ($100 for a card and $100 for email verification) · Personal organizations · 2026-12-30
+- **Daytona · startup program** — <https://www.daytona.com/startups>
+  - $10K initially, up to $100K in Daytona credits · Startups accepted to Startup Grid · 2026-12-30
 - **DigitalOcean · startup program** — <https://www.digitalocean.com/startups>
   - 12 months of DigitalOcean credits (amount varies) + 15 months free Standard support · Startups (DigitalOcean Hatch) · 2026-11-16T09:21:52-05:00
 - **E2B · signup credit** — <https://e2b.dev/pricing>
-  - $100 one-time usage credit (Hobby, no credit card) · New E2B accounts · 2026-12-28T06:35:01-05:00
+  - $100 one-time usage credit (Hobby, no credit card) · New E2B accounts · 2026-12-30T06:27:35-05:00
 - **E2B · startup program** — <https://e2b.dev/startups>
-  - One-time $20,000 in E2B credits + Pro tier · Startups raised <$5M, <3 years old, first-time E2B users · 2026-12-28T06:35:01-05:00
+  - One-time $20,000 in E2B credits + Pro tier · Startups raised <$5M, <3 years old, first-time E2B users · 2026-12-30T06:27:35-05:00
 - **Fireworks AI · signup credit** — <https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit>
-  - $1 starter credit · New Fireworks accounts · 2026-12-28T06:35:01-05:00
+  - $1 starter credit · New Fireworks accounts · 2026-12-30T06:27:35-05:00
 - **Fireworks AI · startup program** — <https://fireworks.ai/blog/fireworks-startup-program-credits>
-  - Fireworks for Startups program credits (amount not stated publicly) · Private for-profit, founded within 5 years, VC-backed >$500k, not Series D+ · 2026-12-28T06:35:01-05:00
+  - Fireworks for Startups program credits (amount not stated publicly) · Private for-profit, founded within 5 years, VC-backed >$500k, not Series D+ · 2026-12-30T06:27:35-05:00
 - **GitHub Copilot · free tier** — <https://github.com/features/copilot/plans>
-  - Copilot Free plan ($0, limited chat and agent usage) · Any GitHub user · 2026-12-28T06:35:01-05:00
+  - Copilot Free plan ($0, limited chat and agent usage) · Any GitHub user · 2026-12-30T06:27:35-05:00
 - **GitHub · student/education** — <https://education.github.com/pack>
-  - Student Developer Pack (incl. $100 Azure credit, Heroku $13/month for 24 months, more) · Verified students 13+ (Azure offer 18+) · 2026-12-28T06:35:01-05:00
+  - Student Developer Pack (incl. $100 Azure credit, Heroku $13/month for 24 months, more) · Verified students 13+ (Azure offer 18+) · 2026-12-30T06:27:35-05:00
 - **Google (Gemini API) · free tier** — <https://aistudio.google.com/docs/pricing>
-  - Free of charge input/output on Free Tier models (rate-limited) · Anyone with an AI Studio API key (free tier project) · 2026-12-28
+  - Free of charge input/output on Free Tier models (rate-limited) · Anyone with an AI Studio API key (free tier project) · 2026-12-30
 - **Google Cloud · signup credit** — <https://cloud.google.com/free>
-  - $300 in free credit for new customers · New Google Cloud customers · 2026-12-28T06:35:01-05:00
+  - $300 in free credit for new customers · New Google Cloud customers · 2026-12-30T06:27:35-05:00
 - **Google Cloud · startup program** — <https://cloud.google.com/startup>
-  - Up to $350,000 in Cloud credits over two years · Startups; tiers by stage (see page) · 2026-12-28T06:35:01-05:00
+  - Up to $350,000 in Cloud credits over two years · Startups; tiers by stage (see page) · 2026-12-30T06:27:35-05:00
 - **Google Cloud · startup program** — <https://cloud.google.com/startup/ai>
-  - Up to $350,000 Google Cloud credits over 2 years (AI-first: 100% up to $250,000 in Year 1) · AI startups using Gemini; Pre-Seed/Seed within 5 yrs or Series A within 12 months; founded within 5 years; not >$5,000 GCP credits before · 2026-12-28T06:35:01-05:00
+  - Up to $350,000 Google Cloud credits over 2 years (AI-first: 100% up to $250,000 in Year 1) · AI startups using Gemini; Pre-Seed/Seed within 5 yrs or Series A within 12 months; founded within 5 years; not >$5,000 GCP credits before · 2026-12-30T06:27:35-05:00
 - **Groq · free tier** — <https://console.groq.com/docs/rate-limits>
-  - Free Plan with per-model rate limits (RPM/RPD/TPM/TPD) · Anyone with a GroqCloud account · 2026-12-28T06:35:01-05:00
+  - Free Plan with per-model rate limits (RPM/RPD/TPM/TPD) · Anyone with a GroqCloud account · 2026-12-30T06:27:35-05:00
 - **Heroku (via GitHub Student Pack) · student/education** — <https://education.github.com/pack>
-  - $13 USD/month credit for 24 months · GitHub Student Pack members · 2026-12-28T06:35:01-05:00
+  - $13 USD/month credit for 24 months · GitHub Student Pack members · 2026-12-30T06:27:35-05:00
 - **Hugging Face · free tier** — <https://huggingface.co/docs/hub/spaces-gpus>
-  - Community GPU Grants for Spaces + free CPU Basic hardware · Builders of community Spaces · 2026-12-28T06:35:01-05:00
+  - Community GPU Grants for Spaces + free CPU Basic hardware · Builders of community Spaces · 2026-12-30T06:27:35-05:00
 - **IBM Cloud · promo code** — <https://www.ibm.com/products/cloud/free>
-  - Up to USD 500 in free credits for first 3 months (Cloud Object Storage) · New IBM Cloud users provisioning COS · 2026-12-28T06:35:01-05:00
+  - Up to USD 500 in free credits for first 3 months (Cloud Object Storage) · New IBM Cloud users provisioning COS · 2026-12-30T06:27:35-05:00
 - **IBM Cloud · promo code** — <https://www.ibm.com/products/cloud/free>
-  - USD 1,000 credit for 120 days on Bare Metal Servers for VPC (excludes GPU profiles) · Net-new IBM Cloud accounts · 2026-12-28T06:35:01-05:00
+  - USD 1,000 credit for 120 days on Bare Metal Servers for VPC (excludes GPU profiles) · Net-new IBM Cloud accounts · 2026-12-30T06:27:35-05:00
 - **IBM Cloud · promo code** — <https://www.ibm.com/products/offers-and-discounts>
-  - USD 2,500 in credits for IBM Power Virtual Server · New PowerVS users per IBM terms · 2026-12-28T06:35:01-05:00
+  - USD 2,500 in credits for IBM Power Virtual Server · New PowerVS users per IBM terms · 2026-12-30T06:27:35-05:00
 - **Jina AI · free tier** — <https://jina.ai/reader/>
-  - 10M tokens with a free API key · Free API keys for non-commercial use (CC-BY-NC) · 2026-12-28
+  - 10M tokens with a free API key · Free API keys for non-commercial use (CC-BY-NC) · 2026-12-30T06:27:35-05:00
 - **Kaggle · free tier** — <https://www.kaggle.com/docs/efficient-gpu-usage.md>
-  - Free access to NVIDIA Tesla P100 GPUs in notebooks (weekly quota) · Kaggle users (phone-verified) · 2026-12-28
+  - Free access to NVIDIA Tesla P100 GPUs in notebooks (weekly quota) · Kaggle users (phone-verified) · 2026-12-30T06:27:35-05:00
 - **Lambda · student/education** — <https://lambda.ai/research>
-  - Up to $5,000 in cloud credits for qualifying researchers · Qualifying researchers · 2026-12-28T06:35:01-05:00
+  - Up to $5,000 in cloud credits for qualifying researchers · Qualifying researchers · 2026-12-30T06:27:35-05:00
 - **Microsoft Azure · signup credit** — <https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account>
-  - $200 credit to use within 30 days + 65+ always-free services · New Azure customers · 2026-12-28T06:35:01-05:00
+  - $200 credit to use within 30 days + 65+ always-free services · New Azure customers · 2026-12-30T06:27:35-05:00
 - **Microsoft Azure · student/education** — <https://azure.microsoft.com/en-us/free/students>
-  - $100 credit to use within 12 months, renewable yearly; no credit card · Full-time university students (school email) · 2026-12-28T06:35:01-05:00
+  - $100 credit to use within 12 months, renewable yearly; no credit card · Full-time university students (school email) · 2026-12-30T06:27:35-05:00
 - **Microsoft · startup program** — <https://www.microsoft.com/en-us/startups>
-  - Up to $150,000 in Startup credits (unlock up to $5,000 via business verification early on) · Startups (Microsoft for Startups) · 2026-12-28T06:35:01-05:00
+  - Up to $150,000 in Startup credits (unlock up to $5,000 via business verification early on) · Startups (Microsoft for Startups) · 2026-12-30T06:27:35-05:00
 - **Mistral AI · free tier** — <https://docs.mistral.ai/admin/billing-usage/usage-limits>
-  - Free mode: monthly allowance for trying Vibe and Studio (no API usage) · Any Mistral Studio account · 2026-12-28T06:35:01-05:00
+  - Free mode: monthly allowance for trying Vibe and Studio (no API usage) · Any Mistral Studio account · 2026-12-30T06:27:35-05:00
 - **Mistral AI · student/education** — <https://mistral.ai/pricing/>
   - Mistral Pro for $5.99/month (normally $14.99) for verified students · Verified students at accredited higher institutions · 2026-12-10T06:28:00-05:00
 - **Modal · free tier** — <https://modal.com/pricing>
-  - $30/month free compute credits (Starter plan) · Anyone on Modal Starter · 2026-12-28T06:35:01-05:00
+  - $30/month free compute credits (Starter plan) · Anyone on Modal Starter · 2026-12-30T06:27:35-05:00
 - **Modal · startup program** — <https://modal.com/startups>
-  - Startup credits for VC-backed startups (tiered; see page) · Raised VC from Modal partner network or >$1m from any fund · 2026-12-28T06:35:01-05:00
+  - Startup credits for VC-backed startups (tiered; see page) · Raised VC from Modal partner network or >$1m from any fund · 2026-12-30T06:27:35-05:00
 - **Modal · student/education** — <https://modal.com/pricing>
-  - Up to $10k free compute credits for academics · Graduate students, labs, researchers · 2026-12-28T06:35:01-05:00
+  - Up to $10k free compute credits for academics · Graduate students, labs, researchers · 2026-12-30T06:27:35-05:00
 - **MongoDB · startup program** — <https://www.mongodb.com/solutions/startups>
-  - Up to $15,000 in MongoDB Atlas credits + Voyage AI tokens (tiered: Inspire/Grow/Innovate/Scale) · Bootstrapped through VC-backed startups · 2026-12-28T06:35:01-05:00
+  - Up to $15,000 in MongoDB Atlas credits + Voyage AI tokens (tiered: Inspire/Grow/Innovate/Scale) · Bootstrapped through VC-backed startups · 2026-12-30T06:27:35-05:00
 - **MotherDuck · free tier** — <https://motherduck.com/product/pricing/>
-  - Lite plan starting from $0 · Solo practitioners · 2026-12-28T06:35:01-05:00
+  - Lite plan starting from $0 · Solo practitioners · 2026-12-30T06:27:35-05:00
 - **NVIDIA · startup program** — <https://www.nvidia.com/en-us/startups/>
-  - Free cloud credits from NVIDIA and partners + partner offers (amount not stated) · AI startups · 2026-12-28T06:35:01-05:00
+  - Free cloud credits from NVIDIA and partners + partner offers (amount not stated) · AI startups · 2026-12-30T06:27:35-05:00
 - **Nebius · accelerator perk** — <https://nebius.com/startups>
-  - Up to $50,000 in credits for Nebius AI Cloud or Token Factory, plus 100,000 Tavily credits, via approved VC partners · Companies that have raised $5M or more from an approved Nebius venture partner (both conditions apply) · 2026-12-28T06:35:01-05:00
+  - Up to $50,000 in credits for Nebius AI Cloud or Token Factory, plus 100,000 Tavily credits, via approved VC partners · Companies that have raised $5M or more from an approved Nebius venture partner (both conditions apply) · 2026-12-30T06:27:35-05:00
 - **Neon / Databricks · startup program** — <https://neon.com/startups>
-  - Up to $200K in credits for Neon and Databricks (self-funded: up to $1,000 Neon credits) · Self-funded (<$1M) or VC-backed (≥$1M / recognized accelerator) · 2026-12-28T06:35:01-05:00
+  - Up to $200K in credits for Neon and Databricks (self-funded: up to $1,000 Neon credits) · Self-funded (<$1M) or VC-backed (≥$1M / recognized accelerator) · 2026-12-30T06:27:35-05:00
 - **Neon · free tier** — <https://neon.com/pricing>
-  - Free Postgres plan, no time limit, no card (100 CU-hours/project) · Anyone · 2026-12-28T06:35:01-05:00
+  - Free Postgres plan, no time limit, no card (100 CU-hours/project) · Anyone · 2026-12-30T06:27:35-05:00
 - **Novita AI · free tier** — <https://novita.ai/pricing>
   - Apodex 1.1 Mini listed with free input/output · Novita AI users · 2026-11-20T05:50:00-05:00
 - **OVHcloud · startup program** — <https://startup.ovhcloud.com/en/>
-  - €10,000 free cloud credits (Start) up to €100,000 (Scale) · Startups / scaleups · 2026-12-28T06:35:01-05:00
+  - €10,000 free cloud credits (Start) up to €100,000 (Scale) · Startups / scaleups · 2026-12-30T06:27:35-05:00
 - **OpenAI · free tier** — <https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai>
-  - Free daily token quota (e.g. 1M tokens/day on eligible models) when sharing traffic with OpenAI · Eligible API orgs that enable data sharing (offer shown in settings) · 2026-12-28T06:35:01-05:00
+  - Free daily token quota (e.g. 1M tokens/day on eligible models) when sharing traffic with OpenAI · Eligible API orgs that enable data sharing (offer shown in settings) · 2026-12-30T06:27:35-05:00
 - **OpenAI · startup program** — <https://openai.com/business/why-openai/startups/>
-  - API credits + dedicated support through eligible VC partners (amount not stated) · Startups backed by eligible OpenAI VC partners · 2026-12-28T06:35:01-05:00
+  - API credits + dedicated support through eligible VC partners (amount not stated) · Startups backed by eligible OpenAI VC partners · 2026-12-30T06:27:35-05:00
 - **OpenAI · student/education** — <https://openai.com/form/researcher-access-program/>
-  - Up to $1,000 of OpenAI API credits, valid 12 months · Researchers (esp. with limited resources); reviewed quarterly · 2026-12-28T06:35:01-05:00
+  - Up to $1,000 of OpenAI API credits, valid 12 months · Researchers (esp. with limited resources); reviewed quarterly · 2026-12-30T06:27:35-05:00
 - **OpenRouter · free tier** — <https://openrouter.ai/pricing>
-  - Free :free model variants — 50 requests/day (1,000/day after buying 10 credits), 20 RPM · Any OpenRouter account · 2026-12-28T06:35:01-05:00
+  - Free :free model variants — 50 requests/day (1,000/day after buying 10 credits), 20 RPM · Any OpenRouter account · 2026-12-30T06:27:35-05:00
 - **Oracle Cloud · signup credit** — <https://www.oracle.com/cloud/free/>
-  - US$300 cloud credit for 30 days + Always Free services · New Oracle Cloud accounts in select countries · 2026-12-28T06:35:01-05:00
+  - US$300 cloud credit for 30 days + Always Free services · New Oracle Cloud accounts in select countries · 2026-12-30T06:27:35-05:00
 - **Paperspace (DigitalOcean) · free tier** — <https://www.paperspace.com/pricing>
-  - Free GPU tier for Gradient notebooks · Free account holders · 2026-12-28T06:35:01-05:00
+  - Free GPU tier for Gradient notebooks · Free account holders · 2026-12-30T06:27:35-05:00
 - **Perplexity · free tier** — <https://docs.perplexity.ai/docs/getting-started/pricing>
-  - pplx-decider models: free output tokens, $0.02/$0.01 per 1M input · Perplexity API users · 2026-12-28T06:35:01-05:00
+  - pplx-decider models: free output tokens, $0.02/$0.01 per 1M input · Perplexity API users · 2026-12-30T06:27:35-05:00
 - **Pinecone · signup credit** — <https://www.pinecone.io/pricing/>
-  - 3-week Standard trial includes $300 credit · New Standard-plan trial users · 2026-12-28T06:35:01-05:00
+  - 3-week Standard trial includes $300 credit · New Standard-plan trial users · 2026-12-30T06:27:35-05:00
 - **Pinecone · startup program** — <https://www.pinecone.io/startup-program/>
-  - Free Standard Tier + Pro Support, plus usage credits and discounts · <100 employees, Series A or earlier · 2026-12-28T06:35:01-05:00
+  - Free Standard Tier + Pro Support, plus usage credits and discounts · <100 employees, Series A or earlier · 2026-12-30T06:27:35-05:00
 - **Qdrant · free tier** — <https://qdrant.tech/pricing/>
-  - Free forever: single node, 0.5 vCPU, 1 GB RAM, 4 GB disk · Anyone · 2026-12-28T06:35:01-05:00
+  - Free forever: single node, 0.5 vCPU, 1 GB RAM, 4 GB disk · Anyone · 2026-12-30T06:27:35-05:00
 - **Qdrant · startup program** — <https://qdrant.tech/qdrant-for-startups/>
-  - Cloud discount valid 12 months · Pre-seed/Seed/Series A, <5 years old, <$5M funding · 2026-12-28T06:35:01-05:00
+  - Cloud discount valid 12 months · Pre-seed/Seed/Series A, <5 years old, <$5M funding · 2026-12-30T06:27:35-05:00
 - **RunPod · startup program** — <https://www.runpod.io/startup-program>
-  - $1K in free credits (Starter tier, startups that raised under $1M) · Earlier-stage startups with real AI workloads · 2026-12-28T06:35:01-05:00
+  - $1K in free credits (Starter tier, startups that raised under $1M) · Earlier-stage startups with real AI workloads · 2026-12-30T06:27:35-05:00
 - **RunPod · startup program** — <https://www.runpod.io/startup-program>
-  - $10K bonus credits on a $25K commit, or $25K bonus on a $50K commit (Growth Track) · VC-backed startups with production workloads · 2026-12-28T06:35:01-05:00
+  - $10K bonus credits on a $25K commit, or $25K bonus on a $50K commit (Growth Track) · VC-backed startups with production workloads · 2026-12-30T06:27:35-05:00
 - **SambaNova · free tier** — <https://cloud.sambanova.ai/plans>
-  - Opportunity to earn credits via SambaNova Developer Community · SambaNova Cloud developers · 2026-12-28
+  - Opportunity to earn credits via SambaNova Developer Community · SambaNova Cloud developers · 2026-12-30
 - **Scaleway · startup program** — <https://www.scaleway.com/en/startup-program/>
-  - Up to €36,000 cost-coverage for cloud services · Startups from pre-seed to Series A (tiered) · 2026-12-28T06:35:01-05:00
+  - Up to €36,000 cost-coverage for cloud services · Startups from pre-seed to Series A (tiered) · 2026-12-30T06:27:35-05:00
 - **Snowflake · signup credit** — <https://signup.snowflake.com/>
-  - 30-day trial with $400 in free credits · New Snowflake accounts · 2026-12-28
+  - 30-day trial with $400 in free credits · New Snowflake accounts · 2026-12-30
 - **Supabase · free tier** — <https://supabase.com/pricing>
-  - Free plan: unlimited API requests, 50,000 MAU, 500 MB DB · Anyone · 2026-12-28T06:35:01-05:00
+  - Free plan: unlimited API requests, 50,000 MAU, 500 MB DB · Anyone · 2026-12-30T06:27:35-05:00
 - **Together AI · free tier** — <https://www.together.ai/pricing>
   - Muse Spark Open free for limited time (promo until 10/18/2026) · Together AI customers (prepaid account) · 2026-10-17T14:40:43-04:00
 - **Together AI · startup program** — <https://www.together.ai/startup-accelerator>
-  - Up to $50K in free platform credits ($15K <$5M raised; $30K $5–10M; $50K >$10M) · Selected AI startups, funding-gated tiers · 2026-12-28T06:35:01-05:00
+  - Up to $50K in free platform credits ($15K <$5M raised; $30K $5–10M; $50K >$10M) · Selected AI startups, funding-gated tiers · 2026-12-30T06:27:35-05:00
 - **Upstash · free tier** — <https://upstash.com/pricing/vector>
-  - Free vector DB, 10K daily query/update limit · Anyone · 2026-12-28T06:35:01-05:00
+  - Free vector DB, 10K daily query/update limit · Anyone · 2026-12-30T06:27:35-05:00
 - **Vercel · free tier** — <https://vercel.com/docs/ai-gateway/pricing>
-  - $5/month AI Gateway credit included on every team · Every Vercel team · 2026-12-28T06:35:01-05:00
+  - $5/month AI Gateway credit included on every team · Every Vercel team · 2026-12-30T06:27:35-05:00
 - **Vercel · startup program** — <https://vercel.com/startups>
-  - Up to $30,000 in Flexible Commitment Amount + Enterprise-tier access · Eligible startups · 2026-12-28T06:35:01-05:00
+  - Up to $30,000 in Flexible Commitment Amount + Enterprise-tier access · Eligible startups · 2026-12-30T06:27:35-05:00
 - **Voyage AI (MongoDB) · free tier** — <https://docs.voyageai.com/docs/pricing>
-  - First 200 million tokens free per account (voyage-4 family embeddings) · Every Voyage account · 2026-12-28T06:35:01-05:00
+  - First 200 million tokens free per account (voyage-4 family embeddings) · Every Voyage account · 2026-12-30T06:27:35-05:00
 - **Weaviate · free tier** — <https://weaviate.io/pricing>
-  - Free Forever cluster ($0/mo, 100,000 objects, 1 GB memory) · 1 cluster per user · 2026-12-28T06:35:01-05:00
+  - Free Forever cluster ($0/mo, 100,000 objects, 1 GB memory) · 1 cluster per user · 2026-12-30T06:27:35-05:00
 - **Zilliz Cloud · free tier** — <https://zilliz.com/pricing>
-  - Free plan: 5 GB storage, 2.5M vCUs/month · Anyone · 2026-12-28T06:35:01-05:00
+  - Free plan: 5 GB storage, 2.5M vCUs/month · Anyone · 2026-12-30T06:27:35-05:00
 
 ## producthunt（2）
 
 - **AI Engineering from Scratch** — <tag:www.producthunt.com,2005:Post/1369654>
   - <p> From neural nets to production AI in 542 free lessons </p> <p> <a href="https://www.producthunt.com/products/ai-engineering-from-scratch?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion
-- **Reverse API Engineer** — <tag:www.producthunt.com,2005:Post/1383496>
-  - <p> Turn websites into typed API clients </p> <p> <a href="https://www.producthunt.com/products/reverse-api-engineer?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion</a> | <a href="https://
-
-## qbitai（3）
-
-- **RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！** — <https://www.qbitai.com/2026/12/519999.html>
-  - 教机器人新本领，只需三步
-- **国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布** — <https://www.qbitai.com/2026/12/519961.html>
-- **视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重** — <https://www.qbitai.com/2026/12/520025.html>
-  - 国产算力快速适配
+- **Dingbat** — <tag:www.producthunt.com,2005:Post/1348439>
+  - <p> A free Mac widget that tells you which app just dinged </p> <p> <a href="https://www.producthunt.com/products/dingbat?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion</a> | <a href="htt
 
 ## slickdeals_gpu（20）
 
-- **$300 AMAZON HP New Everyday Slim Laptop • 2027 Edition • Microsoft Office 365 • Intel N150 CPU • 128GB SSD + 1TB Cloud Storage • Copilot AI • Windows 11** — <https://slickdeals.net/f/20603856-300-amazon-hp-new-everyday-slim-laptop-2027-edition-microsoft-office-365-intel-n150-cpu-128gb-ssd-1tb-cloud-storage-copilot-ai-windows-11?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - https://www.amazon.com/HP-Everyda...2HS5TP?pd_ in Sky Blue or Rose colors at link
-- **$49.28 or less get $15 Amazon Credit: 54 Rolls of Scott 1000 Toilet Paper, 1000 Sheets per Roll (3 x 18)** — <https://slickdeals.net/f/20603631-49-28-or-less-get-15-amazon-credit-54-rolls-of-scott-1000-toilet-paper-1000-sheets-per-roll-3-x-18?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - https://www.amazon.com/gp/product...tle_1?smid add 3 units to cart for S&S, $15 Amazon Credit statement shown at c/o. Screenshot for your records.
-- **$51.15 S&S get $15 Amazon Credit and $15 P&G Visa Rebate 3 x Charmin Toilet Paper Ultra Soft, 12 Mega XL Rolls = 72 Regular Rolls,** — <https://slickdeals.net/f/20603361-51-15-s-s-get-15-amazon-credit-and-15-p-g-visa-rebate-3-x-charmin-toilet-paper-ultra-soft-12-mega-xl-rolls-72-regular-rolls?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - https://www.amazon.com/Charmin-Ul..._1_11?crid Add 3 to cart for S&S, at checkout, screenshot the statement that says you will earn the $15 AMZ Credit (pays out after 30 days) then upon...
-- **(Open-Box) 65" LG C6 OLED evo AI 4K Smart webOS TV from $889.99 @Best Buy** — <https://slickdeals.net/f/20604162-open-box-65-lg-c6-oled-evo-ai-4k-smart-webos-tv-from-889-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - (Open-Box) 65" LG C6 OLED evo AI 4K Smart webOS TV from $889.99 @Best Buy https://www.bestbuy.com/product/l...=excellent Excellent - $1017.99 Good - $958.99 Fair - $889.99 Best Buy...
-- **AMEX Offers: BBC.com - Annual Subscription Spend $49.99 or more, earn $49.99 back (FREE)** — <https://slickdeals.net/f/20604024-amex-offers-bbc-com-annual-subscription-spend-49-99-or-more-earn-49-99-back-free?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - AMEX Offers: BBC.com - Annual Subscription Spend $49.99 or more, earn $49.99 back Showed up on both Gold and Everyday. Renews at $89.99. Earn a one-time $49.99 statement credit after using...
-- **Apple Mac Studio: M4 Max, 36GB RAM, 512GB SSD $1799** — <https://slickdeals.net/f/20602269-apple-mac-studio-m4-max-36gb-ram-512gb-ssd-1799?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - Key Features: * Apple M4 Max 14-Core CPU * 36GB Unified RAM | 512GB SSD * 32-Core GPU | 16-Core Neural Engine * UHS-II SDXC Card Reader * Wi-Fi 6E (802.11ax) | Bluetooth 5.3 * 4 x Thunderbolt...
-- **Apple Mac Studio: M4 Max, 64GB RAM, 1TB SSD $3199** — <https://slickdeals.net/f/20602338-apple-mac-studio-m4-max-64gb-ram-1tb-ssd-3199?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - Key Features: * Apple M4 Max 16-Core CPU * 64GB Unified RAM | 1TB SSD * 40-Core GPU | 16-Core Neural Engine * UHS-II SDXC Card Reader * Wi-Fi 6E (802.11ax) | Bluetooth 5.3 * 4 x Thunderbolt 5...
-- **GMKtec EVO-X2 Mini PC: Ryzen AI Max+ 395, 64GB LPDDR5X, 1TB Gen4 SSD, USB4, 2.5G Lan, Win11P @ $1999 + F/S** — <https://slickdeals.net/f/20604927-gmktec-evo-x2-mini-pc-ryzen-ai-max-395-64gb-lpddr5x-1tb-gen4-ssd-usb4-2-5g-lan-win11p-1999-f-s?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - *Link*: https://www.gmktec.com/products/a...6048323738 *Coupon*: $200 OFF via *X2SD200* *Note*: After applying the coupon, you need to remove the $100 Extended warranty for 1 Year from the Cart...
-- **HyperX OMEN: 15.3" WQXGA IPS 180Hz, Ryzen 9 8940HX, RTX 5070, 16GB DDR5, 1TB SSD $1449** — <https://slickdeals.net/f/20604177-hyperx-omen-15-3-wqxga-ips-180hz-ryzen-9-8940hx-rtx-5070-16gb-ddr5-1tb-ssd-1449?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - Cheaper than the previous highly popular deal. Details:[list][*]AMD Ryzen 9 8940HX processor: Top tier performance for serious workloads. The AMD Ryzen 9 8940HX is built off AMD's "Zen 4"...
-- **KAMRUI P2 Intel Core 5 320 16GB LPDDR5 512GB SSD Triple-4K Display Mini PC $459 AC** — <https://slickdeals.net/f/20605854-kamrui-p2-intel-core-5-320-16gb-lpddr5-512gb-ssd-triple-4k-display-mini-pc-459-ac?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - KAMRUI *P2 Intel Core 5 320 16GB LPDDR5 512GB SSD Triple-4K Display Mini PC* $459 AC *Specifications*: * USB3.2 Gen1 Type-C Port * HDMI * DP * RJ45 * *NPU+GPU*
-- **Lands End Kids ClassMate Extra Large Backpack -various colors and prints $16.19** — <https://slickdeals.net/f/20606613-lands-end-kids-classmate-extra-large-backpack-various-colors-and-prints-16-19?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - With code holidays Cheetah Floral, Rose Metallic: $59.95 -> $16.19: https://www.landsend.com/products...3321,43376 Other prints on this page, $59.95 -> $35.97 Blue clouds, rainbow...
-- **Leather Honey Leather Cleaner – Non-Toxic & Made in the USA Since 1968 $14.44** — <https://slickdeals.net/f/20601543-leather-honey-leather-cleaner-non-toxic-made-in-the-usa-since-1968-14-44?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - Concentrated formula means one bottle cleans multiple leather items positive aspect Non-toxic formula safe for people, pets, and all leather colors positive aspect Removes dirt and grime...
-- **Walgreens 30% OFF Document Printing, min. $30** — <https://slickdeals.net/f/20605443-walgreens-30-off-document-printing-min-30?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - 30% OFF Document Printing, min. $30 Must use code 27DOC to receive 30% off your Document Printing order of at least $30 through a logged in registered photo.walgreens.com online account. Code must...
-- **Walgreens 50% OFF Prints, Posters & Enlargements | Enter code CHEERS1 at checkout thru January 2** — <https://slickdeals.net/f/20605386-walgreens-50-off-prints-posters-enlargements-enter-code-cheers1-at-checkout-thru-january-2?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - Must use code CHEERS1 to receive 50% off Prints, Posters & Enlargements through a logged in registered photo.walgreens.com online account, in store photo kiosk, or through the Walgreens Mobile App....
-- **Walgreens 60% OFF Canvas & Custom Framed Prints | Enter code HELLO27 at checkout thru January 2** — <https://slickdeals.net/f/20605413-walgreens-60-off-canvas-custom-framed-prints-enter-code-hello27-at-checkout-thru-january-2?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - Must use code HELLO27 to receive 60% off Canvas Prints & Custom Framed Prints through a logged in registered photo.walgreens.com online account, in store Photo kiosk or through the Walgreens Mobile...
-- **Walgreens 60% OFF Same Day Drinkware | Enter code HOTCOCOA at checkout thru January 2** — <https://slickdeals.net/f/20605419-walgreens-60-off-same-day-drinkware-enter-code-hotcocoa-at-checkout-thru-january-2?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - Must use code HOTCOCOA to receive 60% off Same Day Drinkware through a logged in registered photo.walgreens.com online account or in store on the photo kiosk. Code must be entered at time of online...
-- **Wslgreens 60% OFF All Cards & Premium Stationery | Enter code PARTY1 at checkout thru January 2 |** — <https://slickdeals.net/f/20605404-wslgreens-60-off-all-cards-premium-stationery-enter-code-party1-at-checkout-thru-january-2?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - Must use code PARTY1 to receive 60% off All Photo Cards and Premium Stationery through a logged in registered photo.walgreens.com online account, in store on photo kiosk or through the Walgreens...
-- **adidas Men's Adistar XLG 2.0 Shoes (Cloud White / Core Black / Collegiate Green or Cloud White / Core Black / Solar Orange) $51 + Free Shipping** — <https://slickdeals.net/f/20606472-adidas-men-s-adistar-xlg-2-0-shoes-cloud-white-core-black-collegiate-green-or-cloud-white-core-black-solar-orange-51-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - adidas [adidas.com] has *adidas Men's Adistar XLG 2.0 Shoes* (Cloud White / Core Black / Collegiate Green or Cloud White / Core Black / Solar Orange) on sale for $60 - 15% off when you apply promo...
-- **adidas Men's RapidMove Go Trainer Shoes (2 Colors) $34** — <https://slickdeals.net/f/20605428-adidas-men-s-rapidmove-go-trainer-shoes-2-colors-34?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - adidas Men's RapidMove Go Trainer Shoes (2 Colors) $34.00 Apply code SD15 (one use per account) at checkout. Free shipping for adiClub members (free to join). _Available_ * Cloud White /...
-- **vineyard vines Boys' Saltwater Quarter-Zip (Pink Cloud, Various Sizes) $26.00** — <https://slickdeals.net/f/20606586-vineyard-vines-boys-saltwater-quarter-zip-pink-cloud-various-sizes-26-00?utm_source=rss&utm_content=def&utm_medium=RSS2>
-  - Amazon [amazon.com] has *vineyard vines Boys' Saltwater Quarter-Zip (Medium, Pink Cloud Solid)* for *$26.00*. *Shipping is free* w/ Prime or on $35+ orders. *Available options:*[list][*]Medium,...
+- **$1111.30 LG 65 inch OLED evo AI C6 4K Smart TV (65C6, 2026 Model)** — <https://slickdeals.net/f/20611119-1111-30-lg-65-inch-oled-evo-ai-c6-4k-smart-tv-65c6-2026-model?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Price dropped to $1111.30 currently on Amazon. https://a.co/d/03LAGqcp
+- **ACEMAGIC RX16 Intel® Core™ Ultra X7 358H Flagship AI laptop 24GB LPDDR5 + 1TB SSD - $999** — <https://slickdeals.net/f/20608044-acemagic-rx16-intel-core-ultra-x7-358h-flagship-ai-laptop-24gb-lpddr5-1tb-ssd-999?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Use promocode DEALRX16 at checkout for discount.[list][*]Intel® Core™ Ultra X7 Processor 358H[*]NPU Computing Power: 50 TOPS[*]GPU Intel® Arc™ B390 GPU[*]Memory 24GB (12GB*2) LPDDR5 7467MT/s(Onboard,...
+- **Acer - Chromebook Plus 516 - 16" 2K Laptop - Intel Core i3 (2023) - 8GB Memory - 128 GB Storage - Google AI - Steel Gray $349** — <https://slickdeals.net/f/20610993-acer-chromebook-plus-516-16-2k-laptop-intel-core-i3-2023-8gb-memory-128-gb-storage-google-ai-steel-gray-349?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Acer - Chromebook Plus 516 - 16" 2K Laptop - Intel Core i3 (2023) - 8GB Memory - 128 GB Storage - Google AI - Steel Gray *$349​.00* Free shipping. https://www.bestbuy.com/product/a...ku/6618158
+- **Area Rugs for Entry, Non-Slip Washable Moroccan Style Rug Indoor Carpet. $24.99** — <https://slickdeals.net/f/20608233-area-rugs-for-entry-non-slip-washable-moroccan-style-rug-indoor-carpet-24-99?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Use promocode NZ246228 at checkout for discount. Code should work with all colorways.[list][*]*About this item*[*]PREMIUM QUALITY AND COMFORT: This Moroccan Trellis style rug is made of high-quality...
+- **Canon PIXMA TS6520 Wireless Color Inkjet Printer, 1.42" OLED Display, White | Print, Scan, Copy, 1.42” OLED Display, Intuitive Control Panel, Compact for Home Design $79.00** — <https://slickdeals.net/f/20608761-canon-pixma-ts6520-wireless-color-inkjet-printer-1-42-oled-display-white-print-scan-copy-1-42-oled-display-intuitive-control-panel-compact-for-home-design-79-00?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Top highlights positive aspect Print from your phone anywhere in your home positive aspect Auto duplex printing cuts paper use and saves time positive aspect Fits tight spaces without...
+- **Carhartt Insulated Lunch Cooler (Brown or Gravel) $18.26 + Free Shipping w/ Prime or on $35+** — <https://slickdeals.net/f/20608362-carhartt-insulated-lunch-cooler-brown-or-gravel-18-26-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Amazon [amazon.com] has *Carhartt Insulated Lunch Cooler* (Carhartt Brown) on sale for *$18.26*. Shipping is free w/ Prime or on orders $35+. Amazon [amazon.com] has *Carhartt Insulated Lunch...
+- **GetD AI Smart Glasses w/ Real-Time Translation, Open-Ear Audio & Bluetooth (Transparent Gray) $18.90 + Free Shipping** — <https://slickdeals.net/f/20608977-getd-ai-smart-glasses-w-real-time-translation-open-ear-audio-bluetooth-transparent-gray-18-90-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - FUTURE 3D GROUP INC via Amazon [amazon.com] has *GetD AI Smart Glasses w/ Real-Time Translation, Open-Ear Audio & Bluetooth (Transparent Gray)* on sale for $63 - 40% off when you apply promo code...
+- **HP OmniStudio X 27 inch All-in-One Desktop AI PC, FHD Multi-Touchscreen, Intel Core Ultra 7 16 GB RAM, 2 TB SSD $1499.99** — <https://slickdeals.net/f/20609562-hp-omnistudio-x-27-inch-all-in-one-desktop-ai-pc-fhd-multi-touchscreen-intel-core-ultra-7-16-gb-ram-2-tb-ssd-1499-99?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Woot has HP OmniStudio X 27 inch All-in-One Desktop AI PC, FHD Multi-Touchscreen, Intel Core Ultra 7 256V, 16 GB RAM, 2 TB SSD, Intel Arc Graphics 140V, Windows 11 Home, Copilot Plus, 27-cs1010 for...
+- **HelloBaby Baby Monitor No WiFi with Mount** — <https://slickdeals.net/f/20609385-hellobaby-baby-monitor-no-wifi-with-mount?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Private monitoring with zero internet or app required positive aspect 30-hour battery in audio-only mode for all-night coverage positive aspect See fine details like breathing and blanket...
+- **MSI Claw 8 AI+ A2VM Gaming Handheld: 8" 120Hz FHD+, Intel Ultra 7 258V, 32GB LPDDR5, 2TB Storage $1029** — <https://slickdeals.net/f/20610246-msi-claw-8-ai-a2vm-gaming-handheld-8-120hz-fhd-intel-ultra-7-258v-32gb-lpddr5-2tb-storage-1029?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - MSI Claw 8 AI+ A2VM-222US Handheld Portable Gaming - MSI-US Official Store Cheaper and with double the storage than the recent popular FP deal. https://us-store.msi.com/Sale/202...YwJGwwJGgw
+- **Meta Fury Racing Green | Smart AI glasses for Women, Men — Meta AI, 12MP Camera, Live Translate — 3K HD Resolution — 8+ Hour Battery — Light Blue Atlantic Lenses $155** — <https://slickdeals.net/f/20609757-meta-fury-racing-green-smart-ai-glasses-for-women-men-meta-ai-12mp-camera-live-translate-3k-hd-resolution-8-hour-battery-light-blue-atlantic-lenses-155?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - There are two different promotions currently - One is the $50 gift card and the other is a $49.01 Amazon credit Price of glasses in cart are $254, $254-$99=$155...
+- **Mountain Hardwear Women's Tiberondack Down Parka (Various) $103.91 + Free Shipping** — <https://slickdeals.net/f/20609364-mountain-hardwear-women-s-tiberondack-down-parka-various-103-91-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Mountain Hardwear [mountainhardwear.com] has *Mountain Hardwear Women's Tiberondack Down Parka* (Various) for *$103.91 *w/ promo code DECSAVE60 at checkout. Shipping is free for members (free to...
+- **Mueller DuraCast 6 Quart Enameled Cast Iron Dutch Oven Pot $51.85** — <https://slickdeals.net/f/20609424-mueller-duracast-6-quart-enameled-cast-iron-dutch-oven-pot-51-85?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - positive aspect Self-basting lid continuously recirculates steam positive aspect No seasoning needed, ready to use straight out of box positive aspect Works on every cooktop including...
+- **Philips Sonicare 7300 Rechargeable Electric Toothbrush $139.96** — <https://slickdeals.net/f/20609442-philips-sonicare-7300-rechargeable-electric-toothbrush-139-96?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - positive aspect Removes 2000% more plaque than manual brushing positive aspect Pressure sensor prevents gum damage during brushing positive aspect Lasts 21 days per charge, perfect for...
+- **Rokid ai style glasses $150** — <https://slickdeals.net/f/20610834-rokid-ai-style-glasses-150?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Coupon: AI150 https://global.rokid.com/products...sses-style
+- **Round Trip Las Vegas to Sydney Australia $925 Airfares on Air Canada BE with 1 Free Checked Bag (Spring Travel April - June 2027)** — <https://slickdeals.net/f/20608656-round-trip-las-vegas-to-sydney-australia-925-airfares-on-air-canada-be-with-1-free-checked-bag-spring-travel-april-june-2027?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Air Canada and Expedia have round trip airfares travelling from Las Vegas (LAS) to Sydney Australia (SYD) for $925, making 1 stop in Vancouver both ways for several hours. These are standard economy...
+- **StepTastic Insoles for Men and Women, 4D Cloud Shoe Inserts, Memory Foam $4.99** — <https://slickdeals.net/f/20607990-steptastic-insoles-for-men-and-women-4d-cloud-shoe-inserts-memory-foam-4-99?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - *$4.99 (50% off)* after the automatic discount at checkout. *No promo code needed*. *About this item:*[LIST][*]*4D CLOUD MEMORY FOAM CUSHIONING* — Made with soft, resilient materials that provide...
+- **White Noise by Don DeLillo (ebook) $1.99** — <https://slickdeals.net/f/20611014-white-noise-by-don-delillo-ebook-1-99?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - *Also on sale at Bookshop.org: https://bookshop.org/p/books/whit...1440674471 NATIONAL BOOK AWARD WINNER • An “eerie, brilliant, and touching” (The New York Times) modern classic about mass...
+- **adidas Women's Galaxy 7 Running Shoes (Cloud White/Zero Metallic/Core Black) $23.99 + Free Shipping on $50+** — <https://slickdeals.net/f/20608557-adidas-women-s-galaxy-7-running-shoes-cloud-white-zero-metallic-core-black-23-99-free-shipping-on-50?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Zulilly [zulily.com] has *adidas Women's Galaxy 7 Running Shoes (Cloud White/Zero Metallic/Core Black)* on sale for *$23.99*. Shipping is free on orders $50+. *Also Available: * * Core...
+- **adidas Women's Runfalcon 5 Running Shoes (Various Colors) from $23.99 + Free Shipping on $50+** — <https://slickdeals.net/f/20608710-adidas-women-s-runfalcon-5-running-shoes-various-colors-from-23-99-free-shipping-on-50?utm_source=rss&utm_content=def&utm_medium=RSS2>
+  - Zulilly [zulily.com] has *adidas Women's Runfalcon 5 Running Shoes (Various Colors)* on sale from *$23.99*. Shipping is free on orders $50+. *Available Deals:* [LIST][*]Wonder Quartz / Dusky Ink /...
 
-## taofai（348）
+## taofai（349）
 
 - **ACCESS** — <https://access-ci.org/>
   - 经评审分配的超算与 GPU 集群机时：官网原话——帮助研究与教育人员「utilize the nation's advanced computing systems and services – at no cost to you」，且有无配套科研经费都可申请（2026-12-13 核实） · 申请评审制；面向科研与教育人群（以美国高校与研究机构人员为主），不是注册即得的消费级额度 · 长期计划，分配按项目周期评审，以 ACCESS 官
@@ -1559,6 +1557,8 @@
   - 全员 $2 免费额度（上线推广）；官方试算约 430 万输入 Token＋107 万输出 Token（按 Minimax M2.5 价格、典型 Agent 工作流估算） · 官网注册后在 Models Console 领取免费券；官方介绍未提绑卡要求 · 一次性赠额；官方未公布推广截止日期与赠额有效期 · 核实 2026-12-22 · 免费试用
 - **HasData** — <https://hasdata.com/>
   - 免费版每月 1000 credits，全工具可用；无代码抓取器最多 1000 行、抓取 API 最多 1000 次请求；5 个并发请求 · 官网注册即可，免绑卡 · 长期免费档，credits 每月发放，非试用 · 核实 2026-12-14 · 真正免费
+- **Hatchet** — <https://hatchet.run/>
+  - 无卡档每天 2,000 次运行＋2,000 个事件；绑卡档每月 100 万次运行＋100 万个事件免费 · 无卡可开 Pay-as-you-go 档（每天 2,000 次上限）；拿满每月 100 万次免费额度需在账户留一张卡（官方定价页对比表 No card / With a card 两档口径），无预授权金额官方未写明，以注册页为准 · 按月周期重置；免费额度每月刷新 · 核实 2026-12-31 · 真正免费
 - **Healthchecks.io** — <https://healthchecks.io/pricing/>
   - 监控 20 个定时任务，每个任务保留 100 条打卡日志 · 邮箱注册即可（魔法链接登录）；官方明确禁止多开账号绕过免费额度 · Hobbyist 免费版长期有效，非试用 · 核实 2026-12-14 · 真正免费
 - **Helicone** — <https://www.helicone.ai/>
@@ -2065,18 +2065,16 @@
   - Model APIs · New accounts, one account per person · ongoing
 - **60db · 60db Free plan** — <https://that.promo/60db-free-plan>
   - Model APIs · Free plan is personal use only; commercial use is not included · ongoing
-- **Agentrail · Agentrail Free plan** — <https://that.promo/agentrail-free-plan>
-  - Monitoring · Anyone signing up for Agentrail Cloud, no funding or card needed · ongoing
 - **Altare · Altare Always Free** — <https://that.promo/altare-always-free>
   - Hosting · Every team on Altare. The pricing page does not state a card requirement. · ongoing
+- **Anarlog · Anarlog Free plan** — <https://that.promo/anarlog-free-plan>
+  - Business SaaS · No eligibility restrictions stated for the Free plan. · ongoing
 - **Arka · Arka free API tokens** — <https://that.promo/arka-free-api-tokens>
   - Model APIs · ongoing
 - **Avovra · Avovra Free plan** — <https://that.promo/avovra-free-plan>
   - Monitoring · One person trying it; no funding or regional restrictions stated. · ongoing
 - **Botkeep · Botkeep Christmas Free hosting** — <https://that.promo/botkeep-christmas-free-hosting>
   - Hosting · One claim per verified standard Free account, including new accounts. Up to 10,000 accounts can claim. · 2027-01-02T01:00:00+01:00
-- **Bright Data · Free tier: 5,000 credits a month** — <https://that.promo/bright-data-free-tier>
-  - Data and search APIs · Every Bright Data account · ongoing
 - **BytePlus · BytePlus AI Startups Accelerator** — <https://that.promo/byteplus-ai-startups-accelerator>
   - Cloud · Startups at round D or earlier, with technical innovation and broad market prospects. Focus industries include artificial intelligence, enterprise services, e-commerce, mass consumption, Web3 and VR/A · ongoing
 - **Cartesia · Cartesia Startups Grant** — <https://that.promo/cartesia-startups-grant>
@@ -2097,8 +2095,10 @@
   - AI coding tools · ongoing
 - **DAEX · DAEX Free plan** — <https://that.promo/daex-free-plan>
   - AI coding tools · Anyone with a DAEX account. No GitHub or card needed to start DAEX Cloud Free. Free is limited to one account per computer and per GitHub account. · ongoing
-- **DeepInfra · DeepStart** — <https://that.promo/deepinfra-deepstart>
-  - Model APIs · Startups that have raised between $250K and $10M USD and were founded in the last 2 years · ongoing
+- **Databricks · Databricks free trial** — <https://that.promo/databricks-free-trial>
+  - Cloud · New Databricks trial users. No credit card is required to start. · ongoing
+- **DeepL · DeepL API Developer free tier** — <https://that.promo/deepl-api-developer-free>
+  - Model APIs · Developers and anyone who wants to integrate the DeepL REST API into their own products and platforms. · ongoing
 - **Devsky · Devsky free VM** — <https://that.promo/devsky-free-vm>
   - Cloud · One free small VM per account and IP address, not from a VPN, proxy or datacenter. · ongoing
 - **EdgeOne Makers · EdgeOne Makers free model tokens** — <https://that.promo/edgeone-makers-free-tokens>
@@ -2107,8 +2107,6 @@
   - Data and search APIs · Every personal account · ongoing
 - **Exa · Exa for Open Source** — <https://that.promo/exa-for-open-source>
   - Data and search APIs · Maintainers of a public GitHub repository with an OSI-approved license. Forks, archived and disabled repositories do not qualify. There is no minimum number of commits or stars. · ongoing
-- **Experiential Labs · Experiential Labs Free plan** — <https://that.promo/experiential-labs-free-plan>
-  - Model APIs · Any organization that verifies a card with a $1 hold (released automatically) or makes any payment · ongoing
 - **FinetuneDB · FinetuneDB Basic free credit** — <https://that.promo/finetunedb-basic-free-credit>
   - Dev tools · Anyone on the Basic plan. The pricing page does not state eligibility limits. · ongoing
 - **FreeAI · FreeAI free coding agent and API** — <https://that.promo/freeai-free-coding-agent>
@@ -2125,10 +2123,14 @@
   - Data and search APIs · Anyone who signs up; no credit card required · ongoing
 - **H Company · H Company Hover: free on the API platform until December 31** — <https://that.promo/h-company-hover-free-until-december-31>
   - Dev tools · Anyone 18 or over with an H Company account and a Mac with Apple Silicon (M1 or later) running macOS 14 or later. The PC version is not ready yet. · 2026-12-31
+- **Hack-Nation · Hack-Nation Global AI Hackathon 8 credits** — <https://that.promo/hack-nation-global-ai-hackathon-8-credits>
+  - Hackathons · Accepted builders for Global AI Hackathon 8, online or at a hub. · 2027-02-28
 - **Hanzo AI · Hanzo AI free trial credits** — <https://that.promo/hanzo-ai-free-trial-credits>
   - Model APIs · Anyone who creates an account; no card required. The larger startup credit award is a separate program for venture-backed startups. · ongoing
 - **Hatchet · Hatchet Cloud free plan** — <https://that.promo/hatchet-free-plan>
   - Dev tools · ongoing
+- **Hypello · Hypechat free plan** — <https://that.promo/hypello-hypechat-free-plan>
+  - Business SaaS · Shopify stores. No card needed. · ongoing
 - **IBM · IBM LinuxONE Community Cloud** — <https://that.promo/ibm-linuxone-community-cloud>
   - Cloud · Developers, students and entrepreneurs · ongoing
 - **JetBrains · JetBrains Student Pack** — <https://that.promo/jetbrains-student-pack>
@@ -2153,8 +2155,6 @@
   - Model APIs · Startups and researchers working on cryptography, security and privacy · ongoing
 - **MoorHost · MoorHost Free plan** — <https://that.promo/moorhost-free-plan>
   - Hosting · No funding or regional restrictions stated; the Free plan is for a first app and one person. · ongoing
-- **Morph · Morph Startup Credits** — <https://that.promo/morph-startup-credits>
-  - Model APIs · ongoing
 - **Munito AI · Munito AI Free tier** — <https://that.promo/munito-ai-free-tier>
   - Model APIs · Anyone with a Munito account and a verified phone number. · ongoing
 - **Nimble · Nimble for Startups** — <https://that.promo/nimble-for-startups>
@@ -2163,14 +2163,10 @@
   - Dev tools · ongoing
 - **Numes · Numes DeepSeek V4.1 Flash free** — <https://that.promo/numes-deepseek-v4-1-flash-free>
   - Model APIs · ongoing
-- **Olostep · Olostep Free Plan** — <https://that.promo/olostep-free-plan>
-  - Data and search APIs · ongoing
 - **One AI API Key · One AI API Key free browser apps** — <https://that.promo/one-ai-api-key-free-browser-apps>
   - Model APIs · Anyone using the free browser apps · ongoing
 - **OpenAdapter · OpenAdapter free plan** — <https://that.promo/openadapter-free-plan>
   - Model APIs · Anyone who creates a free account. No card needed. Terms require users to be at least 16. · ongoing
-- **OpenHands · OpenHands $100 free credits** — <https://that.promo/openhands-100-free-credits>
-  - AI coding tools · Developers whose application is approved by OpenHands. Program terms and eligibility requirements apply; the page does not state them. · ongoing
 - **OpenRouter · Inworld realtime speech free on OpenRouter** — <https://that.promo/openrouter-inworld-realtime-speech-free>
   - Model APIs · 2026-12-31
 - **Oriane · Oriane free monthly credits** — <https://that.promo/oriane-free-monthly-credits>
@@ -2183,10 +2179,14 @@
   - Model APIs · Logged-in Qiniu accounts that have completed real-name verification and are not restricted by Qiniu's risk controls · 2027-01-01T00:00:00+08:00
 - **Redly · Redly free credits** — <https://that.promo/redly-free-credits>
   - Data and search APIs · ongoing
+- **Refusio · Refusio $2 welcome credit** — <https://that.promo/refusio-2-welcome-credit>
+  - Model APIs · New accounts only. One $2 credit per person, account and IP address. · ongoing
 - **Render · Render $15 holiday credits** — <https://that.promo/render-git-push-into-2027-credits>
   - Hosting · Workspaces that are new or that were on the free tier; one redemption per person; limited number of redemptions · 2027-01-02
 - **Replit · Replit holiday promo: two months of Replit Pro free** — <https://that.promo/replit-holiday-promo-two-months-pro>
   - AI coding tools · Users who sign up during the offer period with a business email at an eligible company domain, as determined by Replit. Personal emails and emails already linked to a Replit account with an existing s · 2026-12-31
+- **Rime · Rime Free plan** — <https://that.promo/rime-free-plan>
+  - Model APIs · Every account, no card required · ongoing
 - **Sarvam · Sarvam free signup credits** — <https://that.promo/sarvam-free-signup-credits>
   - Model APIs · Users who sign up for Sarvam API credits. The official pricing FAQ does not say signup must be verified or that a card is required. · ongoing
 - **SocialScrape · SocialScrape 100 free credits** — <https://that.promo/socialscrape-100-free-credits>
@@ -2199,6 +2199,8 @@
   - Model APIs · 2027-01-01
 - **Telnyx · Telnyx Startups Program** — <https://that.promo/telnyx-startups-program>
   - Cloud · Early-stage startups building a product around a working voice AI agent, that have raised $500k+ or are generating revenue from production users, and have a live product or a clear path to launch. · ongoing
+- **Tencent Cloud · Tencent TokenHub new user free tokens** — <https://that.promo/tencent-cloud-tokenhub-new-user-free-tokens>
+  - Model APIs · New users; each main account can claim each model only once, and needs sufficient account balance or credit limit for a frozen amount of USD 30 (Hunyuan language models) or USD 10 (other language mode · 2026-12-31
 - **The Vibe Hosting · The Vibe Hosting free monthly credits** — <https://that.promo/the-vibe-hosting-free-monthly-credits>
   - Hosting · Anyone; no signup and no credit card to start. The higher monthly credit needs a verified phone, or email plus $1. · ongoing
 - **TranscriptSocial · TranscriptSocial 100 free credits** — <https://that.promo/transcriptsocial-100-free-credits>
@@ -2211,8 +2213,6 @@
   - Hackathons · Participants in the Tripothon S1.5 Game Jam who register and complete the credit application form. · ongoing
 - **Unstructured · Unstructured Personal $150 free credit** — <https://that.promo/unstructured-personal-free-credit>
   - Data and search APIs · ongoing
-- **Voyage AI · Free embedding tokens** — <https://that.promo/voyage-ai-free-embedding-tokens>
-  - Model APIs · Every Voyage AI account · ongoing
 - **Weaviate · Weaviate Free Forever** — <https://that.promo/weaviate-free-forever>
   - Databases · Anyone who starts a free Weaviate Cloud database; 1 database per user · ongoing
 - **Willow · Willow Basic free plan** — <https://that.promo/willow-basic-free-plan>
@@ -2238,9 +2238,9 @@
   - 主卡类套餐（B2I、快卡、流量王三类）的部分套餐 可以联系客服自测
 - **亚马逊免费鸡（AWS 免费 200 刀 Lightsail 5 刀+15 刀/月）** — <https://www.v2ex.com/t/1263432>
   - ![sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp](https://cdn.nodeimage.com/i/sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp) ![zZUrzQjX5EvxM4wTR4UJl6CXxnBxNQcW.webp](https://cdn.nodeimage.com/i/zZUrzQjX5EvxM4wTR4UJl6C
-- **开了个 AI / VPS 羊毛 Telegram 频道，只推实测过的免费额度** — <https://www.v2ex.com/t/1261740>
-  - 整理了一个羊毛频道，主要推 AI 免费额度、VPS 优惠、免费节点，每条都写清门槛和坑。 https://t.me/geekwo_deals 最近几条： - Packet Token Factory 限免到 12 月 16 号，DeepSeek V4.1 Flash 免费调 - 天翼 10 亿 token 的 Xing4.1 券，12 月 15 号前可领 - Daytona + E2B 免绑卡共
 - **水个即将没有的港卡羊毛** — <https://www.v2ex.com/t/1268225>
   - 腾达证券，12 月的活动还有三天结束不会延续，开户入金 2W 留存三个月送一股 ANT 股票（目前 157 美元等值 1230 港币），6%加息券（存六个月拿接近 300 港币，三个月出金打五折），开卡商务会返一些🧧。合计能砍下 1500+利润
-- **深圳中行微信立减金，数字人民币支付 1 元抽取 2-288 借记卡微信立减金，现在好像最低 40.01-20** — <https://www.v2ex.com/t/1260237>
-  - 活动： https://mbas.mbs.boc.cn/WeiBankFront/weixinVue/openApp/#/openApp?lastShortUrl=c3BOeZJwk0 链接带人头，活动路径：中银 APP--生活--特邀专区--月月有好礼--1 元赢好礼 另外一个活动，看资产的，最低 3 元 https://mbas.mbs.boc.cn/WeiBankFront/weixinVu
+- **深圳中行微信立减金，数字人民币支付 1 元抽取 2-288 借记卡微信立减金，现在有 20+1，或者 10+1** — <https://www.v2ex.com/t/1268941>
+  - 活动： https://mbas.mbs.boc.cn/WeiBankFront/weixinVue/openApp/#/openApp?lastShortUrl=pr0Y31jUQp 链接带人头，活动路径：中银 APP--生活--特邀专区--月月有好礼--1 元赢好礼 另外一个活动，看资产的，最低 3 元，链接没有人头 https://mbas.mbs.boc.cn/WeiBankFront/w
+- **豆包工作现在送麦当劳鸡腿了** — <https://www.v2ex.com/t/1268953>
+  - 在电脑端的 [豆包工作] 中发送 “我要领取一个麦当劳鸡腿”，豆包会给你一个鸡腿
